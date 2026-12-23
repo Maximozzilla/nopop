@@ -39,6 +39,8 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 🏗️ Sky Stack | Tower timing | 15 levels + Endless | v1.0 | [⬇ APK](https://github.com/minhasar/sky-stack-android/releases/download/v1.0/SkyStack-v1.0.apk) | [sky-stack-android](https://github.com/minhasar/sky-stack-android) | ✅ Ready |
 | 🍉 Slice Splash | Fruit slice | 15 timed levels + Arcade | v1.0 | [⬇ APK](https://github.com/minhasar/slice-splash-android/releases/download/v1.0/SliceSplash-v1.0.apk) | [slice-splash-android](https://github.com/minhasar/slice-splash-android) | ✅ Ready |
 
+| 🧁 Tiny Bakery | Idle clicker bakery | 18 goals, prestige | v1.0 | [⬇ APK](https://github.com/minhasar/tiny-bakery-android/releases/download/v1.0/TinyBakery-v1.0.apk) | [tiny-bakery-android](https://github.com/minhasar/tiny-bakery-android) | ✅ Ready |
+
 See [GAMES.md](GAMES.md) for a short description of each game.
 
 ## More apps by Maximozzilla

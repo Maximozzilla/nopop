@@ -52,6 +52,10 @@ Repository: https://github.com/minhasar/sky-stack-android
 Swipe to slice flying fruit, chain combos, grab golden fruit and dodge the spiky bombs. 15 timed levels across orchard, beach and market themes, plus endless Arcade with 3 lives.
 Repository: https://github.com/minhasar/slice-splash-android
 
+### 🧁 NoPop Tiny Bakery — v1.0
+Tap to bake, hire auto bakers, unlock recipes and earn Golden Stars in a cosy idle bakery. 18 goals, offline earnings and a light prestige system.
+Repository: https://github.com/minhasar/tiny-bakery-android
+
 ## Coming soon
 
 New games and apps are added daily — check back often for fresh titles.
