@@ -66,13 +66,6 @@ One naming rule everywhere, so anything is easy to find:
 | APK file | `Name-vX.Y.apk` | `JewelGrove-v1.1.apk` |
 | Local folder | `NameAndroid` | `JewelGroveAndroid` |
 
-## Roadmap
-
-- Finish the first 12 games (Word Wander, Rainbow Bottles, Sky Stack, Slice Splash are building now).
-- Screenshots and GitHub Release APKs for every game.
-- More original games in popular casual genres, always ad-free.
-- Google Play Store release under the NoPop name.
-
 ## Licence
 
 Copyright © Minhas Abdul Rahman. All rights reserved. The source is published here to view and build for personal use; please ask before reusing, redistributing or publishing derivative works.
