@@ -1,0 +1,51 @@
+# NoPop games catalogue
+
+Short descriptions of every NoPop game. Back to the [hub README](README.md).
+
+## Ready
+
+### 🎹 NoPop Piano Tiles — v3.1
+Tap the falling black tiles to play the melody. 70 fast songs across 7 levels — trending styles, Asia pop, Latin & Afro, Middle East & Bollywood — with original tracks and traditional tunes. Every song starts at 2x speed and ramps to 5x, with a synthesized background beat in the song's style and a 5-second break before the next song. Long tiles are forgiving: even a short press counts.
+Repository: https://github.com/minhasar/piano-tiles-android
+
+### 🏃 NoPop Go Run Jr — v2.1
+A three-track railway runner with a realistic runner, trains, barriers and coin trails. Swipe to change lanes, jump and roll; turbo and magnet power-ups, 3 lives, 8 themed levels plus Endless mode.
+Repository: https://github.com/minhasar/go-run-jr-android
+
+### 💎 NoPop Jewel Grove — v1.1
+A garden match-3. Swap gems to match three or more, trigger cascades, line-blast gems and star gems across 30 levels in 5 garden themes, with score and collection goals in move limits.
+Repository: https://github.com/minhasar/jewel-grove-android
+
+### 🧱 NoPop Brick Bash — v1.0
+A classic brick breaker. Drag the paddle, angle the ball off its edges, and clear 24 levels of layouts — pyramids, diamonds, coral mazes and a boss wall. Six power-ups: wide paddle, multi-ball, fireball, laser paddle, extra life and slow ball.
+Repository: https://github.com/minhasar/brick-bash-android
+
+### 🐍 NoPop Snake Safari — v1.0
+Snake across savanna, jungle and desert. 15 levels with fruit targets, rocks and logs, golden mango bonuses and par times, plus an Endless Safari mode.
+Repository: https://github.com/minhasar/snake-safari-android
+
+### ➡️ NoPop Arrow Escape — v1.0
+A calm arrow puzzle. Tap arrows to slide them off the board, but only when their path is clear — a blocked tap costs a heart. 30 levels from meadow to midnight, every one solvable.
+Repository: https://github.com/minhasar/arrow-escape-android
+
+### 🀄 NoPop Tile Trio — v1.0
+Triple tile match. Tap free tiles from layered stacks into a 7-slot tray; three of a kind clear. 30 levels across food, animal and space themes, with free undo and hints.
+Repository: https://github.com/minhasar/tile-trio-android
+
+### 🫧 NoPop Bubble Reef — v1.0
+A reef bubble shooter. Drag to aim with a bounce preview, match three or more to pop, and drop floating clusters. 30 levels from shallow lagoon to midnight trench, including star-bubble rescue levels.
+Repository: https://github.com/minhasar/bubble-reef-android
+
+## Coming soon
+
+### 🔤 Word Wander
+Swipe letters to fill a travel crossword. 40 levels.
+
+### 🌈 Rainbow Bottles
+Water sort puzzle. Pour colours between bottles until each holds a single colour. 40 levels.
+
+### 🏗️ Sky Stack
+One-tap tower timing. Stack sliding blocks as high as you can. 15 levels + Endless.
+
+### 🍉 Slice Splash
+Swipe to slice fruit, dodge the bombs. 15 timed levels + Arcade.
