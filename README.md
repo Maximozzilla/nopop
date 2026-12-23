@@ -36,8 +36,8 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 🫧 Bubble Reef | Bubble shooter | 30 reef levels | v1.0 | [⬇ APK](https://github.com/minhasar/bubble-reef-android/releases/download/v1.0/BubbleReef-v1.0.apk) | [bubble-reef-android](https://github.com/minhasar/bubble-reef-android) | ✅ Ready |
 | 🔤 Word Wander | Word crossword | 40 travel levels, 5 zones | v1.0 | [⬇ APK](https://github.com/minhasar/word-wander-android/releases/download/v1.0/WordWander-v1.0.apk) | [word-wander-android](https://github.com/minhasar/word-wander-android) | ✅ Ready |
 | 🌈 Rainbow Bottles | Water sort puzzle | 40 levels, 5 zones | v1.0 | [⬇ APK](https://github.com/minhasar/rainbow-bottles-android/releases/download/v1.0/RainbowBottles-v1.0.apk) | [rainbow-bottles-android](https://github.com/minhasar/rainbow-bottles-android) | ✅ Ready |
-| 🏗️ Sky Stack | Tower timing | 15 levels + Endless | — | — | Coming soon | 🔨 Building |
-| 🍉 Slice Splash | Fruit slice | 15 timed levels + Arcade | — | — | Coming soon | 🔨 Building |
+| 🏗️ Sky Stack | Tower timing | 15 levels + Endless | v1.0 | [⬇ APK](https://github.com/minhasar/sky-stack-android/releases/download/v1.0/SkyStack-v1.0.apk) | [sky-stack-android](https://github.com/minhasar/sky-stack-android) | ✅ Ready |
+| 🍉 Slice Splash | Fruit slice | 15 timed levels + Arcade | v1.0 | [⬇ APK](https://github.com/minhasar/slice-splash-android/releases/download/v1.0/SliceSplash-v1.0.apk) | [slice-splash-android](https://github.com/minhasar/slice-splash-android) | ✅ Ready |
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 

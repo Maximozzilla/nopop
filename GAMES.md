@@ -44,10 +44,14 @@ Repository: https://github.com/minhasar/word-wander-android
 A calm water-sort puzzle. Tap a bottle, tap another to pour, and sort every colour into its own bottle. 40 levels across 5 zones, colour-blind friendly symbols, unlimited undo and free hints.
 Repository: https://github.com/minhasar/rainbow-bottles-android
 
+### 🏗️ NoPop Sky Stack — v1.0
+One-tap tower timing. A block slides above your tower — tap to drop it, overhangs are trimmed away, perfect drops grow the tower wider again. 15 levels from daybreak to starry space, plus Endless.
+Repository: https://github.com/minhasar/sky-stack-android
+
+### 🍉 NoPop Slice Splash — v1.0
+Swipe to slice flying fruit, chain combos, grab golden fruit and dodge the spiky bombs. 15 timed levels across orchard, beach and market themes, plus endless Arcade with 3 lives.
+Repository: https://github.com/minhasar/slice-splash-android
+
 ## Coming soon
 
-### 🏗️ Sky Stack
-One-tap tower timing. Stack sliding blocks as high as you can. 15 levels + Endless.
-
-### 🍉 Slice Splash
-Swipe to slice fruit, dodge the bombs. 15 timed levels + Arcade.
+New games and apps are added daily — check back often for fresh titles.
