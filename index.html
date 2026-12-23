@@ -89,6 +89,9 @@
   <h2>Download games</h2>
   <main id="games"></main>
 
+  <h2>Tools</h2>
+  <main id="tools"></main>
+
   <h2>How to install</h2>
   <ol class="steps">
     <li><b>Tap Download APK</b> for the game you want. The file is tiny (under 110 KB).</li>
@@ -133,23 +136,32 @@ var GAMES = [
    repo:"bubble-reef-android", qr:"bubble-reef", tag:"v1.0", apk:"BubbleReef-v1.0.apk"}
 ];
 
-var main = document.getElementById("games");
-GAMES.forEach(function (g) {
-  var url = "https://github.com/minhasar/" + g.repo +
-            "/releases/download/" + g.tag + "/" + g.apk;
-  var card = document.createElement("section");
-  card.className = "game";
-  card.innerHTML =
-    '<div class="icon" aria-hidden="true">' + g.icon + '</div>' +
-    '<div class="info"><h3>NoPop ' + g.name + '</h3><p>' + g.desc + '</p>' +
-    '<div class="meta">' + g.version + ' · ' + g.size + ' · Android</div></div>' +
-    '<div class="actions">' +
-      '<a class="download" href="' + url + '">⬇ Download APK</a>' +
-      '<div class="qr"><img src="qr/' + g.qr + '.svg" alt="QR code to download NoPop ' + g.name + '" width="64" height="64"></div>' +
-      '<a class="repo" href="https://github.com/minhasar/' + g.repo + '">Source code</a>' +
-    '</div>';
-  main.appendChild(card);
-});
+var TOOLS = [
+  {icon:"📱", name:"PhoneSummary", version:"v1.0", size:"21 KB",
+   desc:"A quick summary of your phone: battery, storage, memory, network and device info.",
+   repo:"PhoneSummary", qr:"phonesummary", tag:"v1.0", apk:"PhoneSummary-v1.0.apk"}
+];
+function render(list, mainId, prefix) {
+  var main = document.getElementById(mainId);
+  list.forEach(function (g) {
+    var url = "https://github.com/minhasar/" + g.repo +
+              "/releases/download/" + g.tag + "/" + g.apk;
+    var card = document.createElement("section");
+    card.className = "game";
+    card.innerHTML =
+      '<div class="icon" aria-hidden="true">' + g.icon + '</div>' +
+      '<div class="info"><h3>' + prefix + g.name + '</h3><p>' + g.desc + '</p>' +
+      '<div class="meta">' + g.version + ' · ' + g.size + ' · Android</div></div>' +
+      '<div class="actions">' +
+        '<a class="download" href="' + url + '">⬇ Download APK</a>' +
+        '<div class="qr"><img src="qr/' + g.qr + '.svg" alt="QR code to download ' + prefix + g.name + '" width="64" height="64"></div>' +
+        '<a class="repo" href="https://github.com/minhasar/' + g.repo + '">Source code</a>' +
+      '</div>';
+    main.appendChild(card);
+  });
+}
+render(GAMES, "games", "NoPop ");
+render(TOOLS, "tools", "");
 </script>
 </body>
 </html>

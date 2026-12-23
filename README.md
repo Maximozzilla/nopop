@@ -37,6 +37,12 @@ NoPop is a family of free, ad-free Android games. Every game is built around one
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 
+## More apps by Minhas
+
+| App | What it is | Download | Repository |
+|---|---|---|---|
+| 📱 PhoneSummary | Phone summary — battery, storage, memory, network and device info | [⬇ APK v1.0](https://github.com/minhasar/PhoneSummary/releases/download/v1.0/PhoneSummary-v1.0.apk) | [PhoneSummary](https://github.com/minhasar/PhoneSummary) |
+
 ## Build a game
 
 Each game repository is self-contained. Clone it and run `./build-apk.sh` — see the game's README for requirements and install steps.
