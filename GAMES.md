@@ -72,6 +72,16 @@ Repository: https://github.com/minhasar/catapult-cove-android
 Flick-shooting basketball. Drag up in a smooth arc, sink baskets, chain swish streaks for bonus points, beat the clock in timed shootouts and land pure swishes in trick-shot levels — past a moving hoop and a waving defender. 24 courts: Sunset Court, City Lights and Beach Hoops.
 Repository: https://github.com/minhasar/hoop-hero-android
 
+### 🔴 NoPop Checkers Cove — v1.0
+Classic checkers in a sunny cove. Play the computer on Easy, Medium or Hard, ask for a hint, choose whether captures are forced, or pass-and-play with a friend on the same phone. Multi-jumps, kings and a friendly draw rule.
+Repository: https://github.com/minhasar/checkers-cove-android
+
+## Tools & learning
+
+### ⭐ NoPop Star Habits — v1.0
+A kids habit tracker tool (a learning app, not a game). Children earn a daily star for reading, homework, brushing teeth and kindness, see a weekly chart and collect badges. Grown-ups use a PIN to edit habits. Everything stays on the device — no accounts, no streak-shaming, every star counts.
+Repository: https://github.com/minhasar/star-habits-android
+
 ## Coming soon
 
 New games and apps are added daily — check back often for fresh titles.

@@ -213,8 +213,8 @@ footer a:hover{text-decoration:underline}
     <div class="hero-card">
       <img src="logo.svg" alt="NoPop — ad-free games and apps logo" width="640" height="200">
       <div class="stats">
-        <div class="stat"><b id="stat-games">17</b><span>Games</span></div>
-        <div class="stat"><b>4</b><span>Apps &amp; tools</span></div>
+        <div class="stat"><b id="stat-games">18</b><span>Games</span></div>
+        <div class="stat"><b>5</b><span>Apps &amp; tools</span></div>
         <div class="stat"><b id="stat-downloads">54</b><span>Downloads</span></div>
         <div class="stat"><b>0</b><span>Ads, ever</span></div>
       </div>
@@ -245,7 +245,7 @@ footer a:hover{text-decoration:underline}
 
   <section class="block" id="learning" data-section="learning" aria-labelledby="learning-h">
     <div class="sec-head"><h2 id="learning-h">📚 Learning apps</h2><span class="count" data-count></span></div>
-    <p class="sec-sub">Study and school apps that work offline — PMP preparation and learning games for students.</p>
+    <p class="sec-sub">Study, school and kids learning apps that work offline — PMP preparation, learning games for students and a habit tracker for children.</p>
     <div class="grid" id="learning-grid"></div>
   </section>
 
@@ -351,6 +351,12 @@ var APPS = [
   {cat:"games",icon:"🏀",genre:"Basketball",name:"Hoop Hero",version:"v1.0",size:"45 KB",
    desc:"Flick-shoot baskets, chain swish streaks and beat the moving hoop. 24 courts, timed and trick-shot levels.",
    repo:"hoop-hero-android",qr:"hoop-hero",tag:"v1.0",apk:"HoopHero-v1.0.apk"},
+  {cat:"games",icon:"🔴",genre:"Board game",name:"Checkers Cove",version:"v1.0",size:"57 KB",
+   desc:"Classic checkers vs the computer — 3 difficulties, hints, forced-capture toggle and pass-and-play for two.",
+   repo:"checkers-cove-android",qr:"checkers-cove",tag:"v1.0",apk:"CheckersCove-v1.0.apk"},
+  {cat:"learning",icon:"⭐",genre:"Kids habits",name:"Star Habits",version:"v1.0",size:"77 KB",
+   desc:"Kids habit tracker tool: daily stars for reading, homework, brushing and kindness, weekly chart, badges and a parent PIN. Local-only, no accounts.",
+   repo:"star-habits-android",qr:"star-habits",tag:"v1.0",apk:"StarHabits-v1.0.apk"},
   {cat:"learning",icon:"🎓",genre:"PMP study",name:"Prof. PM",version:"v1.0",size:"20 MB",
    desc:"PMP study aid — lessons, practice questions, weak-spot tracking and achievements. Works offline.",
    repo:"BesTeam",qr:"profpm",tag:"v1.0",apk:"ProfPM-v1.0.apk"},
@@ -428,7 +434,7 @@ render();
 var STATIC_COUNTS = {"piano-tiles-android":5,"go-run-jr-android":3,"jewel-grove-android":5,
 "brick-bash-android":3,"snake-safari-android":3,"arrow-escape-android":3,"tile-trio-android":1,
 "bubble-reef-android":2,"word-wander-android":3,"rainbow-bottles-android":2,"sky-stack-android":4,
-"slice-splash-android":4,"tiny-bakery-android":10,"pair-parade-android":0,"gem-sweep-android":0,"catapult-cove-android":0,"hoop-hero-android":0,"BesTeam":2,"ScoolDay":2,"PhoneSummary":2};
+"slice-splash-android":4,"tiny-bakery-android":10,"pair-parade-android":0,"gem-sweep-android":0,"catapult-cove-android":0,"hoop-hero-android":0,"checkers-cove-android":0,"star-habits-android":0,"BesTeam":2,"ScoolDay":2,"PhoneSummary":2};
 function showCounts(counts){
   var total = 0;
   APPS.forEach(function(a){

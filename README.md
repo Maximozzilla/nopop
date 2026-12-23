@@ -44,6 +44,7 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 💎 Gem Sweep | Logic / minesweeper-style | 15 levels, 3 board sizes, daily board | v1.0 | [⬇ APK](https://github.com/minhasar/gem-sweep-android/releases/download/v1.0/GemSweep-v1.0.apk) | [gem-sweep-android](https://github.com/minhasar/gem-sweep-android) | ✅ Ready |
 | 🏴‍☠️ Catapult Cove | Physics catapult | 30 levels, 4 shot types, toppling forts | v1.0 | [⬇ APK](https://github.com/minhasar/catapult-cove-android/releases/download/v1.0/CatapultCove-v1.0.apk) | [catapult-cove-android](https://github.com/minhasar/catapult-cove-android) | ✅ Ready |
 | 🏀 Hoop Hero | Basketball flick shots | 24 courts, swish streaks, moving hoop, timed + trick shots | v1.0 | [⬇ APK](https://github.com/minhasar/hoop-hero-android/releases/download/v1.0/HoopHero-v1.0.apk) | [hoop-hero-android](https://github.com/minhasar/hoop-hero-android) | ✅ Ready |
+| 🔴 Checkers Cove | Checkers board game | Vs computer (3 difficulties), hints, forced-capture toggle, pass-and-play | v1.0 | [⬇ APK](https://github.com/minhasar/checkers-cove-android/releases/download/v1.0/CheckersCove-v1.0.apk) | [checkers-cove-android](https://github.com/minhasar/checkers-cove-android) | ✅ Ready |
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 
@@ -51,6 +52,7 @@ See [GAMES.md](GAMES.md) for a short description of each game.
 
 | App | What it is | Download | Repository |
 |---|---|---|---|
+| ⭐ Star Habits | Kids habit tracker tool (learning app, not a game) — daily stars for reading, homework, brushing and kindness, weekly chart, badges, parent PIN, local-only | [⬇ APK v1.0](https://github.com/minhasar/star-habits-android/releases/download/v1.0/StarHabits-v1.0.apk) | [star-habits-android](https://github.com/minhasar/star-habits-android) |
 | 🎓 Prof. PM | PMP study aid — lessons, practice questions and weak-spot tracking | [⬇ APK v1.0](https://github.com/minhasar/BesTeam/releases/download/v1.0/ProfPM-v1.0.apk) | [BesTeam](https://github.com/minhasar/BesTeam) |
 | 🏫 ScoolDay | Student learning games with XP and levels | [⬇ APK v1.0](https://github.com/minhasar/ScoolDay/releases/download/v1.0/ScoolDay-v1.0.apk) | [ScoolDay](https://github.com/minhasar/ScoolDay) |
 | 📱 PhoneSummary | Phone summary — battery, storage, memory, network and device info | [⬇ APK v1.0](https://github.com/minhasar/PhoneSummary/releases/download/v1.0/PhoneSummary-v1.0.apk) | [PhoneSummary](https://github.com/minhasar/PhoneSummary) |
