@@ -26,7 +26,7 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 
 | Game | Genre | Content | Version | Download | Repository | Status |
 |---|---|---|---|---|---|---|
-| 🎹 Piano Tiles | Rhythm tiles | 70 fast songs, 7 levels, 2x–5x speed ramp, background beats | v3.1 | [⬇ APK](https://github.com/minhasar/piano-tiles-android/releases/download/v3.1/PianoTiles-v3.1.apk) | [piano-tiles-android](https://github.com/minhasar/piano-tiles-android) | ✅ Ready |
+| 🎹 Piano Tiles | Rhythm tiles | 40 songs, 2 sections (Classical Masters + CC Licensed), 2x–5x speed ramp, rocking backing band | v4.0 | [⬇ APK](https://github.com/minhasar/piano-tiles-android/releases/download/v4.0/PianoTiles-v4.0.apk) | [piano-tiles-android](https://github.com/minhasar/piano-tiles-android) | ✅ Ready |
 | 🏃 Go Run Jr | 3-lane runner | 8 levels + Endless | v2.1 | [⬇ APK](https://github.com/minhasar/go-run-jr-android/releases/download/v2.1/GoRunJr-v2.1.apk) | [go-run-jr-android](https://github.com/minhasar/go-run-jr-android) | ✅ Ready |
 | 💎 Jewel Grove | Match-3 | 30 levels, 5 garden themes | v1.1 | [⬇ APK](https://github.com/minhasar/jewel-grove-android/releases/download/v1.1/JewelGrove-v1.1.apk) | [jewel-grove-android](https://github.com/minhasar/jewel-grove-android) | ✅ Ready |
 | 🧱 Brick Bash | Brick breaker | 24 levels, 6 power-ups | v1.0 | [⬇ APK](https://github.com/minhasar/brick-bash-android/releases/download/v1.0/BrickBash-v1.0.apk) | [brick-bash-android](https://github.com/minhasar/brick-bash-android) | ✅ Ready |

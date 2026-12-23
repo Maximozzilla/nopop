@@ -4,8 +4,8 @@ Short descriptions of every NoPop game by Maximozzilla. Back to the [hub README]
 
 ## Ready
 
-### 🎹 NoPop Piano Tiles — v3.1
-Tap the falling black tiles to play the melody. 70 fast songs across 7 levels — trending styles, Asia pop, Latin & Afro, Middle East & Bollywood — with original tracks and traditional tunes. Every song starts at 2x speed and ramps to 5x, with a synthesized background beat in the song's style and a 5-second break before the next song. Long tiles are forgiving: even a short press counts.
+### 🎹 NoPop Piano Tiles — v4.0
+Tap the falling black tiles to play the melody. 40 songs in 2 sections: Classical Masters (20 public-domain melodies — Beethoven, Mozart, Bach, Chopin, Vivaldi) and CC Licensed (20 Creative Commons CC0/CC BY tracks with full credits in-game). Every song starts at 2x speed and ramps to 5x, backed by a rocking synthesized band — drums, bass and power-chord guitar — with a 5-second break before the next song. Long tiles are forgiving: even a short press counts.
 Repository: https://github.com/minhasar/piano-tiles-android
 
 ### 🏃 NoPop Go Run Jr — v2.1
