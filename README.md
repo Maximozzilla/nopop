@@ -6,6 +6,8 @@
 
 **NoPop by Maximozzilla** is a family of free, ad-free Android games and apps. Everything is built around one simple promise: it never interrupts you.
 
+Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. The goal behind NoPop is to make ad-free games and apps accessible and available for free, and to make information accessible to anyone.
+
 ## The NoPop promise
 
 - **No ads** — ever. No banners, no video ads, no rewarded ads.
