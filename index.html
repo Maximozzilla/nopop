@@ -213,7 +213,7 @@ footer a:hover{text-decoration:underline}
     <div class="hero-card">
       <img src="logo.svg" alt="NoPop — ad-free games and apps logo" width="640" height="200">
       <div class="stats">
-        <div class="stat"><b id="stat-games">15</b><span>Games</span></div>
+        <div class="stat"><b id="stat-games">17</b><span>Games</span></div>
         <div class="stat"><b>4</b><span>Apps &amp; tools</span></div>
         <div class="stat"><b id="stat-downloads">54</b><span>Downloads</span></div>
         <div class="stat"><b>0</b><span>Ads, ever</span></div>
@@ -345,6 +345,12 @@ var APPS = [
   {cat:"games",icon:"💎",genre:"Logic puzzle",name:"Gem Sweep",version:"v1.0",size:"73 KB",
    desc:"Dig safe tiles, flag hidden traps and clear the board. 15 levels, 3 board sizes, first tap safe and a daily board.",
    repo:"gem-sweep-android",qr:"gem-sweep",tag:"v1.0",apk:"GemSweep-v1.0.apk"},
+  {cat:"games",icon:"🏴‍☠️",genre:"Physics catapult",name:"Catapult Cove",version:"v1.0",size:"49 KB",
+   desc:"Drag, aim and launch! Topple pirate forts and knock every golden barrel down. 30 levels, 4 shot types.",
+   repo:"catapult-cove-android",qr:"catapult-cove",tag:"v1.0",apk:"CatapultCove-v1.0.apk"},
+  {cat:"games",icon:"🏀",genre:"Basketball",name:"Hoop Hero",version:"v1.0",size:"45 KB",
+   desc:"Flick-shoot baskets, chain swish streaks and beat the moving hoop. 24 courts, timed and trick-shot levels.",
+   repo:"hoop-hero-android",qr:"hoop-hero",tag:"v1.0",apk:"HoopHero-v1.0.apk"},
   {cat:"learning",icon:"🎓",genre:"PMP study",name:"Prof. PM",version:"v1.0",size:"20 MB",
    desc:"PMP study aid — lessons, practice questions, weak-spot tracking and achievements. Works offline.",
    repo:"BesTeam",qr:"profpm",tag:"v1.0",apk:"ProfPM-v1.0.apk"},
@@ -422,7 +428,7 @@ render();
 var STATIC_COUNTS = {"piano-tiles-android":5,"go-run-jr-android":3,"jewel-grove-android":5,
 "brick-bash-android":3,"snake-safari-android":3,"arrow-escape-android":3,"tile-trio-android":1,
 "bubble-reef-android":2,"word-wander-android":3,"rainbow-bottles-android":2,"sky-stack-android":4,
-"slice-splash-android":4,"tiny-bakery-android":10,"pair-parade-android":0,"gem-sweep-android":0,"BesTeam":2,"ScoolDay":2,"PhoneSummary":2};
+"slice-splash-android":4,"tiny-bakery-android":10,"pair-parade-android":0,"gem-sweep-android":0,"catapult-cove-android":0,"hoop-hero-android":0,"BesTeam":2,"ScoolDay":2,"PhoneSummary":2};
 function showCounts(counts){
   var total = 0;
   APPS.forEach(function(a){

@@ -42,6 +42,8 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 🧁 Tiny Bakery | Idle clicker bakery | 18 goals, prestige | v1.0 | [⬇ APK](https://github.com/minhasar/tiny-bakery-android/releases/download/v1.0/TinyBakery-v1.0.apk) | [tiny-bakery-android](https://github.com/minhasar/tiny-bakery-android) | ✅ Ready |
 | 🃏 Pair Parade | Memory match | 24 levels, animal/fruit/space themes, relaxed + timed | v1.0 | [⬇ APK](https://github.com/minhasar/pair-parade-android/releases/download/v1.0/PairParade-v1.0.apk) | [pair-parade-android](https://github.com/minhasar/pair-parade-android) | ✅ Ready |
 | 💎 Gem Sweep | Logic / minesweeper-style | 15 levels, 3 board sizes, daily board | v1.0 | [⬇ APK](https://github.com/minhasar/gem-sweep-android/releases/download/v1.0/GemSweep-v1.0.apk) | [gem-sweep-android](https://github.com/minhasar/gem-sweep-android) | ✅ Ready |
+| 🏴‍☠️ Catapult Cove | Physics catapult | 30 levels, 4 shot types, toppling forts | v1.0 | [⬇ APK](https://github.com/minhasar/catapult-cove-android/releases/download/v1.0/CatapultCove-v1.0.apk) | [catapult-cove-android](https://github.com/minhasar/catapult-cove-android) | ✅ Ready |
+| 🏀 Hoop Hero | Basketball flick shots | 24 courts, swish streaks, moving hoop, timed + trick shots | v1.0 | [⬇ APK](https://github.com/minhasar/hoop-hero-android/releases/download/v1.0/HoopHero-v1.0.apk) | [hoop-hero-android](https://github.com/minhasar/hoop-hero-android) | ✅ Ready |
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 
