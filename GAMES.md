@@ -1,6 +1,6 @@
 # NoPop games catalogue
 
-Short descriptions of every NoPop game. Back to the [hub README](README.md).
+Short descriptions of every NoPop game by Maximozzilla. Back to the [hub README](README.md).
 
 ## Ready
 

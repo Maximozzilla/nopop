@@ -4,7 +4,7 @@
 
 <p align="center"><strong>No ads. No popups. Just play.</strong></p>
 
-NoPop is a family of free, ad-free Android games and apps. Everything is built around one simple promise: it never interrupts you.
+**NoPop by Maximozzilla** is a family of free, ad-free Android games and apps. Everything is built around one simple promise: it never interrupts you.
 
 ## The NoPop promise
 
@@ -37,7 +37,7 @@ NoPop is a family of free, ad-free Android games and apps. Everything is built a
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 
-## More apps by Minhas
+## More apps by Maximozzilla
 
 | App | What it is | Download | Repository |
 |---|---|---|---|
@@ -52,4 +52,4 @@ Each game repository is self-contained. Clone it and run `./build-apk.sh` — se
 
 ## Licence
 
-Copyright © Minhas Abdul Rahman. All rights reserved. The source is published here to view and build for personal use; please ask before reusing, redistributing or publishing derivative works.
+Copyright © Maximozzilla. All rights reserved. The source is published here to view and build for personal use; please ask before reusing, redistributing or publishing derivative works.
