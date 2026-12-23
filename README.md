@@ -33,38 +33,9 @@ NoPop is a family of free, ad-free Android games. Every game is built around one
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 
-## How each game is built
+## Build a game
 
-Every NoPop game follows the same recipe, so they feel like one family:
-
-- A single self-contained HTML5 game (canvas/DOM, synthesized sound, no external assets) inside a small native Android WebView wrapper.
-- Professional menu, level select with locks and stars, progress saved on the device.
-- Touch-first controls, small dimmed corner HUD, and no mid-screen popups during play.
-- Original names, art, levels and music. Where a game is inspired by a popular style, it is an original work in that style — never a copy of another game's content.
-
-### Build a game yourself
-
-Each game repository is self-contained:
-
-```bash
-git clone https://github.com/minhasar/piano-tiles-android.git
-cd piano-tiles-android
-./build-apk.sh
-```
-
-The build script uses `aapt2`, `javac`, `d8`, `zipalign` and `apksigner` directly — no Gradle needed. See each repository's README for its Android SDK requirements and install steps. APK downloads are published through each repository's GitHub Releases as games are released.
-
-## Naming and structure
-
-One naming rule everywhere, so anything is easy to find:
-
-| Thing | Pattern | Example |
-|---|---|---|
-| Game title | NoPop + Name | NoPop Jewel Grove |
-| Repository | `kebab-name-android` | `jewel-grove-android` |
-| Android package | `com.minhas.<name>` | `com.minhas.jewelgrove` |
-| APK file | `Name-vX.Y.apk` | `JewelGrove-v1.1.apk` |
-| Local folder | `NameAndroid` | `JewelGroveAndroid` |
+Each game repository is self-contained. Clone it and run `./build-apk.sh` — see the game's README for requirements and install steps.
 
 ## Licence
 
