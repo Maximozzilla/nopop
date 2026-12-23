@@ -3,188 +3,404 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>NoPop — Download ad-free games</title>
-<meta name="description" content="NoPop ad-free Android games. No ads. No popups. Just play. Download the APK and install on your phone.">
+<title>NoPop — Ad-free Android games &amp; apps by Minhas</title>
+<meta name="description" content="NoPop: free, ad-free Android games, learning apps and tools by Minhas Abdul Rahman. No ads. No popups. Just play. Direct APK downloads, works offline, family friendly.">
+<meta name="author" content="Minhas Abdul Rahman">
 <meta name="theme-color" content="#0f2a43">
+<link rel="canonical" href="https://minhasar.github.io/nopop/">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NoPop">
+<meta property="og:title" content="NoPop — No ads. No popups. Just play.">
+<meta property="og:description" content="Free ad-free Android games, learning apps and tools. Download and play offline — no accounts, no timers, no interruptions.">
+<meta property="og:url" content="https://minhasar.github.io/nopop/">
+<meta property="og:image" content="https://minhasar.github.io/nopop/logo.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NoPop — No ads. No popups. Just play.">
+<meta name="twitter:description" content="Free ad-free Android games, learning apps and tools by Minhas. Direct downloads, works offline.">
+<meta name="twitter:image" content="https://minhasar.github.io/nopop/logo.svg">
 <style>
-  :root{
-    --navy:#0f2a43; --slate:#1e3a52; --slate2:#2b4a66;
-    --sand:#fde68a; --sand2:#fef3c7; --teal:#14b8a6; --teal2:#2dd4bf;
-    --ink:#f8fafc; --muted:#b8c7d6; --card:#16334e; --line:#2b4a66;
-  }
-  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
-  html{scroll-behavior:smooth}
-  body{
-    margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-    background:linear-gradient(180deg,var(--navy) 0%,#0b1f33 100%);
-    color:var(--ink); min-height:100dvh;
-    padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
-  }
-  .wrap{max-width:720px; margin:0 auto; padding:20px 16px 40px}
-  header{text-align:center; padding:12px 0 4px}
-  header img{width:min(340px,86vw); height:auto; border-radius:18px}
-  .tagline{font-size:1.25rem; font-weight:800; margin:14px 0 4px}
-  .tagline .teal{color:var(--teal2)}
-  .sub{color:var(--muted); margin:0 0 18px; line-height:1.45}
-  .promise{
-    display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:0 0 22px;
-  }
-  .promise span{
-    background:var(--slate); border:1px solid var(--line); color:var(--sand2);
-    border-radius:999px; padding:6px 12px; font-size:.85rem; font-weight:700;
-  }
-  h2{font-size:1.05rem; letter-spacing:.04em; text-transform:uppercase; color:var(--sand); margin:26px 0 12px}
-  .game{
-    background:var(--card); border:1px solid var(--line); border-radius:18px;
-    padding:16px; margin:0 0 14px; display:flex; gap:14px; align-items:center;
-  }
-  .icon{
-    flex:0 0 56px; width:56px; height:56px; border-radius:16px;
-    background:var(--slate2); display:flex; align-items:center; justify-content:center;
-    font-size:30px;
-  }
-  .info{flex:1 1 auto; min-width:0}
-  .info h3{margin:0 0 2px; font-size:1.08rem}
-  .info p{margin:0; color:var(--muted); font-size:.9rem; line-height:1.4}
-  .meta{color:var(--sand); font-size:.8rem; font-weight:700; margin-top:5px}
-  .actions{flex:0 0 auto; display:flex; flex-direction:column; align-items:center; gap:8px}
-  a.download{
-    display:inline-block; background:var(--teal); color:#04241f; text-decoration:none;
-    font-weight:900; font-size:1rem; padding:14px 18px; border-radius:14px;
-    min-height:52px; line-height:1.2; text-align:center;
-    box-shadow:0 6px 18px rgba(20,184,166,.35);
-  }
-  a.download:active{transform:scale(.98)}
-  a.repo{color:var(--muted); font-size:.8rem; text-decoration:none}
-  a.repo:hover{color:var(--teal2)}
-  .qr{width:72px; height:72px; border-radius:10px; background:#fff; padding:4px}
-  .qr img{width:100%; height:100%; display:block}
-  ol.steps{margin:0; padding-left:22px; line-height:1.65; color:var(--ink)}
-  ol.steps li{margin:0 0 8px}
-  ol.steps b{color:var(--sand)}
-  .note{
-    background:var(--slate); border:1px solid var(--line); border-radius:14px;
-    padding:14px 16px; color:var(--muted); line-height:1.55; font-size:.92rem;
-  }
-  footer{text-align:center; color:var(--muted); font-size:.85rem; margin-top:30px; line-height:1.6}
-  footer a{color:var(--teal2)}
-  @media (max-width:520px){
-    .game{flex-wrap:wrap}
-    .actions{flex-direction:row; width:100%; justify-content:space-between}
-    a.download{flex:1 1 auto}
-  }
+:root{
+  --navy:#0f2a43; --navy2:#0b1f33; --teal:#0d9488; --teal-bright:#14b8a6;
+  --sand:#f59e0b; --sand-soft:#fef3c7; --bg:#f6f8fb; --surface:#ffffff;
+  --ink:#12263a; --muted:#52677c; --line:#dbe5ef; --radius:18px;
+  --shadow:0 2px 6px rgba(15,42,67,.06),0 14px 34px -18px rgba(15,42,67,.25);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.55;
+  padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:12px;top:12px}
+/* Nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(15,42,67,.97);backdrop-filter:blur(8px);
+  box-shadow:0 4px 18px rgba(11,31,51,.25)}
+.nav-in{max-width:1120px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:900;font-size:1.2rem;letter-spacing:-.01em}
+.brand .pop{color:#2dd4bf}
+.brand-mark{width:34px;height:34px;border-radius:9px;background:#fff;display:grid;place-items:center;flex:0 0 auto}
+.nav-links{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.nav-links a{color:#cfe0ef;text-decoration:none;font-weight:650;font-size:.95rem;padding:8px 12px;border-radius:999px}
+.nav-links a:hover{background:rgba(255,255,255,.12);color:#fff}
+.nav-cta{background:var(--teal-bright);color:#04241f !important;font-weight:800}
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,#123a5c 58%,#0d4f4a 130%);color:#fff}
+.hero-in{max-width:1120px;margin:0 auto;padding:56px 20px 48px;display:grid;gap:28px;align-items:center}
+@media(min-width:860px){.hero-in{grid-template-columns:1.25fr .75fr;padding:72px 20px 64px}}
+.eyebrow{display:inline-block;background:rgba(45,212,191,.16);border:1px solid rgba(45,212,191,.45);
+  color:#99f6e4;font-weight:750;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;
+  padding:6px 12px;border-radius:999px;margin:0 0 16px}
+.hero h1{font-size:clamp(2.1rem,5.4vw,3.4rem);line-height:1.08;margin:0 0 14px;letter-spacing:-.02em}
+.hero h1 .teal{color:#2dd4bf}.hero h1 .sand{color:#fcd34d}
+.hero p.lead{font-size:clamp(1.02rem,2vw,1.18rem);color:#d7e5f2;margin:0 0 24px;max-width:34em}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:850;
+  padding:14px 22px;border-radius:14px;min-height:52px;font-size:1rem}
+.btn-primary{background:var(--teal-bright);color:#04241f;box-shadow:0 10px 24px -10px rgba(20,184,166,.8)}
+.btn-primary:hover{background:#2dd4bf}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{border-color:#fff}
+.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:22px;padding:22px}
+.hero-card img{width:100%;height:auto;border-radius:14px;display:block}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px;text-align:center}
+.stat b{display:block;font-size:1.55rem;line-height:1.1}
+.stat span{color:#bcd2e6;font-size:.82rem;font-weight:650}
+.promise{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.promise span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  color:#fef3c7;border-radius:999px;padding:6px 12px;font-size:.86rem;font-weight:700}
+/* Layout */
+.wrap{max-width:1120px;margin:0 auto;padding:8px 20px 56px}
+section.block{margin-top:48px}
+.sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.sec-head h2{font-size:clamp(1.45rem,3vw,1.9rem);margin:0;letter-spacing:-.015em}
+.sec-head .count{color:var(--muted);font-weight:700;font-size:.95rem}
+.sec-sub{color:var(--muted);margin:0 0 20px;max-width:46em}
+/* Search + filter */
+.toolbar{position:sticky;top:57px;z-index:40;background:var(--bg);padding:16px 0 12px}
+.search{display:flex;align-items:center;gap:10px;background:var(--surface);border:1.5px solid var(--line);
+  border-radius:14px;padding:0 16px;box-shadow:var(--shadow)}
+.search input{flex:1;border:0;outline:0;font:inherit;font-size:1rem;padding:15px 0;background:transparent;color:var(--ink);min-width:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{border:1.5px solid var(--line);background:var(--surface);color:var(--muted);
+  font:inherit;font-weight:750;font-size:.92rem;padding:9px 16px;border-radius:999px;cursor:pointer}
+.chip:hover{border-color:var(--teal-bright);color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.no-results{display:none;background:var(--surface);border:1.5px dashed var(--line);border-radius:var(--radius);
+  padding:28px;text-align:center;color:var(--muted);margin-top:24px}
+/* Cards */
+.grid{display:grid;gap:16px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:20px;display:flex;flex-direction:column;gap:12px;position:relative}
+.card:hover{border-color:#b9d2e6}
+.card-top{display:flex;gap:14px;align-items:flex-start}
+.icon{flex:0 0 58px;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;
+  font-size:30px;background:linear-gradient(145deg,#e8f2fa,#fdf3d7);border:1px solid var(--line)}
+.card h3{margin:2px 0 2px;font-size:1.13rem;letter-spacing:-.01em}
+.genre{color:var(--teal);font-weight:800;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase}
+.card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.meta span{background:#eef4fa;color:#35506b;border-radius:999px;padding:4px 10px;font-size:.8rem;font-weight:700}
+.badge{position:absolute;top:16px;right:16px;background:var(--sand-soft);color:#92400e;
+  border:1px solid #fcd34d;font-size:.72rem;font-weight:900;letter-spacing:.06em;
+  text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.card-actions{display:flex;gap:12px;align-items:center;margin-top:2px}
+.download{flex:1;display:inline-flex;justify-content:center;align-items:center;gap:8px;
+  background:var(--teal);color:#fff;text-decoration:none;font-weight:850;font-size:.98rem;
+  padding:13px 16px;border-radius:12px;min-height:50px;text-align:center}
+.download:hover{background:#0b7c70}
+.download.play{background:var(--navy)}
+.download.play:hover{background:#173d61}
+.qr{display:none;flex:0 0 auto;text-align:center}
+.qr img{width:64px;height:64px;display:block;border:1px solid var(--line);border-radius:10px;padding:3px;background:#fff}
+.qr small{display:block;color:var(--muted);font-size:.68rem;font-weight:700;margin-top:3px}
+@media(min-width:860px){.qr{display:block}}
+.source{font-size:.85rem;font-weight:700;text-decoration:none}
+.source:hover{text-decoration:underline}
+/* Coming soon */
+.soon{display:grid;gap:12px}
+@media(min-width:640px){.soon{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.soon{grid-template-columns:repeat(4,1fr)}}
+.soon-card{background:#eef4fa;border:1.5px dashed #b9d2e6;border-radius:var(--radius);padding:18px}
+.soon-card h3{margin:8px 0 4px;font-size:1.02rem}
+.soon-card p{margin:0;color:var(--muted);font-size:.9rem}
+.soon-icon{font-size:28px}
+.soon-tag{color:#92400e;background:var(--sand-soft);border:1px solid #fcd34d;border-radius:999px;
+  padding:3px 9px;font-size:.72rem;font-weight:900;text-transform:uppercase;letter-spacing:.06em}
+/* Install */
+.steps{display:grid;gap:14px;counter-reset:step}
+@media(min-width:860px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:20px}
+.step::before{counter-increment:step;content:counter(step);display:grid;place-items:center;
+  width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font-weight:900;margin-bottom:12px}
+.step h3{margin:0 0 6px;font-size:1.02rem}
+.step p{margin:0;color:var(--muted);font-size:.93rem}
+.note{background:#fffbeb;border:1px solid #fcd34d;border-radius:14px;padding:16px 18px;
+  color:#713f12;margin-top:16px;font-size:.95rem}
+/* About */
+.about{background:linear-gradient(135deg,var(--navy),#123a5c);color:#fff;border-radius:24px;
+  padding:32px 28px;display:grid;gap:18px}
+@media(min-width:860px){.about{grid-template-columns:1.3fr .7fr;align-items:center}}
+.about h2{margin:0 0 10px;font-size:1.6rem}
+.about p{color:#d7e5f2;margin:0 0 10px}
+.about .btn{justify-self:start}
+@media(min-width:860px){.about .btn{justify-self:end}}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 20px 36px;text-align:center;color:var(--muted);font-size:.92rem}
+footer a{font-weight:750;text-decoration:none}
+footer a:hover{text-decoration:underline}
+.hidden{display:none !important}
+@media(max-width:640px){
+  .nav-links a{padding:8px 8px;font-size:.9rem}
+  .nav-links a:not(.nav-cta){display:none}
+  .hero-in{padding:40px 20px 36px}
+  .toolbar{top:55px}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <img src="logo.svg" alt="NoPop — ad-free games">
-    <p class="tagline">No ads. No popups. <span class="teal">Just play.</span></p>
-    <p class="sub">Free Android games by Minhas. Tap Download, install the APK on your phone, and play — offline, no accounts, no timers.</p>
-    <div class="promise">
-      <span>🚫 No ads</span><span>🚫 No popups</span><span>📴 Works offline</span><span>👨‍👩‍👧‍👦 Family friendly</span>
+<a class="skip" href="#games">Skip to games</a>
+
+<nav aria-label="Main">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="NoPop home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="28" rx="6" fill="#0f2a43"/><rect x="6" y="10" width="36" height="9" rx="4" fill="#14b8a6"/><circle cx="24" cy="26" r="15" fill="none" stroke="#ef4444" stroke-width="5"/><line x1="13" y1="37" x2="35" y2="15" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/></svg>
+      </span>
+      No<span class="pop">Pop</span>
+    </a>
+    <div class="nav-links">
+      <a href="#games">Games</a>
+      <a href="#learning">Learning</a>
+      <a href="#tools">Tools</a>
+      <a href="#install">Install</a>
+      <a class="nav-cta" href="#games">Download free</a>
     </div>
-  </header>
+  </div>
+</nav>
 
-  <h2>Download games</h2>
-  <main id="games"></main>
+<header class="hero" id="top">
+  <div class="hero-in">
+    <div>
+      <p class="eyebrow">Ad-free Android apps</p>
+      <h1>No ads. No popups.<br><span class="teal">Just play.</span></h1>
+      <p class="lead">Free games, learning apps and tools built by Minhas — small downloads that work offline, with no accounts, no timers and no interruptions. Safe for the whole family.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#games">⬇ Browse games</a>
+        <a class="btn btn-ghost" href="#install">How to install</a>
+      </div>
+      <div class="promise" aria-label="NoPop promise">
+        <span>🚫 No ads</span><span>🚫 No popups</span><span>📴 Works offline</span>
+        <span>👨‍👩‍👧‍👦 Family friendly</span><span>🆓 Free</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="logo.svg" alt="NoPop — ad-free games logo" width="640" height="200">
+      <div class="stats">
+        <div class="stat"><b id="stat-games">10</b><span>Games</span></div>
+        <div class="stat"><b>4</b><span>Apps &amp; tools</span></div>
+        <div class="stat"><b>0</b><span>Ads, ever</span></div>
+      </div>
+    </div>
+  </div>
+</header>
 
-  <h2>Learning apps</h2>
-  <main id="learning"></main>
+<main class="wrap">
+  <div class="toolbar" role="search">
+    <label class="search">
+      <span aria-hidden="true">🔍</span>
+      <input id="search" type="search" placeholder="Search games and apps…" aria-label="Search games and apps" autocomplete="off">
+    </label>
+    <div class="chips" role="group" aria-label="Filter by category">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="games" aria-pressed="false">🎮 Games</button>
+      <button class="chip" data-filter="learning" aria-pressed="false">📚 Learning</button>
+      <button class="chip" data-filter="tools" aria-pressed="false">🛠️ Tools</button>
+    </div>
+  </div>
+  <p class="no-results" id="no-results">Nothing matches that search yet. Try “puzzle”, “word” or “snake”.</p>
 
-  <h2>Tools</h2>
-  <main id="tools"></main>
+  <section class="block" id="games" data-section="games" aria-labelledby="games-h">
+    <div class="sec-head"><h2 id="games-h">🎮 Games</h2><span class="count" data-count></span></div>
+    <p class="sec-sub">Original casual games in the genres people love — rhythm, match-3, puzzles, runners and more. Most are under 110&nbsp;KB, so they install in seconds.</p>
+    <div class="grid" id="games-grid"></div>
+  </section>
 
-  <h2>How to install</h2>
-  <ol class="steps">
-    <li><b>Tap Download APK</b> for the game you want. The file is tiny (under 110 KB).</li>
-    <li><b>Open the downloaded file</b> from your browser or notification shade.</li>
-    <li>First time only: Android may ask to <b>allow installs from your browser</b>. Tap <b>Settings → Allow</b>, then go back. You only do this once.</li>
-    <li>Tap <b>Install</b>, then <b>Open</b>. Done — the game is on your home screen.</li>
-  </ol>
-  <p class="note">Updating later is just as easy: download the newer APK and install it over the old one. Your levels, stars and progress stay saved.</p>
+  <section class="block" id="learning" data-section="learning" aria-labelledby="learning-h">
+    <div class="sec-head"><h2 id="learning-h">📚 Learning apps</h2><span class="count" data-count></span></div>
+    <p class="sec-sub">Study and school apps that work offline — PMP preparation and learning games for students.</p>
+    <div class="grid" id="learning-grid"></div>
+  </section>
 
-  <footer>
-    NoPop games are original, ad-free and free.<br>
-    Source code: <a href="https://github.com/minhasar/nopop">github.com/minhasar/nopop</a>
-  </footer>
-</div>
+  <section class="block" id="tools" data-section="tools" aria-labelledby="tools-h">
+    <div class="sec-head"><h2 id="tools-h">🛠️ Tools</h2><span class="count" data-count></span></div>
+    <p class="sec-sub">Small, focused utilities — no clutter, no ads.</p>
+    <div class="grid" id="tools-grid"></div>
+  </section>
+
+  <section class="block" id="coming" aria-labelledby="coming-h">
+    <div class="sec-head"><h2 id="coming-h">✨ Coming soon</h2></div>
+    <p class="sec-sub">Next in the NoPop workshop — same promise: no ads, no popups, just play.</p>
+    <div class="soon">
+      <article class="soon-card"><span class="soon-tag">Building now</span>
+        <div class="soon-icon" aria-hidden="true">🏗️</div><h3>Sky Stack</h3>
+        <p>Timing tower-stacking — drop each floor perfectly to climb higher.</p></article>
+      <article class="soon-card"><span class="soon-tag">Building now</span>
+        <div class="soon-icon" aria-hidden="true">🍉</div><h3>Slice Splash</h3>
+        <p>Fast fruit-slicing arcade fun with combo splashes.</p></article>
+      <article class="soon-card"><span class="soon-tag">Next wave</span>
+        <div class="soon-icon" aria-hidden="true">🏮</div><h3>Lantern Pairs</h3>
+        <p>Calm mahjong-style tile matching under the lanterns.</p></article>
+      <article class="soon-card"><span class="soon-tag">Next wave</span>
+        <div class="soon-icon" aria-hidden="true">🎲</div><h3>Dice Home</h3>
+        <p>Ludo-style board game against the computer or pass-and-play.</p></article>
+    </div>
+  </section>
+
+  <section class="block" id="install" aria-labelledby="install-h">
+    <div class="sec-head"><h2 id="install-h">📲 How to install</h2></div>
+    <p class="sec-sub">Games download as small Android APK files straight from GitHub. On a computer, scan a card’s QR code with your phone instead.</p>
+    <div class="steps">
+      <article class="step"><h3>Download</h3><p>Tap <b>Download APK</b> on any game or app above.</p></article>
+      <article class="step"><h3>Open the file</h3><p>Open the downloaded file from your browser or notification shade.</p></article>
+      <article class="step"><h3>Allow once</h3><p>First time only, Android may ask to allow installs from your browser. Tap <b>Settings → Allow</b>, then go back.</p></article>
+      <article class="step"><h3>Install &amp; play</h3><p>Tap <b>Install</b>, then <b>Open</b>. The game is on your home screen, ready offline.</p></article>
+    </div>
+    <p class="note"><b>Updating later?</b> Download the newer APK and install it over the old one — your levels, stars and progress stay saved. DocAlert installs from Google Play as usual.</p>
+  </section>
+
+  <section class="block about" aria-labelledby="about-h">
+    <div>
+      <h2 id="about-h">Built by Minhas</h2>
+      <p>18 years in enterprise IT — delivery, applications and data analysis, workflows and automation. PMP® certified with a Master’s in Data Science, and a hobbyist AI vibe coder who builds AI workflows, agentic tools, learning apps and ad-free games.</p>
+      <p>Based in Abu Dhabi, UAE. Every NoPop game is original, free and family friendly.</p>
+    </div>
+    <a class="btn btn-primary" href="https://github.com/minhasar">View GitHub profile →</a>
+  </section>
+</main>
+
+<footer>
+  <b>NoPop</b> — No ads. No popups. Just play.<br>
+  <a href="https://github.com/minhasar/nopop">Source &amp; releases</a> ·
+  <a href="https://github.com/minhasar">More by Minhas</a> ·
+  <a href="#top">Back to top</a>
+</footer>
 
 <script>
-/* Download links point at GitHub Release assets; QR codes encode the same URLs. */
-var GAMES = [
-  {icon:"🎹", name:"Piano Tiles", version:"v3.1", size:"42 KB",
-   desc:"Tap the tiles, play the melody. 70 fast songs, 2x–5x speed ramp, background beats.",
-   repo:"piano-tiles-android", qr:"piano-tiles", tag:"v3.1", apk:"PianoTiles-v3.1.apk"},
-  {icon:"🏃", name:"Go Run Jr", version:"v2.1", size:"95 KB",
-   desc:"Three-track railway runner. 8 levels + Endless, 3 lives, turbo and magnet.",
-   repo:"go-run-jr-android", qr:"go-run-jr", tag:"v2.1", apk:"GoRunJr-v2.1.apk"},
-  {icon:"💎", name:"Jewel Grove", version:"v1.1", size:"103 KB",
-   desc:"Garden match-3 with cascades and star gems. 30 levels, 5 themes.",
-   repo:"jewel-grove-android", qr:"jewel-grove", tag:"v1.1", apk:"JewelGrove-v1.1.apk"},
-  {icon:"🧱", name:"Brick Bash", version:"v1.0", size:"54 KB",
-   desc:"Classic brick breaker. 24 levels, 6 power-ups including multi-ball and fireball.",
-   repo:"brick-bash-android", qr:"brick-bash", tag:"v1.0", apk:"BrickBash-v1.0.apk"},
-  {icon:"🐍", name:"Snake Safari", version:"v1.0", size:"87 KB",
+var APPS = [
+  {cat:"games",icon:"🎹",genre:"Rhythm",featured:true,name:"Piano Tiles",version:"v3.1",size:"42 KB",
+   desc:"Tap the tiles, play the melody. 70 fast songs, 2x–5x speed ramp and background beats.",
+   repo:"piano-tiles-android",qr:"piano-tiles",tag:"v3.1",apk:"PianoTiles-v3.1.apk"},
+  {cat:"games",icon:"🏃",genre:"Runner",name:"Go Run Jr",version:"v2.1",size:"95 KB",
+   desc:"Three-track railway runner with a realistic runner. 8 levels + Endless, 3 lives, turbo and magnet.",
+   repo:"go-run-jr-android",qr:"go-run-jr",tag:"v2.1",apk:"GoRunJr-v2.1.apk"},
+  {cat:"games",icon:"💎",genre:"Match-3",featured:true,name:"Jewel Grove",version:"v1.1",size:"103 KB",
+   desc:"Garden match-3 with cascades, line blasts and star gems. 30 levels across 5 themes.",
+   repo:"jewel-grove-android",qr:"jewel-grove",tag:"v1.1",apk:"JewelGrove-v1.1.apk"},
+  {cat:"games",icon:"🧱",genre:"Arcade",name:"Brick Bash",version:"v1.0",size:"54 KB",
+   desc:"Classic brick breaker. 24 levels and 6 power-ups, including multi-ball and fireball.",
+   repo:"brick-bash-android",qr:"brick-bash",tag:"v1.0",apk:"BrickBash-v1.0.apk"},
+  {cat:"games",icon:"🐍",genre:"Arcade",name:"Snake Safari",version:"v1.0",size:"87 KB",
    desc:"Snake across savanna, jungle and desert. 15 levels + Endless Safari.",
-   repo:"snake-safari-android", qr:"snake-safari", tag:"v1.0", apk:"SnakeSafari-v1.0.apk"},
-  {icon:"➡️", name:"Arrow Escape", version:"v1.0", size:"66 KB",
+   repo:"snake-safari-android",qr:"snake-safari",tag:"v1.0",apk:"SnakeSafari-v1.0.apk"},
+  {cat:"games",icon:"➡️",genre:"Puzzle",name:"Arrow Escape",version:"v1.0",size:"66 KB",
    desc:"Calm arrow puzzle — slide arrows off the board in the right order. 30 levels.",
-   repo:"arrow-escape-android", qr:"arrow-escape", tag:"v1.0", apk:"ArrowEscape-v1.0.apk"},
-  {icon:"🀄", name:"Tile Trio", version:"v1.0", size:"75 KB",
-   desc:"Triple tile match into a 7-slot tray. 30 levels, undo and hints.",
-   repo:"tile-trio-android", qr:"tile-trio", tag:"v1.0", apk:"TileTrio-v1.0.apk"},
-  {icon:"🫧", name:"Bubble Reef", version:"v1.0", size:"91 KB",
+   repo:"arrow-escape-android",qr:"arrow-escape",tag:"v1.0",apk:"ArrowEscape-v1.0.apk"},
+  {cat:"games",icon:"🀄",genre:"Tile match",name:"Tile Trio",version:"v1.0",size:"75 KB",
+   desc:"Triple tile match into a 7-slot tray. 30 levels with undo and hints.",
+   repo:"tile-trio-android",qr:"tile-trio",tag:"v1.0",apk:"TileTrio-v1.0.apk"},
+  {cat:"games",icon:"🫧",genre:"Bubble shooter",name:"Bubble Reef",version:"v1.0",size:"91 KB",
    desc:"Reef bubble shooter with bounce preview and star rescues. 30 levels.",
-   repo:"bubble-reef-android", qr:"bubble-reef", tag:"v1.0", apk:"BubbleReef-v1.0.apk"},
-  {icon:"🔤", name:"Word Wander", version:"v1.0", size:"87 KB",
+   repo:"bubble-reef-android",qr:"bubble-reef",tag:"v1.0",apk:"BubbleReef-v1.0.apk"},
+  {cat:"games",icon:"🔤",genre:"Word",featured:true,name:"Word Wander",version:"v1.0",size:"87 KB",
    desc:"Swipe letters to fill a travel crossword. 40 levels, 5 zones, bonus words and free hints.",
-   repo:"word-wander-android", qr:"word-wander", tag:"v1.0", apk:"WordWander-v1.0.apk"},
-  {icon:"🌈", name:"Rainbow Bottles", version:"v1.0", size:"62 KB",
-   desc:"Calm water-sort puzzle. Pour colours into their own bottles. 40 levels, undo and hints.",
-   repo:"rainbow-bottles-android", qr:"rainbow-bottles", tag:"v1.0", apk:"RainbowBottles-v1.0.apk"}
-];
-
-var LEARNING = [
-  {icon:"🎓", name:"Prof. PM", version:"v1.0", size:"20 MB",
+   repo:"word-wander-android",qr:"word-wander",tag:"v1.0",apk:"WordWander-v1.0.apk"},
+  {cat:"games",icon:"🌈",genre:"Puzzle",name:"Rainbow Bottles",version:"v1.0",size:"62 KB",
+   desc:"Calm water-sort puzzle. Pour each colour into its own bottle. 40 levels, undo and hints.",
+   repo:"rainbow-bottles-android",qr:"rainbow-bottles",tag:"v1.0",apk:"RainbowBottles-v1.0.apk"},
+  {cat:"learning",icon:"🎓",genre:"PMP study",name:"Prof. PM",version:"v1.0",size:"20 MB",
    desc:"PMP study aid — lessons, practice questions, weak-spot tracking and achievements. Works offline.",
-   repo:"BesTeam", qr:"profpm", tag:"v1.0", apk:"ProfPM-v1.0.apk"},
-  {icon:"🏫", name:"ScoolDay", version:"v1.0", size:"72 MB",
+   repo:"BesTeam",qr:"profpm",tag:"v1.0",apk:"ProfPM-v1.0.apk"},
+  {cat:"learning",icon:"🏫",genre:"Students",name:"ScoolDay",version:"v1.0",size:"72 MB",
    desc:"Learning games for students — earn XP, climb levels and track game scores.",
-   repo:"ScoolDay", qr:"scoolday", tag:"v1.0", apk:"ScoolDay-v1.0.apk"}
+   repo:"ScoolDay",qr:"scoolday",tag:"v1.0",apk:"ScoolDay-v1.0.apk"},
+  {cat:"tools",icon:"📱",genre:"Utility",name:"PhoneSummary",version:"v1.0",size:"21 KB",
+   desc:"A quick summary of your phone: battery, storage, memory, network and device info.",
+   repo:"PhoneSummary",qr:"phonesummary",tag:"v1.0",apk:"PhoneSummary-v1.0.apk"},
+  {cat:"tools",icon:"🔔",genre:"Documents",name:"DocAlert",version:"Google Play",size:"Android",
+   desc:"Scan, store and track ID documents — passports, Emirates IDs, licences and visas — with expiry reminders.",
+   url:"https://play.google.com/store/apps/details?id=com.docalert.myapp",
+   button:"▶ Get it on Google Play",qr:"docalert"}
 ];
 
-var TOOLS = [
-  {icon:"📱", name:"PhoneSummary", version:"v1.0", size:"21 KB",
-   desc:"A quick summary of your phone: battery, storage, memory, network and device info.",
-   repo:"PhoneSummary", qr:"phonesummary", tag:"v1.0", apk:"PhoneSummary-v1.0.apk"},
-  {icon:"🔔", name:"DocAlert", version:"Google Play", size:"Android",
-   desc:"Scan, store and track ID documents — passports, Emirates IDs, licences, visas — with expiry reminders.",
-   url:"https://play.google.com/store/apps/details?id=com.docalert.myapp",
-   button:"▶ Get it on Google Play", qr:"docalert"}
-];
-function render(list, mainId, prefix) {
-  var main = document.getElementById(mainId);
-  list.forEach(function (g) {
-    var url = g.url || ("https://github.com/minhasar/" + g.repo +
-              "/releases/download/" + g.tag + "/" + g.apk);
-    var card = document.createElement("section");
-    card.className = "game";
-    card.innerHTML =
-      '<div class="icon" aria-hidden="true">' + g.icon + '</div>' +
-      '<div class="info"><h3>' + prefix + g.name + '</h3><p>' + g.desc + '</p>' +
-      '<div class="meta">' + g.version + ' · ' + g.size + ' · Android</div></div>' +
-      '<div class="actions">' +
-        '<a class="download" href="' + url + '">' + (g.button || "⬇ Download APK") + '</a>' +
-        '<div class="qr"><img src="qr/' + g.qr + '.svg" alt="QR code to download ' + prefix + g.name + '" width="64" height="64"></div>' +
-        (g.repo ? '<a class="repo" href="https://github.com/minhasar/' + g.repo + '">Source code</a>' : '') +
-      '</div>';
-    main.appendChild(card);
-  });
+function appUrl(a){
+  return a.url || ("https://github.com/minhasar/" + a.repo +
+    "/releases/download/" + a.tag + "/" + a.apk);
 }
-render(GAMES, "games", "NoPop ");
-render(LEARNING, "learning", "");
-render(TOOLS, "tools", "");
+function displayName(a){ return (a.cat === "games" ? "NoPop " : "") + a.name; }
+
+function render(){
+  APPS.forEach(function(a){
+    var card = document.createElement("article");
+    card.className = "card";
+    card.dataset.cat = a.cat;
+    card.dataset.search = (a.name + " " + a.genre + " " + a.desc).toLowerCase();
+    card.innerHTML =
+      (a.featured ? '<span class="badge">★ Popular</span>' : '') +
+      '<div class="card-top"><div class="icon" aria-hidden="true">' + a.icon + '</div>' +
+      '<div><div class="genre">' + a.genre + '</div><h3>' + displayName(a) + '</h3></div></div>' +
+      '<p>' + a.desc + '</p>' +
+      '<div class="meta"><span>' + a.version + '</span><span>' + a.size + '</span><span>Android</span><span>Offline</span></div>' +
+      '<div class="card-actions">' +
+        '<a class="download' + (a.url ? ' play' : '') + '" href="' + appUrl(a) + '">' +
+          (a.button || "⬇ Download APK") + '</a>' +
+        '<div class="qr"><img src="qr/' + a.qr + '.svg" alt="QR code to download ' +
+          displayName(a) + '" width="64" height="64" loading="lazy"><small>Scan to install</small></div>' +
+      '</div>' +
+      (a.repo ? '<a class="source" href="https://github.com/minhasar/' + a.repo + '">Source code on GitHub →</a>' : '');
+    document.getElementById(a.cat + "-grid").appendChild(card);
+  });
+  document.querySelectorAll("[data-section]").forEach(function(sec){
+    var n = sec.querySelectorAll(".card").length;
+    sec.querySelector("[data-count]").textContent = n + (n === 1 ? " app" : " apps");
+  });
+  document.getElementById("stat-games").textContent =
+    APPS.filter(function(a){return a.cat==="games";}).length;
+}
+
+var activeFilter = "all";
+function applyFilter(){
+  var q = document.getElementById("search").value.trim().toLowerCase();
+  var visible = 0;
+  document.querySelectorAll(".card").forEach(function(card){
+    var show = (activeFilter === "all" || card.dataset.cat === activeFilter) &&
+               (!q || card.dataset.search.indexOf(q) !== -1);
+    card.classList.toggle("hidden", !show);
+    if (show) visible++;
+  });
+  document.querySelectorAll("[data-section]").forEach(function(sec){
+    var any = sec.querySelectorAll(".card:not(.hidden)").length > 0;
+    sec.classList.toggle("hidden", !any);
+  });
+  document.getElementById("no-results").style.display = visible ? "none" : "block";
+}
+
+render();
+document.getElementById("search").addEventListener("input", applyFilter);
+document.querySelectorAll(".chip").forEach(function(chip){
+  chip.addEventListener("click", function(){
+    activeFilter = chip.dataset.filter;
+    document.querySelectorAll(".chip").forEach(function(c){
+      c.setAttribute("aria-pressed", c === chip ? "true" : "false");
+    });
+    applyFilter();
+  });
+});
 </script>
 </body>
 </html>
