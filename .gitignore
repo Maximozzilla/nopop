@@ -1,0 +1,10 @@
+# Build artifacts and signing material never belong in a NoPop repo
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
+build/
+.gradle/
+local.properties
+.DS_Store
