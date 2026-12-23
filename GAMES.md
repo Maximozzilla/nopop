@@ -56,6 +56,14 @@ Repository: https://github.com/minhasar/slice-splash-android
 Tap to bake, hire auto bakers, unlock recipes and earn Golden Stars in a cosy idle bakery. 18 goals, offline earnings and a light prestige system.
 Repository: https://github.com/minhasar/tiny-bakery-android
 
+### 🃏 NoPop Pair Parade — v1.0
+A friendly memory-match parade. Flip cards and find the pairs across animal, fruit and space themes. 24 levels from 3 pairs for young children up to 15 pairs, with a brief peek at the start, relaxed and timed modes, stars and unlocks.
+Repository: https://github.com/minhasar/pair-parade-android
+
+### 💎 NoPop Gem Sweep — v1.0
+A minesweeper-style logic game with gems and hidden traps. Dig safe tiles, use the numbers, and flag the traps — long-press or use flag mode. 15 levels across 3 board sizes, first tap always safe, plus a daily board and free play.
+Repository: https://github.com/minhasar/gem-sweep-android
+
 ## Coming soon
 
 New games and apps are added daily — check back often for fresh titles.
