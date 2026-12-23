@@ -8,7 +8,7 @@
 <meta name="author" content="Maximozzilla">
 <meta name="theme-color" content="#0f2a43">
 <link rel="canonical" href="https://minhasar.github.io/nopop/">
-<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NoPop">
 <meta property="og:title" content="NoPop — No ads. No popups. Just play.">
@@ -39,9 +39,10 @@ a{color:var(--teal)}
 nav{position:sticky;top:0;z-index:50;background:rgba(15,42,67,.97);backdrop-filter:blur(8px);
   box-shadow:0 4px 18px rgba(11,31,51,.25)}
 .nav-in{max-width:1120px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:18px}
-.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:900;font-size:1.2rem;letter-spacing:-.01em}
-.brand .pop{color:#2dd4bf}
-.brand-mark{width:34px;height:34px;border-radius:9px;background:#fff;display:grid;place-items:center;flex:0 0 auto}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:900;font-size:1.2rem;letter-spacing:-.01em;line-height:1}
+.wordmark{white-space:nowrap}
+.wordmark .pop{color:#2dd4bf}
+.brand-mark{width:36px;height:36px;border-radius:9px;display:block;flex:0 0 auto}
 .nav-links{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
 .nav-links a{color:#cfe0ef;text-decoration:none;font-weight:650;font-size:.95rem;padding:8px 12px;border-radius:999px}
 .nav-links a:hover{background:rgba(255,255,255,.12);color:#fff}
@@ -65,7 +66,12 @@ nav{position:sticky;top:0;z-index:50;background:rgba(15,42,67,.97);backdrop-filt
 .btn-ghost:hover{border-color:#fff}
 .hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
   border-radius:22px;padding:22px}
-.hero-card img{width:100%;height:auto;border-radius:14px;display:block}
+.brand-lockup{display:flex;align-items:center;justify-content:center;gap:18px;background:var(--navy);border-radius:16px;padding:24px 18px;min-width:0}
+.brand-lockup .brand-mark{width:clamp(54px,18vw,92px);height:clamp(54px,18vw,92px);border-radius:20px}
+.lockup-text{min-width:0}
+.lockup-name{font-size:clamp(1.9rem,9vw,3.6rem);font-weight:900;line-height:.95;letter-spacing:-.025em;color:#fff}
+.lockup-tag{margin-top:9px;color:#fde68a;font-size:clamp(.55rem,2.2vw,.82rem);font-weight:750;letter-spacing:.12em;white-space:nowrap}
+@media(max-width:430px){.brand-lockup{gap:12px;padding:20px 12px}.brand-lockup .brand-mark{border-radius:16px}}
 .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px;text-align:center}
 @media(min-width:520px){.stats{grid-template-columns:repeat(4,1fr)}}
 .stat b{display:block;font-size:1.55rem;line-height:1.1}
@@ -160,6 +166,8 @@ section.block{margin-top:48px}
 footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 20px 36px;text-align:center;color:var(--muted);font-size:.92rem}
 footer a{font-weight:750;text-decoration:none}
 footer a:hover{text-decoration:underline}
+footer .wordmark{color:var(--navy)}
+footer .wordmark .pop{color:var(--teal)}
 .hidden{display:none !important}
 @media(max-width:640px){
   .nav-links a{padding:8px 8px;font-size:.9rem}
@@ -175,10 +183,8 @@ footer a:hover{text-decoration:underline}
 <nav aria-label="Main">
   <div class="nav-in">
     <a class="brand" href="#top" aria-label="NoPop home">
-      <span class="brand-mark" aria-hidden="true">
-        <svg width="24" height="24" viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="28" rx="6" fill="#0f2a43"/><rect x="6" y="10" width="36" height="9" rx="4" fill="#14b8a6"/><circle cx="24" cy="26" r="15" fill="none" stroke="#ef4444" stroke-width="5"/><line x1="13" y1="37" x2="35" y2="15" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/></svg>
-      </span>
-      No<span class="pop">Pop</span>
+      <img class="brand-mark" src="mark.svg" alt="" width="36" height="36" aria-hidden="true">
+      <span class="wordmark">No<span class="pop">Pop</span></span>
     </a>
     <div class="nav-links">
       <a href="#games">Games</a>
@@ -211,7 +217,13 @@ footer a:hover{text-decoration:underline}
       </div>
     </div>
     <div class="hero-card">
-      <img src="logo.svg" alt="NoPop — ad-free games and apps logo" width="640" height="200">
+      <div class="brand-lockup" role="img" aria-label="NoPop — ad-free games and apps">
+        <img class="brand-mark" src="mark.svg" alt="" width="92" height="92" aria-hidden="true">
+        <div class="lockup-text" aria-hidden="true">
+          <div class="lockup-name wordmark">No<span class="pop">Pop</span></div>
+          <div class="lockup-tag">AD-FREE GAMES AND APPS</div>
+        </div>
+      </div>
       <div class="stats">
         <div class="stat"><b id="stat-games">18</b><span>Games</span></div>
         <div class="stat"><b>5</b><span>Apps &amp; tools</span></div>
@@ -292,7 +304,7 @@ footer a:hover{text-decoration:underline}
 </main>
 
 <footer>
-  <b>NoPop by Maximozzilla</b> — No ads. No popups. Just play.<br>
+  <b><span class="wordmark">No<span class="pop">Pop</span></span> by Maximozzilla</b> — No ads. No popups. Just play.<br>
   <a href="https://github.com/minhasar/nopop">Source &amp; releases</a> ·
   <a href="https://github.com/minhasar">More by Maximozzilla</a> ·
   <a href="#top">Back to top</a>
