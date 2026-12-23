@@ -36,13 +36,15 @@ Repository: https://github.com/minhasar/tile-trio-android
 A reef bubble shooter. Drag to aim with a bounce preview, match three or more to pop, and drop floating clusters. 30 levels from shallow lagoon to midnight trench, including star-bubble rescue levels.
 Repository: https://github.com/minhasar/bubble-reef-android
 
+### 🔤 NoPop Word Wander — v1.0
+Swipe through the letter wheel to find hidden words and fill the crossword, from sunny beaches to the stars. 40 travel levels across 5 zones, bonus words, free hints, stars and unlocks — no way to lose.
+Repository: https://github.com/minhasar/word-wander-android
+
+### 🌈 NoPop Rainbow Bottles — v1.0
+A calm water-sort puzzle. Tap a bottle, tap another to pour, and sort every colour into its own bottle. 40 levels across 5 zones, colour-blind friendly symbols, unlimited undo and free hints.
+Repository: https://github.com/minhasar/rainbow-bottles-android
+
 ## Coming soon
-
-### 🔤 Word Wander
-Swipe letters to fill a travel crossword. 40 levels.
-
-### 🌈 Rainbow Bottles
-Water sort puzzle. Pour colours between bottles until each holds a single colour. 40 levels.
 
 ### 🏗️ Sky Stack
 One-tap tower timing. Stack sliding blocks as high as you can. 15 levels + Endless.

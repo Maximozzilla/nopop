@@ -30,8 +30,8 @@ NoPop is a family of free, ad-free Android games. Every game is built around one
 | ➡️ Arrow Escape | Arrow puzzle | 30 levels | v1.0 | [⬇ APK](https://github.com/minhasar/arrow-escape-android/releases/download/v1.0/ArrowEscape-v1.0.apk) | [arrow-escape-android](https://github.com/minhasar/arrow-escape-android) | ✅ Ready |
 | 🀄 Tile Trio | Triple tile match | 30 levels | v1.0 | [⬇ APK](https://github.com/minhasar/tile-trio-android/releases/download/v1.0/TileTrio-v1.0.apk) | [tile-trio-android](https://github.com/minhasar/tile-trio-android) | ✅ Ready |
 | 🫧 Bubble Reef | Bubble shooter | 30 reef levels | v1.0 | [⬇ APK](https://github.com/minhasar/bubble-reef-android/releases/download/v1.0/BubbleReef-v1.0.apk) | [bubble-reef-android](https://github.com/minhasar/bubble-reef-android) | ✅ Ready |
-| 🔤 Word Wander | Word crossword | 40 travel levels | — | — | Coming soon | 🔨 Building |
-| 🌈 Rainbow Bottles | Water sort puzzle | 40 levels | — | — | Coming soon | 🔨 Building |
+| 🔤 Word Wander | Word crossword | 40 travel levels, 5 zones | v1.0 | [⬇ APK](https://github.com/minhasar/word-wander-android/releases/download/v1.0/WordWander-v1.0.apk) | [word-wander-android](https://github.com/minhasar/word-wander-android) | ✅ Ready |
+| 🌈 Rainbow Bottles | Water sort puzzle | 40 levels, 5 zones | v1.0 | [⬇ APK](https://github.com/minhasar/rainbow-bottles-android/releases/download/v1.0/RainbowBottles-v1.0.apk) | [rainbow-bottles-android](https://github.com/minhasar/rainbow-bottles-android) | ✅ Ready |
 | 🏗️ Sky Stack | Tower timing | 15 levels + Endless | — | — | Coming soon | 🔨 Building |
 | 🍉 Slice Splash | Fruit slice | 15 timed levels + Arcade | — | — | Coming soon | 🔨 Building |
 
