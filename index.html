@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NoPop — Download ad-free games</title>
+<meta name="description" content="NoPop ad-free Android games. No ads. No popups. Just play. Download the APK and install on your phone.">
+<meta name="theme-color" content="#0f2a43">
+<style>
+  :root{
+    --navy:#0f2a43; --slate:#1e3a52; --slate2:#2b4a66;
+    --sand:#fde68a; --sand2:#fef3c7; --teal:#14b8a6; --teal2:#2dd4bf;
+    --ink:#f8fafc; --muted:#b8c7d6; --card:#16334e; --line:#2b4a66;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    background:linear-gradient(180deg,var(--navy) 0%,#0b1f33 100%);
+    color:var(--ink); min-height:100dvh;
+    padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap{max-width:720px; margin:0 auto; padding:20px 16px 40px}
+  header{text-align:center; padding:12px 0 4px}
+  header img{width:min(340px,86vw); height:auto; border-radius:18px}
+  .tagline{font-size:1.25rem; font-weight:800; margin:14px 0 4px}
+  .tagline .teal{color:var(--teal2)}
+  .sub{color:var(--muted); margin:0 0 18px; line-height:1.45}
+  .promise{
+    display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:0 0 22px;
+  }
+  .promise span{
+    background:var(--slate); border:1px solid var(--line); color:var(--sand2);
+    border-radius:999px; padding:6px 12px; font-size:.85rem; font-weight:700;
+  }
+  h2{font-size:1.05rem; letter-spacing:.04em; text-transform:uppercase; color:var(--sand); margin:26px 0 12px}
+  .game{
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:16px; margin:0 0 14px; display:flex; gap:14px; align-items:center;
+  }
+  .icon{
+    flex:0 0 56px; width:56px; height:56px; border-radius:16px;
+    background:var(--slate2); display:flex; align-items:center; justify-content:center;
+    font-size:30px;
+  }
+  .info{flex:1 1 auto; min-width:0}
+  .info h3{margin:0 0 2px; font-size:1.08rem}
+  .info p{margin:0; color:var(--muted); font-size:.9rem; line-height:1.4}
+  .meta{color:var(--sand); font-size:.8rem; font-weight:700; margin-top:5px}
+  .actions{flex:0 0 auto; display:flex; flex-direction:column; align-items:center; gap:8px}
+  a.download{
+    display:inline-block; background:var(--teal); color:#04241f; text-decoration:none;
+    font-weight:900; font-size:1rem; padding:14px 18px; border-radius:14px;
+    min-height:52px; line-height:1.2; text-align:center;
+    box-shadow:0 6px 18px rgba(20,184,166,.35);
+  }
+  a.download:active{transform:scale(.98)}
+  a.repo{color:var(--muted); font-size:.8rem; text-decoration:none}
+  a.repo:hover{color:var(--teal2)}
+  .qr{width:72px; height:72px; border-radius:10px; background:#fff; padding:4px}
+  .qr img{width:100%; height:100%; display:block}
+  ol.steps{margin:0; padding-left:22px; line-height:1.65; color:var(--ink)}
+  ol.steps li{margin:0 0 8px}
+  ol.steps b{color:var(--sand)}
+  .note{
+    background:var(--slate); border:1px solid var(--line); border-radius:14px;
+    padding:14px 16px; color:var(--muted); line-height:1.55; font-size:.92rem;
+  }
+  footer{text-align:center; color:var(--muted); font-size:.85rem; margin-top:30px; line-height:1.6}
+  footer a{color:var(--teal2)}
+  @media (max-width:520px){
+    .game{flex-wrap:wrap}
+    .actions{flex-direction:row; width:100%; justify-content:space-between}
+    a.download{flex:1 1 auto}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="logo.svg" alt="NoPop — ad-free games">
+    <p class="tagline">No ads. No popups. <span class="teal">Just play.</span></p>
+    <p class="sub">Free Android games by Minhas. Tap Download, install the APK on your phone, and play — offline, no accounts, no timers.</p>
+    <div class="promise">
+      <span>🚫 No ads</span><span>🚫 No popups</span><span>📴 Works offline</span><span>👨‍👩‍👧‍👦 Family friendly</span>
+    </div>
+  </header>
+
+  <h2>Download games</h2>
+  <main id="games"></main>
+
+  <h2>How to install</h2>
+  <ol class="steps">
+    <li><b>Tap Download APK</b> for the game you want. The file is tiny (under 110 KB).</li>
+    <li><b>Open the downloaded file</b> from your browser or notification shade.</li>
+    <li>First time only: Android may ask to <b>allow installs from your browser</b>. Tap <b>Settings → Allow</b>, then go back. You only do this once.</li>
+    <li>Tap <b>Install</b>, then <b>Open</b>. Done — the game is on your home screen.</li>
+  </ol>
+  <p class="note">Updating later is just as easy: download the newer APK and install it over the old one. Your levels, stars and progress stay saved.</p>
+
+  <footer>
+    NoPop games are original, ad-free and free.<br>
+    Source code: <a href="https://github.com/minhasar/nopop">github.com/minhasar/nopop</a>
+  </footer>
+</div>
+
+<script>
+/* Download links point at GitHub Release assets; QR codes encode the same URLs. */
+var GAMES = [
+  {icon:"🎹", name:"Piano Tiles", version:"v3.1", size:"42 KB",
+   desc:"Tap the tiles, play the melody. 70 fast songs, 2x–5x speed ramp, background beats.",
+   repo:"piano-tiles-android", qr:"piano-tiles", tag:"v3.1", apk:"PianoTiles-v3.1.apk"},
+  {icon:"🏃", name:"Go Run Jr", version:"v2.1", size:"95 KB",
+   desc:"Three-track railway runner. 8 levels + Endless, 3 lives, turbo and magnet.",
+   repo:"go-run-jr-android", qr:"go-run-jr", tag:"v2.1", apk:"GoRunJr-v2.1.apk"},
+  {icon:"💎", name:"Jewel Grove", version:"v1.1", size:"103 KB",
+   desc:"Garden match-3 with cascades and star gems. 30 levels, 5 themes.",
+   repo:"jewel-grove-android", qr:"jewel-grove", tag:"v1.1", apk:"JewelGrove-v1.1.apk"},
+  {icon:"🧱", name:"Brick Bash", version:"v1.0", size:"54 KB",
+   desc:"Classic brick breaker. 24 levels, 6 power-ups including multi-ball and fireball.",
+   repo:"brick-bash-android", qr:"brick-bash", tag:"v1.0", apk:"BrickBash-v1.0.apk"},
+  {icon:"🐍", name:"Snake Safari", version:"v1.0", size:"87 KB",
+   desc:"Snake across savanna, jungle and desert. 15 levels + Endless Safari.",
+   repo:"snake-safari-android", qr:"snake-safari", tag:"v1.0", apk:"SnakeSafari-v1.0.apk"},
+  {icon:"➡️", name:"Arrow Escape", version:"v1.0", size:"66 KB",
+   desc:"Calm arrow puzzle — slide arrows off the board in the right order. 30 levels.",
+   repo:"arrow-escape-android", qr:"arrow-escape", tag:"v1.0", apk:"ArrowEscape-v1.0.apk"},
+  {icon:"🀄", name:"Tile Trio", version:"v1.0", size:"75 KB",
+   desc:"Triple tile match into a 7-slot tray. 30 levels, undo and hints.",
+   repo:"tile-trio-android", qr:"tile-trio", tag:"v1.0", apk:"TileTrio-v1.0.apk"},
+  {icon:"🫧", name:"Bubble Reef", version:"v1.0", size:"91 KB",
+   desc:"Reef bubble shooter with bounce preview and star rescues. 30 levels.",
+   repo:"bubble-reef-android", qr:"bubble-reef", tag:"v1.0", apk:"BubbleReef-v1.0.apk"}
+];
+
+var main = document.getElementById("games");
+GAMES.forEach(function (g) {
+  var url = "https://github.com/minhasar/" + g.repo +
+            "/releases/download/" + g.tag + "/" + g.apk;
+  var card = document.createElement("section");
+  card.className = "game";
+  card.innerHTML =
+    '<div class="icon" aria-hidden="true">' + g.icon + '</div>' +
+    '<div class="info"><h3>NoPop ' + g.name + '</h3><p>' + g.desc + '</p>' +
+    '<div class="meta">' + g.version + ' · ' + g.size + ' · Android</div></div>' +
+    '<div class="actions">' +
+      '<a class="download" href="' + url + '">⬇ Download APK</a>' +
+      '<div class="qr"><img src="qr/' + g.qr + '.svg" alt="QR code to download NoPop ' + g.name + '" width="64" height="64"></div>' +
+      '<a class="repo" href="https://github.com/minhasar/' + g.repo + '">Source code</a>' +
+    '</div>';
+  main.appendChild(card);
+});
+</script>
+</body>
+</html>

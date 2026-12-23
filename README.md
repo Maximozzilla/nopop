@@ -14,22 +14,26 @@ NoPop is a family of free, ad-free Android games. Every game is built around one
 - **Fully offline** — every game works without an internet connection.
 - **Free** — complete games, not demos.
 
+## Download
+
+**[⬇ Download NoPop games for Android](https://minhasar.github.io/nopop/)** — tap Download APK on your phone, allow installs from your browser once, tap Install. Or use the per-game links below.
+
 ## Games
 
-| Game | Genre | Content | Version | Repository | Status |
-|---|---|---|---|---|---|
-| 🎹 Piano Tiles | Rhythm tiles | 70 fast songs, 7 levels, 2x–5x speed ramp, background beats | v3.1 | [piano-tiles-android](https://github.com/minhasar/piano-tiles-android) | ✅ Ready |
-| 🏃 Go Run Jr | 3-lane runner | 8 levels + Endless | v2.1 | [go-run-jr-android](https://github.com/minhasar/go-run-jr-android) | ✅ Ready |
-| 💎 Jewel Grove | Match-3 | 30 levels, 5 garden themes | v1.1 | [jewel-grove-android](https://github.com/minhasar/jewel-grove-android) | ✅ Ready |
-| 🧱 Brick Bash | Brick breaker | 24 levels, 6 power-ups | v1.0 | [brick-bash-android](https://github.com/minhasar/brick-bash-android) | ✅ Ready |
-| 🐍 Snake Safari | Snake | 15 levels + Endless | v1.0 | [snake-safari-android](https://github.com/minhasar/snake-safari-android) | ✅ Ready |
-| ➡️ Arrow Escape | Arrow puzzle | 30 levels | v1.0 | [arrow-escape-android](https://github.com/minhasar/arrow-escape-android) | ✅ Ready |
-| 🀄 Tile Trio | Triple tile match | 30 levels | v1.0 | [tile-trio-android](https://github.com/minhasar/tile-trio-android) | ✅ Ready |
-| 🫧 Bubble Reef | Bubble shooter | 30 reef levels | v1.0 | [bubble-reef-android](https://github.com/minhasar/bubble-reef-android) | ✅ Ready |
-| 🔤 Word Wander | Word crossword | 40 travel levels | — | Coming soon | 🔨 Building |
-| 🌈 Rainbow Bottles | Water sort puzzle | 40 levels | — | Coming soon | 🔨 Building |
-| 🏗️ Sky Stack | Tower timing | 15 levels + Endless | — | Coming soon | 🔨 Building |
-| 🍉 Slice Splash | Fruit slice | 15 timed levels + Arcade | — | Coming soon | 🔨 Building |
+| Game | Genre | Content | Version | Download | Repository | Status |
+|---|---|---|---|---|---|---|
+| 🎹 Piano Tiles | Rhythm tiles | 70 fast songs, 7 levels, 2x–5x speed ramp, background beats | v3.1 | [⬇ APK](https://github.com/minhasar/piano-tiles-android/releases/download/v3.1/PianoTiles-v3.1.apk) | [piano-tiles-android](https://github.com/minhasar/piano-tiles-android) | ✅ Ready |
+| 🏃 Go Run Jr | 3-lane runner | 8 levels + Endless | v2.1 | [⬇ APK](https://github.com/minhasar/go-run-jr-android/releases/download/v2.1/GoRunJr-v2.1.apk) | [go-run-jr-android](https://github.com/minhasar/go-run-jr-android) | ✅ Ready |
+| 💎 Jewel Grove | Match-3 | 30 levels, 5 garden themes | v1.1 | [⬇ APK](https://github.com/minhasar/jewel-grove-android/releases/download/v1.1/JewelGrove-v1.1.apk) | [jewel-grove-android](https://github.com/minhasar/jewel-grove-android) | ✅ Ready |
+| 🧱 Brick Bash | Brick breaker | 24 levels, 6 power-ups | v1.0 | [⬇ APK](https://github.com/minhasar/brick-bash-android/releases/download/v1.0/BrickBash-v1.0.apk) | [brick-bash-android](https://github.com/minhasar/brick-bash-android) | ✅ Ready |
+| 🐍 Snake Safari | Snake | 15 levels + Endless | v1.0 | [⬇ APK](https://github.com/minhasar/snake-safari-android/releases/download/v1.0/SnakeSafari-v1.0.apk) | [snake-safari-android](https://github.com/minhasar/snake-safari-android) | ✅ Ready |
+| ➡️ Arrow Escape | Arrow puzzle | 30 levels | v1.0 | [⬇ APK](https://github.com/minhasar/arrow-escape-android/releases/download/v1.0/ArrowEscape-v1.0.apk) | [arrow-escape-android](https://github.com/minhasar/arrow-escape-android) | ✅ Ready |
+| 🀄 Tile Trio | Triple tile match | 30 levels | v1.0 | [⬇ APK](https://github.com/minhasar/tile-trio-android/releases/download/v1.0/TileTrio-v1.0.apk) | [tile-trio-android](https://github.com/minhasar/tile-trio-android) | ✅ Ready |
+| 🫧 Bubble Reef | Bubble shooter | 30 reef levels | v1.0 | [⬇ APK](https://github.com/minhasar/bubble-reef-android/releases/download/v1.0/BubbleReef-v1.0.apk) | [bubble-reef-android](https://github.com/minhasar/bubble-reef-android) | ✅ Ready |
+| 🔤 Word Wander | Word crossword | 40 travel levels | — | — | Coming soon | 🔨 Building |
+| 🌈 Rainbow Bottles | Water sort puzzle | 40 levels | — | — | Coming soon | 🔨 Building |
+| 🏗️ Sky Stack | Tower timing | 15 levels + Endless | — | — | Coming soon | 🔨 Building |
+| 🍉 Slice Splash | Fruit slice | 15 timed levels + Arcade | — | — | Coming soon | 🔨 Building |
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 
