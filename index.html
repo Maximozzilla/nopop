@@ -66,7 +66,8 @@ nav{position:sticky;top:0;z-index:50;background:rgba(15,42,67,.97);backdrop-filt
 .hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
   border-radius:22px;padding:22px}
 .hero-card img{width:100%;height:auto;border-radius:14px;display:block}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px;text-align:center}
+@media(min-width:520px){.stats{grid-template-columns:repeat(4,1fr)}}
 .stat b{display:block;font-size:1.55rem;line-height:1.1}
 .stat span{color:#bcd2e6;font-size:.82rem;font-weight:650}
 .promise{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
@@ -214,6 +215,7 @@ footer a:hover{text-decoration:underline}
       <div class="stats">
         <div class="stat"><b id="stat-games">13</b><span>Games</span></div>
         <div class="stat"><b>4</b><span>Apps &amp; tools</span></div>
+        <div class="stat"><b id="stat-downloads">54</b><span>Downloads</span></div>
         <div class="stat"><b>0</b><span>Ads, ever</span></div>
       </div>
     </div>
@@ -369,7 +371,8 @@ function render(){
       '<div class="card-top"><div class="icon" aria-hidden="true">' + a.icon + '</div>' +
       '<div><div class="genre">' + a.genre + '</div><h3>' + displayName(a) + '</h3></div></div>' +
       '<p>' + a.desc + '</p>' +
-      '<div class="meta"><span>' + a.version + '</span><span>' + a.size + '</span><span>Android</span><span>Offline</span></div>' +
+       '<div class="meta"><span>' + a.version + '</span><span>' + a.size + '</span><span>Android</span><span>Offline</span>' +
+        (a.repo ? '<span data-downloads="' + a.repo + '"></span>' : '') + '</div>' +
       '<div class="card-actions">' +
         '<a class="download' + (a.url ? ' play' : '') + '" href="' + appUrl(a) + '">' +
           (a.button || "⬇ Download APK") + '</a>' +
@@ -405,6 +408,55 @@ function applyFilter(){
 }
 
 render();
+
+/* Download counts: GitHub tracks release asset downloads (download_count).
+   Show a static snapshot immediately, then refresh live from the GitHub API
+   (unauthenticated, cached in localStorage for 1 hour to respect rate limits).
+   Any fetch failure keeps the snapshot, so counts never break the page. */
+var STATIC_COUNTS = {"piano-tiles-android":5,"go-run-jr-android":3,"jewel-grove-android":5,
+"brick-bash-android":3,"snake-safari-android":3,"arrow-escape-android":3,"tile-trio-android":1,
+"bubble-reef-android":2,"word-wander-android":3,"rainbow-bottles-android":2,"sky-stack-android":4,
+"slice-splash-android":4,"tiny-bakery-android":10,"BesTeam":2,"ScoolDay":2,"PhoneSummary":2};
+function showCounts(counts){
+  var total = 0;
+  APPS.forEach(function(a){
+    if (!a.repo || typeof counts[a.repo] !== "number") return;
+    total += counts[a.repo];
+    document.querySelectorAll('[data-downloads="' + a.repo + '"]').forEach(function(el){
+      el.textContent = "⬇ " + counts[a.repo].toLocaleString() +
+        (counts[a.repo] === 1 ? " download" : " downloads");
+    });
+  });
+  var el = document.getElementById("stat-downloads");
+  if (el && total > 0) el.textContent = total.toLocaleString();
+}
+function refreshCounts(){
+  var repos = APPS.filter(function(a){return a.repo;}).map(function(a){return a.repo;});
+  try {
+    var cached = JSON.parse(localStorage.getItem("nopop-download-counts") || "null");
+    if (cached && Date.now() - cached.at < 3600000) { showCounts(cached.counts); return; }
+  } catch(e) {}
+  var counts = Object.assign({}, STATIC_COUNTS);
+  Promise.all(repos.map(function(repo){
+    return fetch("https://api.github.com/repos/minhasar/" + repo + "/releases?per_page=100")
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(rels){
+        if (!rels) return;
+        var n = 0;
+        rels.forEach(function(rel){ (rel.assets || []).forEach(function(asset){
+          if (/\.apk$/i.test(asset.name)) n += asset.download_count || 0;
+        });});
+        counts[repo] = n;
+      }).catch(function(){});
+  })).then(function(){
+    showCounts(counts);
+    try { localStorage.setItem("nopop-download-counts",
+      JSON.stringify({at: Date.now(), counts: counts})); } catch(e) {}
+  });
+}
+showCounts(STATIC_COUNTS);
+refreshCounts();
+
 document.getElementById("search").addEventListener("input", applyFilter);
 document.querySelectorAll(".chip").forEach(function(chip){
   chip.addEventListener("click", function(){
