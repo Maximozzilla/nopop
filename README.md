@@ -41,6 +41,8 @@ See [GAMES.md](GAMES.md) for a short description of each game.
 
 | App | What it is | Download | Repository |
 |---|---|---|---|
+| 🎓 Prof. PM | PMP study aid — lessons, practice questions and weak-spot tracking | [⬇ APK v1.0](https://github.com/minhasar/BesTeam/releases/download/v1.0/ProfPM-v1.0.apk) | [BesTeam](https://github.com/minhasar/BesTeam) |
+| 🏫 ScoolDay | Student learning games with XP and levels | [⬇ APK v1.0](https://github.com/minhasar/ScoolDay/releases/download/v1.0/ScoolDay-v1.0.apk) | [ScoolDay](https://github.com/minhasar/ScoolDay) |
 | 📱 PhoneSummary | Phone summary — battery, storage, memory, network and device info | [⬇ APK v1.0](https://github.com/minhasar/PhoneSummary/releases/download/v1.0/PhoneSummary-v1.0.apk) | [PhoneSummary](https://github.com/minhasar/PhoneSummary) |
 | 🔔 DocAlert | Scan, store and track ID documents — passports, Emirates IDs, licences, visas — with expiry reminders | [▶ Google Play](https://play.google.com/store/apps/details?id=com.docalert.myapp) | — |
 

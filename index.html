@@ -89,6 +89,9 @@
   <h2>Download games</h2>
   <main id="games"></main>
 
+  <h2>Learning apps</h2>
+  <main id="learning"></main>
+
   <h2>Tools</h2>
   <main id="tools"></main>
 
@@ -136,6 +139,15 @@ var GAMES = [
    repo:"bubble-reef-android", qr:"bubble-reef", tag:"v1.0", apk:"BubbleReef-v1.0.apk"}
 ];
 
+var LEARNING = [
+  {icon:"🎓", name:"Prof. PM", version:"v1.0", size:"20 MB",
+   desc:"PMP study aid — lessons, practice questions, weak-spot tracking and achievements. Works offline.",
+   repo:"BesTeam", qr:"profpm", tag:"v1.0", apk:"ProfPM-v1.0.apk"},
+  {icon:"🏫", name:"ScoolDay", version:"v1.0", size:"72 MB",
+   desc:"Learning games for students — earn XP, climb levels and track game scores.",
+   repo:"ScoolDay", qr:"scoolday", tag:"v1.0", apk:"ScoolDay-v1.0.apk"}
+];
+
 var TOOLS = [
   {icon:"📱", name:"PhoneSummary", version:"v1.0", size:"21 KB",
    desc:"A quick summary of your phone: battery, storage, memory, network and device info.",
@@ -165,6 +177,7 @@ function render(list, mainId, prefix) {
   });
 }
 render(GAMES, "games", "NoPop ");
+render(LEARNING, "learning", "");
 render(TOOLS, "tools", "");
 </script>
 </body>
