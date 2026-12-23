@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.svg" alt="NoPop — Ad-Free Games" width="520"></p>
+<p align="center"><img src="logo.svg" alt="NoPop — Ad-Free Games and Apps" width="520"></p>
 
 <h1 align="center">NoPop</h1>
 
