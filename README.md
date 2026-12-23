@@ -42,6 +42,7 @@ See [GAMES.md](GAMES.md) for a short description of each game.
 | App | What it is | Download | Repository |
 |---|---|---|---|
 | 📱 PhoneSummary | Phone summary — battery, storage, memory, network and device info | [⬇ APK v1.0](https://github.com/minhasar/PhoneSummary/releases/download/v1.0/PhoneSummary-v1.0.apk) | [PhoneSummary](https://github.com/minhasar/PhoneSummary) |
+| 🔔 DocAlert | Scan, store and track ID documents — passports, Emirates IDs, licences, visas — with expiry reminders | [▶ Google Play](https://play.google.com/store/apps/details?id=com.docalert.myapp) | — |
 
 ## Build a game
 

@@ -139,13 +139,17 @@ var GAMES = [
 var TOOLS = [
   {icon:"📱", name:"PhoneSummary", version:"v1.0", size:"21 KB",
    desc:"A quick summary of your phone: battery, storage, memory, network and device info.",
-   repo:"PhoneSummary", qr:"phonesummary", tag:"v1.0", apk:"PhoneSummary-v1.0.apk"}
+   repo:"PhoneSummary", qr:"phonesummary", tag:"v1.0", apk:"PhoneSummary-v1.0.apk"},
+  {icon:"🔔", name:"DocAlert", version:"Google Play", size:"Android",
+   desc:"Scan, store and track ID documents — passports, Emirates IDs, licences, visas — with expiry reminders.",
+   url:"https://play.google.com/store/apps/details?id=com.docalert.myapp",
+   button:"▶ Get it on Google Play", qr:"docalert"}
 ];
 function render(list, mainId, prefix) {
   var main = document.getElementById(mainId);
   list.forEach(function (g) {
-    var url = "https://github.com/minhasar/" + g.repo +
-              "/releases/download/" + g.tag + "/" + g.apk;
+    var url = g.url || ("https://github.com/minhasar/" + g.repo +
+              "/releases/download/" + g.tag + "/" + g.apk);
     var card = document.createElement("section");
     card.className = "game";
     card.innerHTML =
@@ -153,9 +157,9 @@ function render(list, mainId, prefix) {
       '<div class="info"><h3>' + prefix + g.name + '</h3><p>' + g.desc + '</p>' +
       '<div class="meta">' + g.version + ' · ' + g.size + ' · Android</div></div>' +
       '<div class="actions">' +
-        '<a class="download" href="' + url + '">⬇ Download APK</a>' +
+        '<a class="download" href="' + url + '">' + (g.button || "⬇ Download APK") + '</a>' +
         '<div class="qr"><img src="qr/' + g.qr + '.svg" alt="QR code to download ' + prefix + g.name + '" width="64" height="64"></div>' +
-        '<a class="repo" href="https://github.com/minhasar/' + g.repo + '">Source code</a>' +
+        (g.repo ? '<a class="repo" href="https://github.com/minhasar/' + g.repo + '">Source code</a>' : '') +
       '</div>';
     main.appendChild(card);
   });
