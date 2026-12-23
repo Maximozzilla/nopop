@@ -4,19 +4,19 @@
 
 <p align="center"><strong>No ads. No popups. Just play.</strong></p>
 
-NoPop is a family of free, ad-free Android games. Every game is built around one simple promise: the game never interrupts you.
+NoPop is a family of free, ad-free Android games and apps. Everything is built around one simple promise: it never interrupts you.
 
 ## The NoPop promise
 
 - **No ads** — ever. No banners, no video ads, no rewarded ads.
-- **No popups** — nothing covers the screen while you play. Scores live in a small corner display.
-- **No accounts, no timers, no energy systems** — open the game and play.
-- **Fully offline** — every game works without an internet connection.
-- **Free** — complete games, not demos.
+- **No popups** — nothing covers the screen while you play or learn. Scores live in a small corner display.
+- **No accounts, no timers, no energy systems** — open the game or app and get straight in.
+- **Fully offline** — every game and app works without an internet connection.
+- **Free** — complete games and apps, not demos.
 
 ## Download
 
-**[⬇ Download NoPop games for Android](https://minhasar.github.io/nopop/)** — tap Download APK on your phone, allow installs from your browser once, tap Install. Or use the per-game links below.
+**[⬇ Download NoPop games and apps for Android](https://minhasar.github.io/nopop/)** — tap Download APK on your phone, allow installs from your browser once, tap Install. Or use the per-game links below.
 
 ## Games
 
