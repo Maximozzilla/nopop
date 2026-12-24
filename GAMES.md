@@ -104,3 +104,7 @@ Garden tower defence across 12 gardens. [⬇ APK](https://github.com/maximozzill
 
 ### 🌀 NoPop Maze Dash — v1.0
 Maze racing across 30 mazes with keys, spikes and ghost-best times. [⬇ APK](https://github.com/maximozzilla/maze-dash-android/releases/download/v1.0/MazeDash-v1.0.apk)
+
+### 🦉 NoPop Number Quest Jr — v1.0
+A friendly maths adventure for kids aged 7–12. Join Professor Hoot across 5 magical worlds and 30 levels of addition, subtraction, multiplication and division, earning stars and badges. Questions adapt gently, wrong answers are never punished, and there are no timers. [⬇ APK](https://github.com/maximozzilla/number-quest-jr-android/releases/download/v1.0/NumberQuestJr-v1.0.apk)
+Repository: https://github.com/maximozzilla/number-quest-jr-android

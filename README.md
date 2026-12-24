@@ -52,6 +52,7 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 🎨 Draw & Guess Party | Party drawing | 2–4 players pass-and-play, 72 prompts | v1.0 | [⬇ APK](https://github.com/maximozzilla/draw-guess-party-android/releases/download/v1.0/DrawGuessParty-v1.0.apk) | [draw-guess-party-android](https://github.com/maximozzilla/draw-guess-party-android) | ✅ Ready |
 | 🗼 Tower Guard | Tower defence | 12 gardens, 4 towers, boss beetle | v1.0 | [⬇ APK](https://github.com/maximozzilla/tower-guard-android/releases/download/v1.0/TowerGuard-v1.0.apk) | [tower-guard-android](https://github.com/maximozzilla/tower-guard-android) | ✅ Ready |
 | 🌀 Maze Dash | Maze racing | 30 mazes, keys, spikes, ghost-best | v1.0 | [⬇ APK](https://github.com/maximozzilla/maze-dash-android/releases/download/v1.0/MazeDash-v1.0.apk) | [maze-dash-android](https://github.com/maximozzilla/maze-dash-android) | ✅ Ready |
+| 🦉 Number Quest Jr | Kids maths adventure | 5 worlds, 30 levels, ages 7–12, stars & badges, no timers | v1.0 | [⬇ APK](https://github.com/maximozzilla/number-quest-jr-android/releases/download/v1.0/NumberQuestJr-v1.0.apk) | [number-quest-jr-android](https://github.com/maximozzilla/number-quest-jr-android) | ✅ Ready |
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 
