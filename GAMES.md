@@ -64,8 +64,8 @@ Repository: https://github.com/minhasar/pair-parade-android
 A minesweeper-style logic game with gems and hidden traps. Dig safe tiles, use the numbers, and flag the traps — long-press or use flag mode. 15 levels across 3 board sizes, first tap always safe, plus a daily board and free play.
 Repository: https://github.com/minhasar/gem-sweep-android
 
-### 🏴‍☠️ NoPop Catapult Cove — v1.0
-A pirate-cove physics catapult game. Drag back, aim and launch rocks, splitting coconuts, exploding powder barrels and bouncy melons to topple wood, glass and stone forts and knock every golden barrel down. 30 levels across Sandy Cove, Palm Cliffs and Skull Bay.
+### 🏴‍☠️ NoPop Catapult Cove — v2.0
+A slingshot physics demolition game. Pull back, aim and launch your crew — Pip dashes, Mira splits, Boomer explodes, Juno slams, Ember bursts into fire — tap mid-flight for abilities and topple the Snortle forts. Real rotating destruction physics, camera follow, 40 levels across Dawn Cove, Ember Cliffs, Iron Reef and Storm Bay, boss forts and upgrades.
 Repository: https://github.com/minhasar/catapult-cove-android
 
 ### 🏀 NoPop Hoop Hero — v1.0
