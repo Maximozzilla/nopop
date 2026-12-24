@@ -76,6 +76,10 @@ Repository: https://github.com/minhasar/hoop-hero-android
 Classic checkers in a sunny cove. Play the computer on Easy, Medium or Hard, ask for a hint, choose whether captures are forced, or pass-and-play with a friend on the same phone. Multi-jumps, kings and a friendly draw rule.
 Repository: https://github.com/minhasar/checkers-cove-android
 
+### ♠️ NoPop Card Cove — v1.0
+Klondike solitaire by the sea. Draw 1 for a relaxed game or draw 3 for the classic challenge, play the daily deal, and use hints, undo and the gentle send-home helper whenever you like. Tap to move, double-tap to send a card home, win stats and stars, automatic save.
+Repository: https://github.com/minhasar/card-cove-android
+
 ## Tools & learning
 
 ### ⭐ NoPop Star Habits — v1.0

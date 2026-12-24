@@ -45,6 +45,7 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 🏴‍☠️ Catapult Cove | Physics catapult | 30 levels, 4 shot types, toppling forts | v1.0 | [⬇ APK](https://github.com/minhasar/catapult-cove-android/releases/download/v1.0/CatapultCove-v1.0.apk) | [catapult-cove-android](https://github.com/minhasar/catapult-cove-android) | ✅ Ready |
 | 🏀 Hoop Hero | Basketball flick shots | 24 courts, swish streaks, moving hoop, timed + trick shots | v1.0 | [⬇ APK](https://github.com/minhasar/hoop-hero-android/releases/download/v1.0/HoopHero-v1.0.apk) | [hoop-hero-android](https://github.com/minhasar/hoop-hero-android) | ✅ Ready |
 | 🔴 Checkers Cove | Checkers board game | Vs computer (3 difficulties), hints, forced-capture toggle, pass-and-play | v1.0 | [⬇ APK](https://github.com/minhasar/checkers-cove-android/releases/download/v1.0/CheckersCove-v1.0.apk) | [checkers-cove-android](https://github.com/minhasar/checkers-cove-android) | ✅ Ready |
+| ♠️ Card Cove | Klondike solitaire | Draw 1 / draw 3, daily deal, hints, undo, send-home helper | v1.0 | [⬇ APK](https://github.com/minhasar/card-cove-android/releases/download/v1.0/CardCove-v1.0.apk) | [card-cove-android](https://github.com/minhasar/card-cove-android) | ✅ Ready |
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 
