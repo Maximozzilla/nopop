@@ -76,7 +76,7 @@ footer{text-align:center;color:var(--muted);padding:64px 20px 110px;font-size:.9
 <span class="step"><b>3</b> Open it and install</span>
 </div>
 <p class="done">Done. No ads. No popups.</p>
-<p class="stats">👁 <b id="visits">–</b> visits &nbsp;·&nbsp; ⬇ <b id="dlTotal">54</b> app downloads</p>
+<p class="stats">⬇ <b id="dlTotal">54</b> app downloads</p>
 </header>
 <div class="wrap">
 <div class="controls">
@@ -92,7 +92,7 @@ footer{text-align:center;color:var(--muted);padding:64px 20px 110px;font-size:.9
 <section aria-labelledby="all-h"><h2 id="all-h">All apps</h2><div id="list"></div><p class="empty" id="empty">Nothing found. Try another search.</p></section>
 </div>
 <footer>NoPop by Maximozzilla · No ads. No popups. Just play.<br>
-<a href="https://github.com/maximozzilla">GitHub</a> · Android: allow installs from your browser once, then tap Install.<br>Visits counted from 24 Dec 2026 · Downloads counted by GitHub.</footer>
+<a href="https://github.com/maximozzilla">GitHub</a> · Android: allow installs from your browser once, then tap Install.<br>Downloads counted by GitHub.</footer>
 
 <div class="banner" id="banner"><img src="icons/nopop-store.png" alt="">
 <div class="mid"><b>NoPop Store</b><span>All apps + update alerts · 137 KB</span></div>
@@ -134,14 +134,14 @@ document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click
 render();
 function updateDlTotal(){var t=Object.values(COUNTS).reduce(function(a,b){return a+(b||0)},0);var el=document.getElementById('dlTotal');if(el&&t)el.textContent=t.toLocaleString()}
 updateDlTotal();
-/* Visit counter: CountAPI (free, open-source, no signup), once per session */
+/* Visit counter (hidden until it grows): CountAPI, once per session, counted in background only */
 (function(){try{
  var key='maximozzilla_nopop_visits_2026';
- var counted=sessionStorage.getItem('nopop-visit-counted');
- fetch('https://countapi.mileshilliard.com/api/v1/'+(counted?'get':'hit')+'/'+key)
+ if(sessionStorage.getItem('nopop-visit-counted'))return;
+ fetch('https://countapi.mileshilliard.com/api/v1/hit/'+key)
  .then(function(r){return r.json()}).then(function(d){
    var v=d.value!=null?d.value:(d.count!=null?d.count:d.total);
-   if(v!=null){document.getElementById('visits').textContent=Number(v).toLocaleString();sessionStorage.setItem('nopop-visit-counted','1')}
+   if(v!=null)sessionStorage.setItem('nopop-visit-counted','1');
  }).catch(function(){});
 }catch(e){}})();
 /* Live download counts (detail view only), cached 1h, snapshot fallback */
