@@ -28,8 +28,8 @@ Repository: https://github.com/minhasar/snake-safari-android
 A calm arrow puzzle. Tap arrows to slide them off the board, but only when their path is clear — a blocked tap costs a heart. 30 levels from meadow to midnight, every one solvable.
 Repository: https://github.com/minhasar/arrow-escape-android
 
-### 🀄 NoPop Tile Trio — v1.0
-Triple tile match. Tap free tiles from layered stacks into a 7-slot tray; three of a kind clear. 30 levels across food, animal and space themes, with free undo and hints.
+### ◆ NoPop Tile Trio — v2.0
+Sleek dark/neon triple tile match. Tap free tiles from layered stacks into a 7-slot tray; three of a kind clear. 60 levels in 6 chapters with fog, locked and chained tiles, combos, timed levels, a daily challenge, and limited undo/shuffle/hints.
 Repository: https://github.com/minhasar/tile-trio-android
 
 ### 🫧 NoPop Bubble Reef — v1.0
