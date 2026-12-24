@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NoPop — Ad-free Android games &amp; apps by Maximozzilla</title>
-<meta name="description" content="NoPop by Maximozzilla: free, ad-free Android games, learning apps and tools for anyone, with new games and apps added daily. No ads. No popups. Just play. Direct APK downloads, works offline, family friendly.">
+<meta name="description" content="NoPop by Maximozzilla: free, ad-free Android games, learning apps and tools for anyone, with new games and apps added daily and existing apps upgraded weekly. No ads. No popups. Just play. Direct APK downloads, works offline, family friendly.">
 <meta name="author" content="Maximozzilla">
 <meta name="theme-color" content="#0f2a43">
 <link rel="canonical" href="https://minhasar.github.io/nopop/">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NoPop">
 <meta property="og:title" content="NoPop — No ads. No popups. Just play.">
-<meta property="og:description" content="Free ad-free Android games, learning apps and tools — new games and apps added daily. Download and play offline, no accounts, no timers, no interruptions.">
+<meta property="og:description" content="Free ad-free Android games, learning apps and tools — new games and apps added daily, existing apps upgraded weekly. Download and play offline, no accounts, no timers, no interruptions.">
 <meta property="og:url" content="https://minhasar.github.io/nopop/">
 <meta property="og:image" content="https://minhasar.github.io/nopop/logo.svg">
 <meta name="twitter:card" content="summary_large_image">
@@ -169,11 +169,61 @@ footer a:hover{text-decoration:underline}
 footer .wordmark{color:var(--navy)}
 footer .wordmark .pop{color:var(--teal)}
 .hidden{display:none !important}
+/* Updates */
+.updates{display:grid;gap:12px}
+@media(min-width:640px){.updates{grid-template-columns:repeat(2,1fr)}}
+.update-card{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--teal-bright);
+  border-radius:14px;box-shadow:var(--shadow);padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.update-card .u-icon{font-size:28px;line-height:1.2;flex:0 0 auto}
+.update-card h3{margin:0 0 3px;font-size:1.02rem}
+.update-card p{margin:0;color:var(--muted);font-size:.92rem}
+.update-card a{font-weight:800;text-decoration:none;white-space:nowrap}
+.update-card a:hover{text-decoration:underline}
+.ver{display:inline-block;background:#ccfbf1;color:#065f46;border-radius:999px;padding:2px 9px;
+  font-size:.74rem;font-weight:900;letter-spacing:.04em;vertical-align:2px;margin-left:6px}
+.ver.soon{background:var(--sand-soft);color:#92400e}
+html{-webkit-text-size-adjust:100%}
+img{max-width:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:640px){
-  .nav-links a{padding:8px 8px;font-size:.9rem}
+  html{scroll-padding-top:132px}
+  body{overflow-x:hidden}
+  .nav-in{padding:8px 14px;gap:10px}
+  .brand{font-size:1.12rem;min-height:44px}
+  .brand-mark{width:34px;height:34px}
+  .nav-links{margin-left:auto}
+  .nav-links a{padding:10px 14px;font-size:.92rem;min-height:44px;display:inline-flex;align-items:center}
   .nav-links a:not(.nav-cta){display:none}
-  .hero-in{padding:40px 20px 36px}
-  .toolbar{top:55px}
+  .hero-in{padding:34px 16px 30px;gap:20px}
+  .hero h1{font-size:2.05rem}
+  .hero p.lead{font-size:1.02rem;margin-bottom:18px}
+  .daily-banner{padding:12px 14px;margin-bottom:18px}
+  .daily-banner b{font-size:1rem}
+  .hero-actions{gap:10px}
+  .hero-actions .btn{flex:1 1 150px;justify-content:center;padding:14px 12px}
+  .promise span{padding:7px 11px;font-size:.83rem}
+  .hero-card{padding:16px}
+  .stats{gap:8px;margin-top:14px}
+  .stat b{font-size:1.32rem}
+  .wrap{padding:4px 14px 44px}
+  section.block{margin-top:38px}
+  .toolbar{top:60px;padding:12px 0 10px}
+  .search{padding:0 14px}
+  .search input{font-size:16px;padding:14px 0}
+  .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;min-height:44px;padding:10px 16px}
+  .card{padding:16px}
+  .card:has(.badge) .card-top{padding-right:74px}
+  .icon{flex-basis:52px;width:52px;height:52px;font-size:27px;border-radius:14px}
+  .download{min-height:52px;font-size:1rem}
+  .source{display:inline-flex;align-items:center;min-height:44px}
+  .update-card{padding:14px 16px}
+  .update-card a{display:inline-flex;align-items:center;min-height:44px}
+  .step{padding:16px}
+  .about{padding:24px 18px;border-radius:18px}
+  .about .btn{justify-self:stretch;justify-content:center}
+  footer{padding:24px 16px calc(30px + env(safe-area-inset-bottom))}
 }
 </style>
 </head>
@@ -190,6 +240,7 @@ footer .wordmark .pop{color:var(--teal)}
       <a href="#games">Games</a>
       <a href="#learning">Learning</a>
       <a href="#tools">Tools</a>
+      <a href="#updates">Updates</a>
       <a href="#install">Install</a>
       <a class="nav-cta" href="#games">Download free</a>
     </div>
@@ -204,8 +255,8 @@ footer .wordmark .pop{color:var(--teal)}
       <p class="lead">Free games, learning apps and tools built by Maximozzilla — small downloads that work offline, with no accounts, no timers and no interruptions. Safe for the whole family.</p>
       <div class="daily-banner" role="note">
         <span class="daily-icon" aria-hidden="true">✨</span>
-        <div><b>New games and apps added daily</b>
-        <span>Fresh NoPop titles land here every day — check back often for the latest.</span></div>
+        <div><b>New games and apps daily · Existing apps upgraded weekly</b>
+        <span>Fresh NoPop titles land here every day, and games you already have get improvements every week — check back often for the latest.</span></div>
       </div>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#games">⬇ Browse games</a>
@@ -213,7 +264,7 @@ footer .wordmark .pop{color:var(--teal)}
       </div>
       <div class="promise" aria-label="NoPop promise">
         <span>🚫 No ads</span><span>🚫 No popups</span><span>📴 Works offline</span>
-        <span>👨‍👩‍👧‍👦 Family friendly</span><span>🆓 Free</span><span>📅 New daily</span>
+        <span>👨‍👩‍👧‍👦 Family friendly</span><span>🆓 Free</span><span>📅 New daily</span><span>🔄 Weekly upgrades</span>
       </div>
     </div>
     <div class="hero-card">
@@ -267,13 +318,33 @@ footer .wordmark .pop{color:var(--teal)}
     <div class="grid" id="tools-grid"></div>
   </section>
 
+  <section class="block" id="updates" aria-labelledby="updates-h">
+    <div class="sec-head"><h2 id="updates-h">🔄 Latest updates</h2></div>
+    <p class="sec-sub"><b>New games and apps are added daily, and existing apps are upgraded weekly with improvements</b> — better gameplay, new levels and polish, based on your feedback. Install a newer APK over the old one and your progress stays saved.</p>
+    <div class="updates">
+      <article class="update-card"><span class="u-icon" aria-hidden="true">🧁</span><div>
+        <h3>Tiny Bakery <span class="ver">v3.0</span></h3>
+        <p>Rebuilt as a landscape bakery floor — customers walk in, seat them, take orders, bake, serve, collect coins and clear tables.</p>
+        <a href="https://github.com/minhasar/tiny-bakery-android/releases/download/v3.0/TinyBakery-v3.0.apk">⬇ Get v3.0</a></div></article>
+      <article class="update-card"><span class="u-icon" aria-hidden="true">◆</span><div>
+        <h3>Tile Trio <span class="ver">v2.0</span></h3>
+        <p>Sleek dark/neon redesign for older players: 60 levels, fog, locked and chained tiles, combos and a daily challenge.</p>
+        <a href="https://github.com/minhasar/tile-trio-android/releases/download/v2.0/TileTrio-v2.0.apk">⬇ Get v2.0</a></div></article>
+      <article class="update-card"><span class="u-icon" aria-hidden="true">🎹</span><div>
+        <h3>Piano Tiles <span class="ver">v4.0</span></h3>
+        <p>40 songs in two sections — Classical Masters and CC Licensed with credits — plus a rocking backing band.</p>
+        <a href="https://github.com/minhasar/piano-tiles-android/releases/download/v4.0/PianoTiles-v4.0.apk">⬇ Get v4.0</a></div></article>
+      <article class="update-card"><span class="u-icon" aria-hidden="true">🏴‍☠️</span><div>
+        <h3>Catapult Cove <span class="ver soon">Upgrade in the works</span></h3>
+        <p>A bigger, more polished catapult rework is on the way. The current v1.0 stays downloadable below.</p>
+        <a href="#games">See current version ↓</a></div></article>
+    </div>
+  </section>
+
   <section class="block" id="coming" aria-labelledby="coming-h">
     <div class="sec-head"><h2 id="coming-h">✨ Coming soon</h2></div>
-    <p class="sec-sub"><b>New games and apps are added daily.</b> Here is what is next in the NoPop workshop — same promise: no ads, no popups, just play. Check back tomorrow for fresh titles.</p>
+    <p class="sec-sub"><b>New games and apps are added daily, and existing apps are upgraded weekly.</b> Here is what is next in the NoPop workshop — same promise: no ads, no popups, just play. Check back tomorrow for fresh titles.</p>
     <div class="soon">
-      <article class="soon-card"><span class="soon-tag">Next wave</span>
-        <div class="soon-icon" aria-hidden="true">🏮</div><h3>Lantern Pairs</h3>
-        <p>Calm mahjong-style tile matching under the lanterns.</p></article>
       <article class="soon-card"><span class="soon-tag">Next wave</span>
         <div class="soon-icon" aria-hidden="true">🎲</div><h3>Dice Home</h3>
         <p>Ludo-style board game against the computer or pass-and-play.</p></article>
@@ -409,8 +480,9 @@ function render(){
       '<div class="card-actions">' +
         '<a class="download' + (a.url ? ' play' : '') + '" href="' + appUrl(a) + '">' +
           (a.button || "⬇ Download APK") + '</a>' +
-        '<div class="qr"><img src="qr/' + a.qr + '.svg" alt="QR code to download ' +
-          displayName(a) + '" width="64" height="64" loading="lazy"><small>Scan to install</small></div>' +
+        (window.matchMedia("(min-width:860px)").matches ?
+          '<div class="qr"><img src="qr/' + a.qr + '.svg" alt="QR code to download ' +
+          displayName(a) + '" width="64" height="64" loading="lazy"><small>Scan to install</small></div>' : '') +
       '</div>' +
       (a.repo ? '<a class="source" href="https://github.com/minhasar/' + a.repo + '">Source code on GitHub →</a>' : '');
     document.getElementById(a.cat + "-grid").appendChild(card);
@@ -488,7 +560,10 @@ function refreshCounts(){
   });
 }
 showCounts(STATIC_COUNTS);
-refreshCounts();
+if (!(navigator.connection && navigator.connection.saveData)) {
+  if (window.requestIdleCallback) requestIdleCallback(refreshCounts, {timeout: 3000});
+  else setTimeout(refreshCounts, 1500);
+}
 
 document.getElementById("search").addEventListener("input", applyFilter);
 document.querySelectorAll(".chip").forEach(function(chip){

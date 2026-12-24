@@ -88,4 +88,4 @@ Repository: https://github.com/minhasar/star-habits-android
 
 ## Coming soon
 
-New games and apps are added daily — check back often for fresh titles.
+New games and apps are added daily, and existing apps are upgraded weekly with improvements — check back often for fresh titles and updates.
