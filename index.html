@@ -23,9 +23,9 @@ h1 .pop{color:var(--accent)}
 .how{margin:56px auto 8px;max-width:760px}
 .how h2{font-size:1.7rem;margin:0 0 6px}
 .how .sub{color:var(--muted);margin:0 0 34px}
-.phones{display:flex;justify-content:center;align-items:flex-start;gap:14px}
-.pcol{flex:1;max-width:200px;min-width:0}
-.phone{position:relative;background:var(--surface);border:6px solid var(--navy);border-radius:34px;padding:18px 12px 16px;min-height:340px;box-shadow:0 22px 44px rgba(11,31,58,.14);text-align:left;overflow:hidden}
+.phones{display:flex;justify-content:center;align-items:stretch;gap:14px}
+.pcol{flex:1;max-width:200px;min-width:0;display:flex;flex-direction:column}
+.phone{position:relative;background:var(--surface);border:6px solid var(--navy);border-radius:34px;padding:18px 12px 16px;height:372px;box-shadow:0 22px 44px rgba(11,31,58,.14);text-align:left;overflow:hidden}
 .phone::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:44px;height:6px;border-radius:99px;background:var(--line)}
 .pnum{position:absolute;top:-14px;right:-6px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:850;display:grid;place-items:center;border:3px solid var(--bg);z-index:2}
 .pwrap{position:relative}
@@ -51,10 +51,9 @@ h1 .pop{color:var(--accent)}
 .lanes{position:absolute;inset:64px 12px 14px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),#22385c calc(25% - 1px) 25%)}
 .tile{position:absolute;width:22%;height:64px;border-radius:10px;background:#14b8a6}
 .tile.amber{background:#f5a623}
-.arrow{align-self:center;color:var(--accent);font-size:1.7rem;font-weight:900;flex:none;margin-top:-40px}
-.pcap{font-weight:800;margin:18px 4px 0;line-height:1.35}
-.done{margin:26px 0 0;font-weight:700;color:var(--muted)}
-@media(max-width:640px){.phones{gap:8px}.phone{border-width:4px;border-radius:24px;padding:12px 6px;min-height:250px}.phone h3{font-size:.82rem;margin:10px 0}.mini{gap:5px;padding:5px;border-radius:10px}.mini img{width:24px;height:24px;border-radius:6px}.mini b{font-size:.6rem}.mini span{font-size:.52rem;padding:0 5px}.tap{top:66px;right:8px;width:10px;height:10px}.dl{padding-top:20px}.dl img{width:52px;height:52px}.dl b{font-size:.72rem}.bar{margin:16px 2px 6px;height:9px}.pct{font-size:1rem}.pill{font-size:.62rem;padding:4px 8px;margin-top:14px}.tile{height:44px}.arrow{font-size:1rem}.pcap{font-size:.82rem}.pnum{width:26px;height:26px;font-size:.8rem;top:-10px}}
+.arrow{align-self:center;color:var(--accent);font-size:1.7rem;font-weight:900;flex:none;margin-bottom:64px}
+.pcap{font-weight:800;margin:18px 4px 0;line-height:1.35;min-height:2.7em}
+@media(max-width:640px){.phones{gap:8px}.phone{border-width:4px;border-radius:24px;padding:12px 6px;height:292px}.phone h3{font-size:.82rem;margin:10px 0}.mini{gap:5px;padding:5px;border-radius:10px}.mini img{width:24px;height:24px;border-radius:6px}.mini b{font-size:.6rem}.mini span{font-size:.52rem;padding:0 5px}.tap{top:66px;right:8px;width:10px;height:10px}.dl{padding-top:20px}.dl img{width:52px;height:52px}.dl b{font-size:.72rem}.bar{margin:16px 2px 6px;height:9px}.pct{font-size:1rem}.pill{font-size:.62rem;padding:4px 8px;margin-top:14px}.tile{height:44px}.arrow{font-size:1rem}.pcap{font-size:.82rem}.pnum{width:26px;height:26px;font-size:.8rem;top:-10px}}
 .stats{color:var(--muted);font-size:.92rem;margin-top:26px}.stats b{color:var(--text)}
 .controls{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);padding:14px 0;z-index:5}
 .search{width:100%;padding:14px 18px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);font-size:1rem;outline:none}
@@ -126,7 +125,6 @@ footer{text-align:center;color:var(--muted);padding:64px 20px 110px;font-size:.9
 <span class="tile" style="left:52%;top:216px"></span></div>
 </div></div><p class="pcap">Open it &amp; install. Done!</p></div>
 </div>
-<p class="done">Done. No ads. No popups.</p>
 </div>
 <p class="stats">⬇ <b id="dlTotal">54</b> app downloads</p>
 </header>
