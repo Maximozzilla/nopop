@@ -20,10 +20,41 @@ h1 .pop{color:var(--accent)}
 .btn{display:inline-block;background:var(--accent);color:#fff!important;text-decoration:none;font-weight:750;padding:15px 30px;border-radius:999px;font-size:1.02rem;box-shadow:0 10px 26px rgba(14,159,138,.28)}
 .btn:hover{background:var(--accent2)}
 .note{color:var(--muted);font-size:.88rem;margin-top:14px}
-.steps{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:30px auto 0;max-width:680px}
-.step{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 16px;font-size:.92rem}
-.step b{color:var(--accent2)}
-.done{margin:14px 0 0;font-weight:700}
+.how{margin:56px auto 8px;max-width:760px}
+.how h2{font-size:1.7rem;margin:0 0 6px}
+.how .sub{color:var(--muted);margin:0 0 34px}
+.phones{display:flex;justify-content:center;align-items:flex-start;gap:14px}
+.pcol{flex:1;max-width:200px;min-width:0}
+.phone{position:relative;background:var(--surface);border:6px solid var(--navy);border-radius:34px;padding:18px 12px 16px;min-height:340px;box-shadow:0 22px 44px rgba(11,31,58,.14);text-align:left;overflow:hidden}
+.phone::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:44px;height:6px;border-radius:99px;background:var(--line)}
+.pnum{position:absolute;top:-14px;right:-6px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:850;display:grid;place-items:center;border:3px solid var(--bg);z-index:2}
+.pwrap{position:relative}
+.phone h3{margin:14px 0 14px;text-align:center;font-size:1.05rem}
+.mini{display:flex;align-items:center;gap:9px;background:color-mix(in srgb,var(--line) 55%,transparent);border-radius:14px;padding:8px;margin-bottom:9px}
+.mini img{width:34px;height:34px;border-radius:9px;flex:none}
+.mini b{font-size:.78rem;display:block;line-height:1.2}
+.mini span{font-size:.66rem;background:#cbd8e4;color:#fff;border-radius:99px;padding:1px 8px;font-weight:700}
+.mini.sel{outline:2px solid var(--accent);background:transparent}
+.mini.sel span{background:var(--accent)}
+.tap{position:absolute;right:16px;top:92px;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 8px color-mix(in srgb,var(--accent) 25%,transparent),0 0 0 18px color-mix(in srgb,var(--accent) 12%,transparent)}
+.dl{text-align:center;padding-top:34px}
+.dl img{width:76px;height:76px;border-radius:20px}
+.dl b{display:block;margin:16px 0 2px;font-size:.95rem}
+.dl small{color:var(--muted)}
+.bar{height:12px;border-radius:99px;background:var(--line);margin:24px 4px 10px;overflow:hidden}
+.bar i{display:block;height:100%;width:78%;border-radius:99px;background:var(--accent)}
+.pct{color:var(--accent2);font-weight:850;font-size:1.35rem}
+.pill{display:inline-block;margin-top:22px;background:color-mix(in srgb,var(--line) 60%,transparent);color:var(--muted);border-radius:99px;padding:6px 14px;font-size:.78rem;font-weight:700}
+.play{background:#0a1628;color:#fff}
+.play::before{background:#22385c}
+.play h3{color:#fff;text-align:left;margin-left:6px}
+.lanes{position:absolute;inset:64px 12px 14px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),#22385c calc(25% - 1px) 25%)}
+.tile{position:absolute;width:22%;height:64px;border-radius:10px;background:#14b8a6}
+.tile.amber{background:#f5a623}
+.arrow{align-self:center;color:var(--accent);font-size:1.7rem;font-weight:900;flex:none;margin-top:-40px}
+.pcap{font-weight:800;margin:18px 4px 0;line-height:1.35}
+.done{margin:26px 0 0;font-weight:700;color:var(--muted)}
+@media(max-width:640px){.phones{gap:8px}.phone{border-width:4px;border-radius:24px;padding:12px 6px;min-height:250px}.phone h3{font-size:.82rem;margin:10px 0}.mini{gap:5px;padding:5px;border-radius:10px}.mini img{width:24px;height:24px;border-radius:6px}.mini b{font-size:.6rem}.mini span{font-size:.52rem;padding:0 5px}.tap{top:66px;right:8px;width:10px;height:10px}.dl{padding-top:20px}.dl img{width:52px;height:52px}.dl b{font-size:.72rem}.bar{margin:16px 2px 6px;height:9px}.pct{font-size:1rem}.pill{font-size:.62rem;padding:4px 8px;margin-top:14px}.tile{height:44px}.arrow{font-size:1rem}.pcap{font-size:.82rem}.pnum{width:26px;height:26px;font-size:.8rem;top:-10px}}
 .stats{color:var(--muted);font-size:.92rem;margin-top:26px}.stats b{color:var(--text)}
 .controls{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);padding:14px 0;z-index:5}
 .search{width:100%;padding:14px 18px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);font-size:1rem;outline:none}
@@ -70,12 +101,33 @@ footer{text-align:center;color:var(--muted);padding:64px 20px 110px;font-size:.9
 <p class="tag">Free games &amp; apps. No ads. No popups.</p>
 <a class="btn" href="https://github.com/maximozzilla/nopop-store-android/releases/download/v1.2/NoPopStore-v1.2.apk">Get NoPop Store — free</a>
 <p class="note">All apps, update alerts &amp; one-tap installs · New daily · Upgraded weekly</p>
-<div class="steps" aria-label="How to install">
-<span class="step"><b>1</b> Click the app you want</span>
-<span class="step"><b>2</b> Download the APK</span>
-<span class="step"><b>3</b> Open it and install</span>
+<div class="how" aria-label="How to install">
+<h2>How to install</h2>
+<p class="sub">Done in seconds. No ads. No popups.</p>
+<div class="phones">
+<div class="pcol"><div class="pwrap"><span class="pnum">1</span><div class="phone">
+<h3>NoPop</h3><span class="tap" aria-hidden="true"></span>
+<div class="mini sel"><img src="icons/piano-tiles.png" alt=""><div><b>Piano Tiles</b><span>Install</span></div></div>
+<div class="mini"><img src="icons/tiny-bakery.png" alt=""><div><b>Tiny Bakery</b><span>Install</span></div></div>
+<div class="mini"><img src="icons/tile-trio.png" alt=""><div><b>Tile Trio</b><span>Install</span></div></div>
+<div class="mini"><img src="icons/quickqr.png" alt=""><div><b>QuickQR</b><span>Install</span></div></div>
+</div></div><p class="pcap">Click the app you want</p></div>
+<span class="arrow" aria-hidden="true">→</span>
+<div class="pcol"><div class="pwrap"><span class="pnum">2</span><div class="phone dl">
+<img src="icons/piano-tiles.png" alt=""><b>PianoTiles.apk</b><small>Downloading…</small>
+<div class="bar"><i></i></div><div class="pct">78%</div>
+<span class="pill">↓ 38 KB · free</span>
+</div></div><p class="pcap">Download the APK</p></div>
+<span class="arrow" aria-hidden="true">→</span>
+<div class="pcol"><div class="pwrap"><span class="pnum">3</span><div class="phone play">
+<h3>♪ Playing!</h3><div class="lanes" aria-hidden="true">
+<span class="tile" style="left:2%;top:0"></span><span class="tile" style="left:52%;top:56px"></span>
+<span class="tile amber" style="left:27%;top:118px"></span><span class="tile" style="left:77%;top:170px"></span>
+<span class="tile" style="left:52%;top:216px"></span></div>
+</div></div><p class="pcap">Open it &amp; install. Done!</p></div>
 </div>
 <p class="done">Done. No ads. No popups.</p>
+</div>
 <p class="stats">⬇ <b id="dlTotal">54</b> app downloads</p>
 </header>
 <div class="wrap">
