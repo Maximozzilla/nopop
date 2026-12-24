@@ -470,6 +470,24 @@
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/merge-reef.png"
   },
   {
+   "cat": "games",
+   "icon": "🚗",
+   "genre": "Racing",
+   "name": "Traffic Zoom",
+   "version": "v1.0",
+   "size": "45 KB",
+   "desc": "Lane-dodge racing: weave through traffic, grab coins and skim past cars for near-miss combos across 10 stages, with stars and unlockable car colours.",
+   "repo": "traffic-zoom-android",
+   "tag": "v1.0",
+   "apk": "TrafficZoom-v1.0.apk",
+   "slug": "traffic-zoom",
+   "isNew": true,
+   "featured": true,
+   "pkg": "com.minhas.trafficzoom",
+   "downloadUrl": "https://github.com/maximozzilla/traffic-zoom-android/releases/download/v1.0/TrafficZoom-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/traffic-zoom.png"
+  },
+  {
    "cat": "learning",
    "icon": "⭐",
    "genre": "Kids habits",

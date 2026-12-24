@@ -116,3 +116,7 @@ Repository: https://github.com/maximozzilla/dice-home-android
 ### 🪸 NoPop Merge Reef — v1.0
 Swipe to merge sea creatures from shell to crab to fish to octopus and grow the legendary Reef Dragon. 12 levels + endless merging, stars and undo. [⬇ APK](https://github.com/maximozzilla/merge-reef-android/releases/download/v1.0/MergeReef-v1.0.apk)
 Repository: https://github.com/maximozzilla/merge-reef-android
+
+### 🚗 NoPop Traffic Zoom — v1.0
+Lane-dodge racing: weave through traffic, grab coins and skim past cars for near-miss combos across 10 stages, with stars and unlockable car colours. [⬇ APK](https://github.com/maximozzilla/traffic-zoom-android/releases/download/v1.0/TrafficZoom-v1.0.apk)
+Repository: https://github.com/maximozzilla/traffic-zoom-android
