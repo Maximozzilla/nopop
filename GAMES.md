@@ -108,3 +108,7 @@ Maze racing across 30 mazes with keys, spikes and ghost-best times. [⬇ APK](ht
 ### 🦉 NoPop Number Quest Jr — v1.0
 A friendly maths adventure for kids aged 7–12. Join Professor Hoot across 5 magical worlds and 30 levels of addition, subtraction, multiplication and division, earning stars and badges. Questions adapt gently, wrong answers are never punished, and there are no timers. [⬇ APK](https://github.com/maximozzilla/number-quest-jr-android/releases/download/v1.0/NumberQuestJr-v1.0.apk)
 Repository: https://github.com/maximozzilla/number-quest-jr-android
+
+### 🎲 NoPop Dice Home — v1.0
+The family race-home board game. Roll a six to leave home, race around the board, bump rivals back to their base, and bring all your tokens home first. Play against the computer or pass-and-play with 2–4 players on one phone, in quick 2-token or full 4-token races, with star safe squares and board themes to unlock. [⬇ APK](https://github.com/maximozzilla/dice-home-android/releases/download/v1.0/DiceHome-v1.0.apk)
+Repository: https://github.com/maximozzilla/dice-home-android

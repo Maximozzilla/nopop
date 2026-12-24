@@ -435,6 +435,23 @@
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/number-quest-jr.png"
   },
   {
+   "cat": "games",
+   "icon": "🎲",
+   "genre": "Board game",
+   "name": "Dice Home",
+   "version": "v1.0",
+   "size": "161 KB",
+   "desc": "Family race-home board game: roll a six to leave home, bump rivals back to base and bring every token home first. Vs computer or 2-4 player pass-and-play, quick or full races.",
+   "repo": "dice-home-android",
+   "tag": "v1.0",
+   "apk": "DiceHome-v1.0.apk",
+   "slug": "dice-home",
+   "isNew": true,
+   "pkg": "com.minhas.dicehome",
+   "downloadUrl": "https://github.com/maximozzilla/dice-home-android/releases/download/v1.0/DiceHome-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/dice-home.png"
+  },
+  {
    "cat": "learning",
    "icon": "⭐",
    "genre": "Kids habits",
