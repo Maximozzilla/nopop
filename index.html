@@ -4,6 +4,7 @@
 <title>NoPop — Free games & apps. No ads. No popups.</title>
 <meta name="description" content="NoPop by Maximozzilla: free ad-free Android games and apps. New daily, upgraded weekly. No ads. No popups. Just play.">
 <link rel="icon" href="mark.svg">
+<script>try{var t=localStorage.getItem('nopop-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b1f3a">
 <meta name="mobile-web-app-capable" content="yes">
@@ -16,7 +17,7 @@
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 :root{--bg:#fbfcfe;--surface:#fff;--text:#10233b;--muted:#64748b;--line:#e7edf4;--accent:#0e9f8a;--accent2:#0b7f6e;--navy:#0b1f3a}
-@media(prefers-color-scheme:dark){:root{--bg:#0a1424;--surface:#101f36;--text:#eef4fb;--muted:#9db2c8;--line:#1e3352;--accent:#2dd4bf;--accent2:#5eead4}}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1424;--surface:#101f36;--text:#eef4fb;--muted:#9db2c8;--line:#1e3352;--accent:#2dd4bf;--accent2:#5eead4}}:root[data-theme="dark"]{--bg:#0a1424;--surface:#101f36;--text:#eef4fb;--muted:#9db2c8;--line:#1e3352;--accent:#2dd4bf;--accent2:#5eead4}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}.wrap{max-width:880px;margin:0 auto;padding:0 20px}
 header{text-align:center;padding:72px 20px 40px}
@@ -68,7 +69,7 @@ h1 .pop{color:var(--accent)}
 .chips{display:flex;gap:8px;justify-content:center;margin-top:12px;flex-wrap:wrap}
 .chip{border:1px solid var(--line);background:var(--surface);color:var(--muted);padding:8px 18px;border-radius:999px;font-weight:650;cursor:pointer;font-size:.92rem}
 .chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
-@media(prefers-color-scheme:dark){.chip[aria-pressed="true"]{background:var(--accent);color:#06251f;border-color:var(--accent)}}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip[aria-pressed="true"]{background:var(--accent);color:#06251f;border-color:var(--accent)}}:root[data-theme="dark"] .chip[aria-pressed="true"]{background:var(--accent);color:#06251f;border-color:var(--accent)}
 section{padding:36px 0 8px}
 h2{font-size:1.35rem;letter-spacing:-.02em;margin:0 0 20px}
 @media(max-width:640px){h1{font-size:2.5rem}header{padding-top:52px}}
@@ -103,10 +104,21 @@ footer{text-align:center;color:var(--muted);padding:64px 20px 110px;font-size:.9
 .sheet ol{margin:0 0 20px;padding-left:22px;color:var(--muted)}
 .sheet ol b{color:var(--text)}
 .sheet .ok{width:100%;background:var(--accent);color:#fff;border:0;font:inherit;font-weight:750;padding:13px;border-radius:999px;cursor:pointer}
+.badge{display:inline-block;vertical-align:2px;margin-left:8px;font-size:.68rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:2px 9px;border-radius:999px}
+.badge.new{background:var(--accent);color:#fff}.badge.upd{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent2)}
+.sharebtn{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer;font-size:17px;display:grid;place-items:center}
+.sharebtn:hover{color:var(--accent2);border-color:var(--accent)}
+.detail.open{display:block}.detail .preview{width:100%;max-width:560px;border-radius:18px;display:block;margin:10px 0 16px}
+.dmeta{display:flex;gap:24px;align-items:flex-start}.dmeta>div{flex:1;min-width:0}
+.wa{color:#128c4a;font-weight:700;text-decoration:none}.wa:hover{text-decoration:underline}
+header{position:relative}.themebtn{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer;font-size:19px;display:grid;place-items:center}
+.themebtn:hover{border-color:var(--accent)}
+@media(max-width:640px){.install{padding:9px 14px}.row{gap:11px}}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
 </style></head><body>
 <header>
+<button class="themebtn" id="themeBtn" type="button" aria-label="Toggle dark mode" title="Dark / light mode">🌙</button>
 <img class="mark" src="mark.svg" alt="NoPop logo">
 <h1>No<span class="pop">Pop</span></h1>
 <p class="tag">Free games &amp; apps. No ads. No popups.</p>
@@ -177,21 +189,36 @@ function render(){
  document.getElementById('list').innerHTML=APPS.filter(function(a){
    var ok=(cat==='all'||a.cat===cat)&&(!q||(a.name+' '+a.genre+' '+a.desc).toLowerCase().includes(q));
    if(ok)shown++;return ok;
- }).map(function(a){
+  }).map(function(a){
    var dl=a.repo&&COUNTS[a.repo]!=null?' · ⬇ '+COUNTS[a.repo]+' downloads':'';
-   return '<div><div class="row" tabindex="0" role="button" aria-expanded="false" aria-label="'+esc(a.name)+' details">'+icon(a)+
-   '<div class="mid"><b>'+esc(a.name)+'</b><p>'+esc(a.desc)+'</p></div>'+
+   var slug=a.slug||a.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+   var badge=a.isNew?'<span class="badge new">New</span>':(a.updated?'<span class="badge upd">Updated</span>':'');
+   var shareText=encodeURIComponent(a.name+' — free, no ads, no popups 🎮 https://maximozzilla.github.io/nopop/#'+slug);
+   return '<div id="app-'+slug+'"><div class="row" tabindex="0" role="button" aria-expanded="false" aria-label="'+esc(a.name)+' details">'+icon(a)+
+   '<div class="mid"><b>'+esc(a.name)+badge+'</b><p>'+esc(a.desc)+'</p></div>'+
+   '<button class="sharebtn" type="button" data-share="'+slug+'" data-name="'+esc(a.name)+'" aria-label="Share '+esc(a.name)+'" title="Share">↗</button>'+
    '<a class="install" href="'+esc(a.url)+'" onclick="event.stopPropagation()">'+(a.playStore?'Google Play':'Install')+'</a></div>'+
-   '<div class="detail"><div>'+esc(a.genre)+' · '+esc(a.version)+' · '+esc(a.size)+dl+'<br>'+esc(a.desc)+
-   (a.source?'<br><a href="'+esc(a.source)+'">Source on GitHub</a>':'')+'</div>'+
-   (a.qr?'<img class="qr" loading="lazy" src="'+esc(a.qr)+'" alt="QR code to download '+esc(a.name)+'">':'')+'</div></div>';
+   '<div class="detail"><img class="preview" loading="lazy" src="previews/'+slug+'.jpg" alt="Preview of '+esc(a.name)+'">'+
+   '<div class="dmeta"><div>'+esc(a.genre)+' · '+esc(a.version)+' · '+esc(a.size)+dl+'<br>'+esc(a.desc)+
+   '<br><a class="wa" href="https://wa.me/?text='+shareText+'" target="_blank" rel="noopener">Share on WhatsApp</a>'+
+   (a.source?' · <a href="'+esc(a.source)+'">Source on GitHub</a>':'')+'</div>'+
+   (a.qr?'<img class="qr" loading="lazy" src="'+esc(a.qr)+'" alt="QR code to download '+esc(a.name)+'">':'')+'</div></div></div>';
  }).join('');
  document.getElementById('empty').style.display=shown?'none':'block';
  document.querySelectorAll('.row').forEach(function(r){
    function toggle(){var d=r.nextElementSibling,o=d.classList.toggle('open');r.setAttribute('aria-expanded',o)}
    r.addEventListener('click',toggle);
-   r.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
- });
+    r.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
+  });
+  document.querySelectorAll('[data-share]').forEach(function(b){
+   b.addEventListener('click',function(e){e.stopPropagation();
+    var url='https://maximozzilla.github.io/nopop/#'+b.dataset.share;
+    var text=b.dataset.name+' — free, no ads, no popups 🎮';
+    if(navigator.share){navigator.share({title:b.dataset.name+' · NoPop',text:text,url:url}).catch(function(){})}
+    else if(navigator.clipboard){navigator.clipboard.writeText(text+' '+url).then(function(){b.textContent='✓';setTimeout(function(){b.textContent='↗'},1600)})}
+    else{window.open('https://wa.me/?text='+encodeURIComponent(text+' '+url),'_blank')}
+   });
+  });
 }
 document.getElementById('q').addEventListener('input',render);
 document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){
@@ -240,5 +267,17 @@ document.getElementById('dismiss').addEventListener('click',function(){banner.cl
  document.getElementById('iosOk').addEventListener('click',function(){sheet.classList.remove('open')});
  sheet.addEventListener('click',function(e){if(e.target===sheet)sheet.classList.remove('open')});
  document.addEventListener('keydown',function(e){if(e.key==='Escape')sheet.classList.remove('open')});
+})();
+/* Deep link: #slug opens that app */
+(function(){var h=location.hash.replace('#','');if(!h)return;var el=document.getElementById('app-'+h);if(!el)return;
+ var d=el.querySelector('.detail'),r=el.querySelector('.row');if(d&&r){d.classList.add('open');r.setAttribute('aria-expanded','true');
+ setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'start'})},80)}})();
+/* Dark mode toggle (saved; default follows system) */
+(function(){var btn=document.getElementById('themeBtn');
+ function effective(){return document.documentElement.dataset.theme||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+ function paint(){btn.textContent=effective()==='dark'?'☀️':'🌙'}
+ paint();
+ btn.addEventListener('click',function(){var next=effective()==='dark'?'light':'dark';
+  document.documentElement.dataset.theme=next;try{localStorage.setItem('nopop-theme',next)}catch(e){}paint()});
 })();
 </script></body></html>
