@@ -20,6 +20,11 @@ h1 .pop{color:var(--accent)}
 .btn{display:inline-block;background:var(--accent);color:#fff!important;text-decoration:none;font-weight:750;padding:15px 30px;border-radius:999px;font-size:1.02rem;box-shadow:0 10px 26px rgba(14,159,138,.28)}
 .btn:hover{background:var(--accent2)}
 .note{color:var(--muted);font-size:.88rem;margin-top:14px}
+.steps{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:30px auto 0;max-width:680px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 16px;font-size:.92rem}
+.step b{color:var(--accent2)}
+.done{margin:14px 0 0;font-weight:700}
+.stats{color:var(--muted);font-size:.92rem;margin-top:26px}.stats b{color:var(--text)}
 .controls{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);padding:14px 0;z-index:5}
 .search{width:100%;padding:14px 18px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);font-size:1rem;outline:none}
 .search:focus{border-color:var(--accent)}
@@ -65,6 +70,13 @@ footer{text-align:center;color:var(--muted);padding:64px 20px 110px;font-size:.9
 <p class="tag">Free games &amp; apps. No ads. No popups.</p>
 <a class="btn" href="https://github.com/maximozzilla/nopop-store-android/releases/download/v1.2/NoPopStore-v1.2.apk">Get NoPop Store — free</a>
 <p class="note">All apps, update alerts &amp; one-tap installs · New daily · Upgraded weekly</p>
+<div class="steps" aria-label="How to install">
+<span class="step"><b>1</b> Click the app you want</span>
+<span class="step"><b>2</b> Download the APK</span>
+<span class="step"><b>3</b> Open it and install</span>
+</div>
+<p class="done">Done. No ads. No popups.</p>
+<p class="stats">👁 <b id="visits">–</b> visits &nbsp;·&nbsp; ⬇ <b id="dlTotal">54</b> app downloads</p>
 </header>
 <div class="wrap">
 <div class="controls">
@@ -80,7 +92,7 @@ footer{text-align:center;color:var(--muted);padding:64px 20px 110px;font-size:.9
 <section aria-labelledby="all-h"><h2 id="all-h">All apps</h2><div id="list"></div><p class="empty" id="empty">Nothing found. Try another search.</p></section>
 </div>
 <footer>NoPop by Maximozzilla · No ads. No popups. Just play.<br>
-<a href="https://github.com/maximozzilla">GitHub</a> · Android: allow installs from your browser once, then tap Install.</footer>
+<a href="https://github.com/maximozzilla">GitHub</a> · Android: allow installs from your browser once, then tap Install.<br>Visits counted from 24 Dec 2026 · Downloads counted by GitHub.</footer>
 
 <div class="banner" id="banner"><img src="icons/nopop-store.png" alt="">
 <div class="mid"><b>NoPop Store</b><span>All apps + update alerts · 137 KB</span></div>
@@ -120,15 +132,27 @@ document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click
  cat=c.dataset.cat;document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===c)});render();
 })});
 render();
+function updateDlTotal(){var t=Object.values(COUNTS).reduce(function(a,b){return a+(b||0)},0);var el=document.getElementById('dlTotal');if(el&&t)el.textContent=t.toLocaleString()}
+updateDlTotal();
+/* Visit counter: CountAPI (free, open-source, no signup), once per session */
+(function(){try{
+ var key='maximozzilla_nopop_visits_2026';
+ var counted=sessionStorage.getItem('nopop-visit-counted');
+ fetch('https://countapi.mileshilliard.com/api/v1/'+(counted?'get':'hit')+'/'+key)
+ .then(function(r){return r.json()}).then(function(d){
+   var v=d.value!=null?d.value:(d.count!=null?d.count:d.total);
+   if(v!=null){document.getElementById('visits').textContent=Number(v).toLocaleString();sessionStorage.setItem('nopop-visit-counted','1')}
+ }).catch(function(){});
+}catch(e){}})();
 /* Live download counts (detail view only), cached 1h, snapshot fallback */
 (function(){try{
  var cached=JSON.parse(localStorage.getItem('nopop-counts')||'null');
- if(cached&&Date.now()-cached.t<3600000){COUNTS=cached.c;render();return}
+ if(cached&&Date.now()-cached.t<3600000){COUNTS=cached.c;render();updateDlTotal();return}
  if(navigator.connection&&navigator.connection.saveData)return;
  var repos=[...new Set(APPS.map(function(a){return a.repo}).filter(Boolean))];
  Promise.all(repos.map(function(r){return fetch('https://api.github.com/repos/maximozzilla/'+r+'/releases').then(function(x){return x.ok?x.json():[]}).then(function(rels){
    COUNTS[r]=rels.reduce(function(s,rel){return s+(rel.assets||[]).reduce(function(t,as){return t+(as.download_count||0)},0)},0);
- }).catch(function(){})})).then(function(){localStorage.setItem('nopop-counts',JSON.stringify({t:Date.now(),c:COUNTS}));render()});
+ }).catch(function(){})})).then(function(){localStorage.setItem('nopop-counts',JSON.stringify({t:Date.now(),c:COUNTS}));render();updateDlTotal()});
 }catch(e){}})();
 var banner=document.getElementById('banner');
 if(!sessionStorage.getItem('nopop-banner-dismissed'))banner.classList.add('show');
