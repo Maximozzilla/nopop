@@ -6,101 +6,101 @@ Short descriptions of every NoPop game by Maximozzilla. Back to the [hub README]
 
 ### 🎹 NoPop Piano Tiles — v4.0
 Tap the falling black tiles to play the melody. 40 songs in 2 sections: Classical Masters (20 public-domain melodies — Beethoven, Mozart, Bach, Chopin, Vivaldi) and CC Licensed (20 Creative Commons CC0/CC BY tracks with full credits in-game). Every song starts at 2x speed and ramps to 5x, backed by a rocking synthesized band — drums, bass and power-chord guitar — with a 5-second break before the next song. Long tiles are forgiving: even a short press counts.
-Repository: https://github.com/minhasar/piano-tiles-android
+Repository: https://github.com/maximozzilla/piano-tiles-android
 
 ### 🏃 NoPop Go Run Jr — v2.1
 A three-track railway runner with a realistic runner, trains, barriers and coin trails. Swipe to change lanes, jump and roll; turbo and magnet power-ups, 3 lives, 8 themed levels plus Endless mode.
-Repository: https://github.com/minhasar/go-run-jr-android
+Repository: https://github.com/maximozzilla/go-run-jr-android
 
 ### 💎 NoPop Jewel Grove — v1.1
 A garden match-3. Swap gems to match three or more, trigger cascades, line-blast gems and star gems across 30 levels in 5 garden themes, with score and collection goals in move limits.
-Repository: https://github.com/minhasar/jewel-grove-android
+Repository: https://github.com/maximozzilla/jewel-grove-android
 
 ### 🧱 NoPop Brick Bash — v1.0
 A classic brick breaker. Drag the paddle, angle the ball off its edges, and clear 24 levels of layouts — pyramids, diamonds, coral mazes and a boss wall. Six power-ups: wide paddle, multi-ball, fireball, laser paddle, extra life and slow ball.
-Repository: https://github.com/minhasar/brick-bash-android
+Repository: https://github.com/maximozzilla/brick-bash-android
 
 ### 🐍 NoPop Snake Safari — v1.0
 Snake across savanna, jungle and desert. 15 levels with fruit targets, rocks and logs, golden mango bonuses and par times, plus an Endless Safari mode.
-Repository: https://github.com/minhasar/snake-safari-android
+Repository: https://github.com/maximozzilla/snake-safari-android
 
 ### ➡️ NoPop Arrow Escape — v1.0
 A calm arrow puzzle. Tap arrows to slide them off the board, but only when their path is clear — a blocked tap costs a heart. 30 levels from meadow to midnight, every one solvable.
-Repository: https://github.com/minhasar/arrow-escape-android
+Repository: https://github.com/maximozzilla/arrow-escape-android
 
 ### ◆ NoPop Tile Trio — v2.0
 Sleek dark/neon triple tile match. Tap free tiles from layered stacks into a 7-slot tray; three of a kind clear. 60 levels in 6 chapters with fog, locked and chained tiles, combos, timed levels, a daily challenge, and limited undo/shuffle/hints.
-Repository: https://github.com/minhasar/tile-trio-android
+Repository: https://github.com/maximozzilla/tile-trio-android
 
 ### 🫧 NoPop Bubble Reef — v1.0
 A reef bubble shooter. Drag to aim with a bounce preview, match three or more to pop, and drop floating clusters. 30 levels from shallow lagoon to midnight trench, including star-bubble rescue levels.
-Repository: https://github.com/minhasar/bubble-reef-android
+Repository: https://github.com/maximozzilla/bubble-reef-android
 
 ### 🔤 NoPop Word Wander — v1.0
 Swipe through the letter wheel to find hidden words and fill the crossword, from sunny beaches to the stars. 40 travel levels across 5 zones, bonus words, free hints, stars and unlocks — no way to lose.
-Repository: https://github.com/minhasar/word-wander-android
+Repository: https://github.com/maximozzilla/word-wander-android
 
 ### 🌈 NoPop Rainbow Bottles — v1.0
 A calm water-sort puzzle. Tap a bottle, tap another to pour, and sort every colour into its own bottle. 40 levels across 5 zones, colour-blind friendly symbols, unlimited undo and free hints.
-Repository: https://github.com/minhasar/rainbow-bottles-android
+Repository: https://github.com/maximozzilla/rainbow-bottles-android
 
 ### 🏗️ NoPop Sky Stack — v1.0
 One-tap tower timing. A block slides above your tower — tap to drop it, overhangs are trimmed away, perfect drops grow the tower wider again. 15 levels from daybreak to starry space, plus Endless.
-Repository: https://github.com/minhasar/sky-stack-android
+Repository: https://github.com/maximozzilla/sky-stack-android
 
 ### 🍉 NoPop Slice Splash — v1.0
 Swipe to slice flying fruit, chain combos, grab golden fruit and dodge the spiky bombs. 15 timed levels across orchard, beach and market themes, plus endless Arcade with 3 lives.
-Repository: https://github.com/minhasar/slice-splash-android
+Repository: https://github.com/maximozzilla/slice-splash-android
 
 ### 🧁 NoPop Tiny Bakery — v3.0
 A landscape bakery serving game: customers walk in and queue, you seat them at tables, take orders from speech bubbles, bake and pour at stations, serve from your tray, collect coins and clear tables. Patience hearts, combos, 15 days with stars, and upgrades.
-Repository: https://github.com/minhasar/tiny-bakery-android
+Repository: https://github.com/maximozzilla/tiny-bakery-android
 
 ### 🃏 NoPop Pair Parade — v1.0
 A friendly memory-match parade. Flip cards and find the pairs across animal, fruit and space themes. 24 levels from 3 pairs for young children up to 15 pairs, with a brief peek at the start, relaxed and timed modes, stars and unlocks.
-Repository: https://github.com/minhasar/pair-parade-android
+Repository: https://github.com/maximozzilla/pair-parade-android
 
 ### 💎 NoPop Gem Sweep — v1.0
 A minesweeper-style logic game with gems and hidden traps. Dig safe tiles, use the numbers, and flag the traps — long-press or use flag mode. 15 levels across 3 board sizes, first tap always safe, plus a daily board and free play.
-Repository: https://github.com/minhasar/gem-sweep-android
+Repository: https://github.com/maximozzilla/gem-sweep-android
 
 ### 🏴‍☠️ NoPop Catapult Cove — v2.0
 A slingshot physics demolition game. Pull back, aim and launch your crew — Pip dashes, Mira splits, Boomer explodes, Juno slams, Ember bursts into fire — tap mid-flight for abilities and topple the Snortle forts. Real rotating destruction physics, camera follow, 40 levels across Dawn Cove, Ember Cliffs, Iron Reef and Storm Bay, boss forts and upgrades.
-Repository: https://github.com/minhasar/catapult-cove-android
+Repository: https://github.com/maximozzilla/catapult-cove-android
 
 ### 🏀 NoPop Hoop Hero — v1.0
 Flick-shooting basketball. Drag up in a smooth arc, sink baskets, chain swish streaks for bonus points, beat the clock in timed shootouts and land pure swishes in trick-shot levels — past a moving hoop and a waving defender. 24 courts: Sunset Court, City Lights and Beach Hoops.
-Repository: https://github.com/minhasar/hoop-hero-android
+Repository: https://github.com/maximozzilla/hoop-hero-android
 
 ### 🔴 NoPop Checkers Cove — v1.0
 Classic checkers in a sunny cove. Play the computer on Easy, Medium or Hard, ask for a hint, choose whether captures are forced, or pass-and-play with a friend on the same phone. Multi-jumps, kings and a friendly draw rule.
-Repository: https://github.com/minhasar/checkers-cove-android
+Repository: https://github.com/maximozzilla/checkers-cove-android
 
 ### ♠️ NoPop Card Cove — v1.0
 Klondike solitaire by the sea. Draw 1 for a relaxed game or draw 3 for the classic challenge, play the daily deal, and use hints, undo and the gentle send-home helper whenever you like. Tap to move, double-tap to send a card home, win stats and stars, automatic save.
-Repository: https://github.com/minhasar/card-cove-android
+Repository: https://github.com/maximozzilla/card-cove-android
 
 ## Tools & learning
 
 ### ⭐ NoPop Star Habits — v1.0
 A kids habit tracker tool (a learning app, not a game). Children earn a daily star for reading, homework, brushing teeth and kindness, see a weekly chart and collect badges. Grown-ups use a PIN to edit habits. Everything stays on the device — no accounts, no streak-shaming, every star counts.
-Repository: https://github.com/minhasar/star-habits-android
+Repository: https://github.com/maximozzilla/star-habits-android
 
 ## Coming soon
 
 New games and apps are added daily, and existing apps are upgraded weekly with improvements — check back often for fresh titles and updates.
 
 ### 🏮 NoPop Lantern Pairs — v1.0
-Calm lantern-festival mahjong matching, 18 solvable levels. [⬇ APK](https://github.com/minhasar/lantern-pairs-android/releases/download/v1.0/LanternPairs-v1.0.apk)
+Calm lantern-festival mahjong matching, 18 solvable levels. [⬇ APK](https://github.com/maximozzilla/lantern-pairs-android/releases/download/v1.0/LanternPairs-v1.0.apk)
 
 ### ⛳ NoPop Pocket Greens — v1.0
-Mini golf across 18 holes, solo or 2-player pass-and-play. [⬇ APK](https://github.com/minhasar/pocket-greens-android/releases/download/v1.0/PocketGreens-v1.0.apk)
+Mini golf across 18 holes, solo or 2-player pass-and-play. [⬇ APK](https://github.com/maximozzilla/pocket-greens-android/releases/download/v1.0/PocketGreens-v1.0.apk)
 
 ### 🎨 NoPop Draw & Guess Party — v1.0
-Pass-and-play drawing party for 2–4 players, 72 prompts. [⬇ APK](https://github.com/minhasar/draw-guess-party-android/releases/download/v1.0/DrawGuessParty-v1.0.apk)
+Pass-and-play drawing party for 2–4 players, 72 prompts. [⬇ APK](https://github.com/maximozzilla/draw-guess-party-android/releases/download/v1.0/DrawGuessParty-v1.0.apk)
 
 ### 🗼 NoPop Tower Guard — v1.0
-Garden tower defence across 12 gardens. [⬇ APK](https://github.com/minhasar/tower-guard-android/releases/download/v1.0/TowerGuard-v1.0.apk)
+Garden tower defence across 12 gardens. [⬇ APK](https://github.com/maximozzilla/tower-guard-android/releases/download/v1.0/TowerGuard-v1.0.apk)
 
 ### 🌀 NoPop Maze Dash — v1.0
-Maze racing across 30 mazes with keys, spikes and ghost-best times. [⬇ APK](https://github.com/minhasar/maze-dash-android/releases/download/v1.0/MazeDash-v1.0.apk)
+Maze racing across 30 mazes with keys, spikes and ghost-best times. [⬇ APK](https://github.com/maximozzilla/maze-dash-android/releases/download/v1.0/MazeDash-v1.0.apk)
