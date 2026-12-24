@@ -300,6 +300,23 @@ footer .wordmark{color:#fff}
   .qr img{background:#fff}
 }
 @media(prefers-reduced-motion:reduce){.card,.btn,.download,.showcase img{transition:none}}
+
+.store-note{color:#d7e5f2;font-size:.95rem;margin:14px 0 0;max-width:34em}
+.store-note b{color:#99f6e4}
+.store-banner{display:none}
+@media(max-width:760px){
+  body{padding-bottom:86px}
+  .store-banner{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;
+    display:flex;align-items:center;gap:12px;background:rgba(11,31,51,.97);color:#fff;border:1.5px solid rgba(45,212,191,.6);
+    border-radius:18px;padding:10px 12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.55)}
+  .store-banner img{width:46px;height:46px;border-radius:12px;flex:0 0 auto}
+  .store-banner .sb-text{flex:1;min-width:0;line-height:1.25}
+  .store-banner b{display:block;font-size:.98rem}
+  .store-banner span{color:#bcd2e6;font-size:.8rem}
+  .store-banner a{background:#2dd4bf;color:#04241f;font-weight:900;text-decoration:none;
+    padding:12px 16px;border-radius:12px;min-height:48px;display:inline-flex;align-items:center;white-space:nowrap}
+  .store-banner button{background:transparent;border:0;color:#bcd2e6;font-size:1.2rem;padding:8px;cursor:pointer}
+}
 </style>
 </head>
 <body>
@@ -317,7 +334,7 @@ footer .wordmark{color:#fff}
       <a href="#tools">Tools</a>
       <a href="#updates">Updates</a>
       <a href="#install">Install</a>
-      <a class="nav-cta" href="#games">Download free</a>
+      <a class="nav-cta" href="https://github.com/maximozzilla/nopop-store-android/releases/download/v1.1/NoPopStore-v1.1.apk">🛍️ Get NoPop Store</a>
     </div>
   </div>
 </nav>
@@ -334,9 +351,10 @@ footer .wordmark{color:#fff}
         <span>Fresh NoPop titles land here every day, and games you already have get improvements every week — check back often for the latest.</span></div>
       </div>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#games">⬇ Browse games</a>
-        <a class="btn btn-ghost" href="#install">How to install</a>
+        <a class="btn btn-primary" href="https://github.com/maximozzilla/nopop-store-android/releases/download/v1.1/NoPopStore-v1.1.apk">🛍️ Get NoPop Store — free</a>
+        <a class="btn btn-ghost" href="#games">Browse games</a>
       </div>
+      <p class="store-note">📲 <b>Best way to install:</b> get the free NoPop Store app (136 KB) — every game &amp; app in one place, one-tap installs, <b>update alerts</b> for apps you already have, and an optional <b>daily notification</b> when something new lands.</p>
       <div class="promise" aria-label="NoPop promise">
         <span>🚫 No ads</span><span>🚫 No popups</span><span>📴 Works offline</span>
         <span>👨‍👩‍👧‍👦 Family friendly</span><span>🆓 Free</span><span>📅 New daily</span><span>🔄 Weekly upgrades</span>
@@ -352,6 +370,7 @@ footer .wordmark{color:#fff}
       </div>
 
       <div class="showcase" aria-hidden="true">
+        <img src="icons/nopop-store.png" alt="" width="72" height="72" loading="lazy">
         <img src="icons/piano-tiles.png" alt="" width="72" height="72" loading="lazy">
         <img src="icons/tiny-bakery.png" alt="" width="72" height="72" loading="lazy">
         <img src="icons/catapult-cove.png" alt="" width="72" height="72" loading="lazy">
@@ -647,7 +666,7 @@ function render(){
   document.getElementById("stat-tools").textContent =
     APPS.filter(function(a){return a.cat!=="games";}).length;
   var rail = document.getElementById("featured-rail");
-  APPS.filter(function(a){return a.featured || a.updated || a.isNew;})
+  APPS.filter(function(a){return a.featured || a.updated || a.isNew;}).sort(function(a,b){return (b.name==="NoPop Store")-(a.name==="NoPop Store");})
       .slice(0, 12).forEach(function(a){
     var el = document.createElement("article");
     el.className = "rail-card";
@@ -754,6 +773,20 @@ document.querySelectorAll(".chip").forEach(function(chip){
     applyFilter();
   });
 });
+</script>
+<div class="store-banner" id="store-banner" role="complementary" aria-label="Get NoPop Store">
+  <img src="icons/nopop-store.png" alt="" width="46" height="46">
+  <div class="sb-text"><b>NoPop Store</b><span>All apps + update alerts · 136 KB</span></div>
+  <a href="https://github.com/maximozzilla/nopop-store-android/releases/download/v1.1/NoPopStore-v1.1.apk">⬇ Install</a>
+  <button id="store-banner-close" aria-label="Dismiss NoPop Store banner">×</button>
+</div>
+<script>
+(function(){try{
+  if(sessionStorage.getItem("nopop-store-banner")==="off"){document.getElementById("store-banner").style.display="none";}
+  document.getElementById("store-banner-close").addEventListener("click",function(){
+    document.getElementById("store-banner").style.display="none";
+    sessionStorage.setItem("nopop-store-banner","off");document.body.style.paddingBottom="0";});
+}catch(e){}})();
 </script>
 </body>
 </html>
