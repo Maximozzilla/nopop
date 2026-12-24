@@ -59,6 +59,7 @@ See [GAMES.md](GAMES.md) for a short description of each game.
 
 | App | What it is | Download | Repository |
 |---|---|---|---|
+| 🛍️ NoPop Store | Every NoPop game and app in one place — catalogue, update alerts, one-tap install | [⬇ APK v1.0](https://github.com/minhasar/nopop-store-android/releases/download/v1.0/NoPopStore-v1.0.apk) | [nopop-store-android](https://github.com/minhasar/nopop-store-android) |
 | ⭐ Star Habits | Kids habit tracker tool (learning app, not a game) — daily stars for reading, homework, brushing and kindness, weekly chart, badges, parent PIN, local-only | [⬇ APK v1.0](https://github.com/minhasar/star-habits-android/releases/download/v1.0/StarHabits-v1.0.apk) | [star-habits-android](https://github.com/minhasar/star-habits-android) |
 | 🎓 Prof. PM | PMP study aid — lessons, practice questions and weak-spot tracking | [⬇ APK v1.0](https://github.com/minhasar/BesTeam/releases/download/v1.0/ProfPM-v1.0.apk) | [BesTeam](https://github.com/minhasar/BesTeam) |
 | 🏫 ScoolDay | Student learning games with XP and levels | [⬇ APK v1.0](https://github.com/minhasar/ScoolDay/releases/download/v1.0/ScoolDay-v1.0.apk) | [ScoolDay](https://github.com/minhasar/ScoolDay) |
