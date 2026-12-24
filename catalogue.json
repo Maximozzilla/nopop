@@ -452,6 +452,24 @@
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/dice-home.png"
   },
   {
+   "cat": "games",
+   "icon": "🪸",
+   "genre": "Merge puzzle",
+   "name": "Merge Reef",
+   "version": "v1.0",
+   "size": "169 KB",
+   "desc": "Swipe to merge sea creatures from shell to crab to fish to octopus and grow the legendary Reef Dragon. 12 levels + endless merging, stars and undo.",
+   "repo": "merge-reef-android",
+   "tag": "v1.0",
+   "apk": "MergeReef-v1.0.apk",
+   "slug": "merge-reef",
+   "isNew": true,
+   "featured": true,
+   "pkg": "com.minhas.mergereef",
+   "downloadUrl": "https://github.com/maximozzilla/merge-reef-android/releases/download/v1.0/MergeReef-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/merge-reef.png"
+  },
+  {
    "cat": "learning",
    "icon": "⭐",
    "genre": "Kids habits",

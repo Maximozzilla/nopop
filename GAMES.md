@@ -112,3 +112,7 @@ Repository: https://github.com/maximozzilla/number-quest-jr-android
 ### 🎲 NoPop Dice Home — v1.0
 The family race-home board game. Roll a six to leave home, race around the board, bump rivals back to their base, and bring all your tokens home first. Play against the computer or pass-and-play with 2–4 players on one phone, in quick 2-token or full 4-token races, with star safe squares and board themes to unlock. [⬇ APK](https://github.com/maximozzilla/dice-home-android/releases/download/v1.0/DiceHome-v1.0.apk)
 Repository: https://github.com/maximozzilla/dice-home-android
+
+### 🪸 NoPop Merge Reef — v1.0
+Swipe to merge sea creatures from shell to crab to fish to octopus and grow the legendary Reef Dragon. 12 levels + endless merging, stars and undo. [⬇ APK](https://github.com/maximozzilla/merge-reef-android/releases/download/v1.0/MergeReef-v1.0.apk)
+Repository: https://github.com/maximozzilla/merge-reef-android

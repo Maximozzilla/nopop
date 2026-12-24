@@ -54,6 +54,7 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 🌀 Maze Dash | Maze racing | 30 mazes, keys, spikes, ghost-best | v1.0 | [⬇ APK](https://github.com/maximozzilla/maze-dash-android/releases/download/v1.0/MazeDash-v1.0.apk) | [maze-dash-android](https://github.com/maximozzilla/maze-dash-android) | ✅ Ready |
 | 🦉 Number Quest Jr | Kids maths adventure | 5 worlds, 30 levels, ages 7–12, stars & badges, no timers | v1.0 | [⬇ APK](https://github.com/maximozzilla/number-quest-jr-android/releases/download/v1.0/NumberQuestJr-v1.0.apk) | [number-quest-jr-android](https://github.com/maximozzilla/number-quest-jr-android) | ✅ Ready |
 | 🎲 Dice Home | Family board game | Vs computer or 2–4 player pass-and-play, quick/full races, themes to unlock | v1.0 | [⬇ APK](https://github.com/maximozzilla/dice-home-android/releases/download/v1.0/DiceHome-v1.0.apk) | [dice-home-android](https://github.com/maximozzilla/dice-home-android) | ✅ Ready |
+| 🪸 Merge Reef | Merge puzzle | Swipe-merge sea creatures to grow the Reef Dragon, 12 levels + endless | v1.0 | [⬇ APK](https://github.com/maximozzilla/merge-reef-android/releases/download/v1.0/MergeReef-v1.0.apk) | [merge-reef-android](https://github.com/maximozzilla/merge-reef-android) | ✅ Ready |
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 
