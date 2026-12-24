@@ -47,6 +47,12 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 🔴 Checkers Cove | Checkers board game | Vs computer (3 difficulties), hints, forced-capture toggle, pass-and-play | v1.0 | [⬇ APK](https://github.com/minhasar/checkers-cove-android/releases/download/v1.0/CheckersCove-v1.0.apk) | [checkers-cove-android](https://github.com/minhasar/checkers-cove-android) | ✅ Ready |
 | ♠️ Card Cove | Klondike solitaire | Draw 1 / draw 3, daily deal, hints, undo, send-home helper | v1.0 | [⬇ APK](https://github.com/minhasar/card-cove-android/releases/download/v1.0/CardCove-v1.0.apk) | [card-cove-android](https://github.com/minhasar/card-cove-android) | ✅ Ready |
 
+| 🏮 Lantern Pairs | Mahjong match | 18 levels, 3 festivals, solvable boards | v1.0 | [⬇ APK](https://github.com/minhasar/lantern-pairs-android/releases/download/v1.0/LanternPairs-v1.0.apk) | [lantern-pairs-android](https://github.com/minhasar/lantern-pairs-android) | ✅ Ready |
+| ⛳ Pocket Greens | Mini golf | 18 holes, solo stars + 2-player | v1.0 | [⬇ APK](https://github.com/minhasar/pocket-greens-android/releases/download/v1.0/PocketGreens-v1.0.apk) | [pocket-greens-android](https://github.com/minhasar/pocket-greens-android) | ✅ Ready |
+| 🎨 Draw & Guess Party | Party drawing | 2–4 players pass-and-play, 72 prompts | v1.0 | [⬇ APK](https://github.com/minhasar/draw-guess-party-android/releases/download/v1.0/DrawGuessParty-v1.0.apk) | [draw-guess-party-android](https://github.com/minhasar/draw-guess-party-android) | ✅ Ready |
+| 🗼 Tower Guard | Tower defence | 12 gardens, 4 towers, boss beetle | v1.0 | [⬇ APK](https://github.com/minhasar/tower-guard-android/releases/download/v1.0/TowerGuard-v1.0.apk) | [tower-guard-android](https://github.com/minhasar/tower-guard-android) | ✅ Ready |
+| 🌀 Maze Dash | Maze racing | 30 mazes, keys, spikes, ghost-best | v1.0 | [⬇ APK](https://github.com/minhasar/maze-dash-android/releases/download/v1.0/MazeDash-v1.0.apk) | [maze-dash-android](https://github.com/minhasar/maze-dash-android) | ✅ Ready |
+
 See [GAMES.md](GAMES.md) for a short description of each game.
 
 ## More apps by Maximozzilla
@@ -57,6 +63,10 @@ See [GAMES.md](GAMES.md) for a short description of each game.
 | 🎓 Prof. PM | PMP study aid — lessons, practice questions and weak-spot tracking | [⬇ APK v1.0](https://github.com/minhasar/BesTeam/releases/download/v1.0/ProfPM-v1.0.apk) | [BesTeam](https://github.com/minhasar/BesTeam) |
 | 🏫 ScoolDay | Student learning games with XP and levels | [⬇ APK v1.0](https://github.com/minhasar/ScoolDay/releases/download/v1.0/ScoolDay-v1.0.apk) | [ScoolDay](https://github.com/minhasar/ScoolDay) |
 | 📱 PhoneSummary | Phone summary — battery, storage, memory, network and device info | [⬇ APK v1.0](https://github.com/minhasar/PhoneSummary/releases/download/v1.0/PhoneSummary-v1.0.apk) | [PhoneSummary](https://github.com/minhasar/PhoneSummary) |
+| 🔳 QuickQR | QR maker & scanner — links, Wi-Fi, email, phone, SMS; confirm before opening | [⬇ APK v1.0](https://github.com/minhasar/quickqr-android/releases/download/v1.0/QuickQR-v1.0.apk) | [quickqr-android](https://github.com/minhasar/quickqr-android) |
+| 🪺 NoteNest | Notes & checklists with pinning, colours and search — private and offline | [⬇ APK v1.0](https://github.com/minhasar/notenest-android/releases/download/v1.0/NoteNest-v1.0.apk) | [notenest-android](https://github.com/minhasar/notenest-android) |
+| 🧾 SplitFair | Expense splitter — equal/unequal splits, settle with fewest payments | [⬇ APK v1.0](https://github.com/minhasar/splitfair-android/releases/download/v1.0/SplitFair-v1.0.apk) | [splitfair-android](https://github.com/minhasar/splitfair-android) |
+| 🔁 ConvertKit | Offline unit & currency converter, 9 categories | [⬇ APK v1.0](https://github.com/minhasar/convertkit-android/releases/download/v1.0/ConvertKit-v1.0.apk) | [convertkit-android](https://github.com/minhasar/convertkit-android) |
 | 🔔 DocAlert | Scan, store and track ID documents — passports, Emirates IDs, licences, visas — with expiry reminders | [▶ Google Play](https://play.google.com/store/apps/details?id=com.docalert.myapp) | — |
 
 ## Build a game

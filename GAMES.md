@@ -89,3 +89,18 @@ Repository: https://github.com/minhasar/star-habits-android
 ## Coming soon
 
 New games and apps are added daily, and existing apps are upgraded weekly with improvements — check back often for fresh titles and updates.
+
+### 🏮 NoPop Lantern Pairs — v1.0
+Calm lantern-festival mahjong matching, 18 solvable levels. [⬇ APK](https://github.com/minhasar/lantern-pairs-android/releases/download/v1.0/LanternPairs-v1.0.apk)
+
+### ⛳ NoPop Pocket Greens — v1.0
+Mini golf across 18 holes, solo or 2-player pass-and-play. [⬇ APK](https://github.com/minhasar/pocket-greens-android/releases/download/v1.0/PocketGreens-v1.0.apk)
+
+### 🎨 NoPop Draw & Guess Party — v1.0
+Pass-and-play drawing party for 2–4 players, 72 prompts. [⬇ APK](https://github.com/minhasar/draw-guess-party-android/releases/download/v1.0/DrawGuessParty-v1.0.apk)
+
+### 🗼 NoPop Tower Guard — v1.0
+Garden tower defence across 12 gardens. [⬇ APK](https://github.com/minhasar/tower-guard-android/releases/download/v1.0/TowerGuard-v1.0.apk)
+
+### 🌀 NoPop Maze Dash — v1.0
+Maze racing across 30 mazes with keys, spikes and ghost-best times. [⬇ APK](https://github.com/minhasar/maze-dash-android/releases/download/v1.0/MazeDash-v1.0.apk)

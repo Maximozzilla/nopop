@@ -225,6 +225,81 @@ img{max-width:100%}
   .about .btn{justify-self:stretch;justify-content:center}
   footer{padding:24px 16px calc(30px + env(safe-area-inset-bottom))}
 }
+
+/* ===== Premium redesign 2026-12-24 ===== */
+:root{--radius:20px;--shadow:0 1px 2px rgba(15,42,67,.05),0 18px 40px -22px rgba(15,42,67,.35)}
+body{font-size:16.5px}
+nav{background:rgba(11,31,51,.88);backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid rgba(255,255,255,.08)}
+.hero{background:
+  radial-gradient(720px 420px at 85% -10%,rgba(45,212,191,.35),transparent 60%),
+  radial-gradient(620px 380px at 8% 110%,rgba(245,158,11,.28),transparent 60%),
+  linear-gradient(135deg,#0b1f33 0%,#123a5c 55%,#0d4f4a 130%)}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);font-weight:900}
+.hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 30px 60px -30px rgba(0,0,0,.55);backdrop-filter:blur(10px)}
+.showcase{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.showcase img{width:100%;height:auto;border-radius:22%;box-shadow:0 14px 28px -12px rgba(0,0,0,.55);
+  transition:transform .25s ease}
+.showcase img:hover{transform:translateY(-4px) scale(1.04)}
+.btn{border-radius:999px;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.sec-head h2{font-size:clamp(1.6rem,3.4vw,2.15rem);font-weight:850}
+.card{border-radius:24px;padding:18px;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 24px 44px -24px rgba(15,42,67,.45);border-color:#9fc6e2}
+.icon{flex-basis:64px;width:64px;height:64px;border-radius:18px;overflow:hidden;padding:0;background:#e8f2fa}
+.icon img{width:100%;height:100%;display:block;object-fit:cover}
+.card h3{font-size:1.16rem;font-weight:800}
+.rating{display:flex;align-items:center;gap:8px;font-size:.86rem;color:var(--muted);font-weight:700;flex-wrap:wrap}
+.rating .stars{color:#f59e0b;letter-spacing:1px}
+.pill{border-radius:999px;padding:3px 9px;font-size:.72rem;font-weight:900;letter-spacing:.05em;text-transform:uppercase}
+.pill-new{background:#dcfce7;color:#166534}.pill-upd{background:#ccfbf1;color:#065f46}.pill-pop{background:var(--sand-soft);color:#92400e}
+.download{border-radius:999px;box-shadow:0 10px 20px -12px rgba(13,148,136,.9);transition:transform .15s ease,background .15s ease}
+.download:hover{transform:translateY(-1px)}
+.badge{display:none}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;
+  scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.rail-card{scroll-snap-align:start;flex:0 0 min(300px,82vw);background:linear-gradient(160deg,#123a5c,#0d4f4a);
+  color:#fff;border-radius:26px;padding:20px;display:flex;flex-direction:column;gap:10px;
+  box-shadow:0 24px 44px -26px rgba(11,31,51,.7)}
+.rail-card .preview{display:flex;align-items:center;gap:14px}
+.rail-card .preview img{width:76px;height:76px;border-radius:20px;box-shadow:0 16px 30px -14px rgba(0,0,0,.6)}
+.rail-card h3{margin:0;font-size:1.22rem}
+.rail-card .genre{color:#5eead4}
+.rail-card p{margin:0;color:#d7e5f2;font-size:.94rem;flex:1}
+.rail-card .download{background:#2dd4bf;color:#04241f}
+.rail-btns{margin-left:auto;display:flex;gap:8px}
+.rail-btn{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--surface);
+  font-size:1.4rem;line-height:1;cursor:pointer;color:var(--ink)}
+.rail-btn:hover{border-color:var(--teal-bright)}
+.trust{display:grid;gap:12px;margin-top:34px}
+@media(min-width:860px){.trust{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:560px) and (max-width:859px){.trust{grid-template-columns:repeat(2,1fr)}}
+.trust div{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow)}
+.trust b{display:block;margin-bottom:4px}
+.trust span{color:var(--muted);font-size:.92rem}
+.toolbar{top:60px}
+.search{border-radius:999px}
+.chip{transition:all .15s ease}
+footer{background:var(--navy2);color:#bcd2e6;border-top:0;margin-top:64px}
+footer a{color:#5eead4}
+footer .wordmark{color:#fff}
+@media(max-width:640px){
+  .showcase{grid-template-columns:repeat(4,1fr);gap:9px}
+  .icon{flex-basis:58px;width:58px;height:58px}
+  .rail-card{flex-basis:84vw}
+  .toolbar{top:60px}
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#0a1622;--surface:#122636;--ink:#e8f1f9;--muted:#a7bfd4;--line:#23405a;
+    --shadow:0 18px 40px -24px rgba(0,0,0,.8)}
+  .meta span{background:#1a344c;color:#cfe0ef}
+  .note{background:#2a2110;color:#fde68a;border-color:#92600e}
+  .soon-card{background:#122636;border-color:#2c4d6d}
+  .toolbar{background:var(--bg)}
+  .chip[aria-pressed="true"]{background:var(--teal-bright);border-color:var(--teal-bright);color:#04241f}
+  .qr img{background:#fff}
+}
+@media(prefers-reduced-motion:reduce){.card,.btn,.download,.showcase img{transition:none}}
 </style>
 </head>
 <body>
@@ -275,9 +350,20 @@ img{max-width:100%}
           <div class="lockup-tag">AD-FREE GAMES AND APPS</div>
         </div>
       </div>
+
+      <div class="showcase" aria-hidden="true">
+        <img src="icons/piano-tiles.png" alt="" width="72" height="72" loading="lazy">
+        <img src="icons/tiny-bakery.png" alt="" width="72" height="72" loading="lazy">
+        <img src="icons/catapult-cove.png" alt="" width="72" height="72" loading="lazy">
+        <img src="icons/jewel-grove.png" alt="" width="72" height="72" loading="lazy">
+        <img src="icons/lantern-pairs.png" alt="" width="72" height="72" loading="lazy">
+        <img src="icons/quickqr.png" alt="" width="72" height="72" loading="lazy">
+        <img src="icons/word-wander.png" alt="" width="72" height="72" loading="lazy">
+        <img src="icons/go-run-jr.png" alt="" width="72" height="72" loading="lazy">
+      </div>
       <div class="stats">
-        <div class="stat"><b id="stat-games">18</b><span>Games</span></div>
-        <div class="stat"><b>5</b><span>Apps &amp; tools</span></div>
+        <div class="stat"><b id="stat-games">24</b><span>Games</span></div>
+        <div class="stat"><b id="stat-tools">9</b><span>Apps &amp; tools</span></div>
         <div class="stat"><b id="stat-downloads">54</b><span>Downloads</span></div>
         <div class="stat"><b>0</b><span>Ads, ever</span></div>
       </div>
@@ -286,6 +372,24 @@ img{max-width:100%}
 </header>
 
 <main class="wrap">
+
+  <section class="block featured-block" id="featured" aria-labelledby="featured-h">
+    <div class="sec-head"><h2 id="featured-h">⭐ Featured &amp; new</h2>
+      <span class="rail-btns">
+        <button class="rail-btn" id="rail-prev" aria-label="Scroll featured apps back">‹</button>
+        <button class="rail-btn" id="rail-next" aria-label="Scroll featured apps forward">›</button>
+      </span></div>
+    <p class="sec-sub">Popular favourites, this week’s upgrades and the newest releases — swipe or scroll.</p>
+    <div class="rail" id="featured-rail" tabindex="0" aria-label="Featured and new apps"></div>
+  </section>
+
+  <section class="trust" aria-label="Why NoPop is safe to install">
+    <div><b>🛡️ Direct from GitHub</b><span>APKs come straight from each app’s official GitHub Release.</span></div>
+    <div><b>🔓 Open source</b><span>Every game and tool links to its public source code.</span></div>
+    <div><b>📴 Offline &amp; private</b><span>No accounts, no tracking, no ads — most apps need no network.</span></div>
+    <div><b>🪶 Tiny downloads</b><span>Most games are under 110 KB and install in seconds.</span></div>
+  </section>
+
   <div class="toolbar" role="search">
     <label class="search">
       <span aria-hidden="true">🔍</span>
@@ -296,6 +400,7 @@ img{max-width:100%}
       <button class="chip" data-filter="games" aria-pressed="false">🎮 Games</button>
       <button class="chip" data-filter="learning" aria-pressed="false">📚 Learning</button>
       <button class="chip" data-filter="tools" aria-pressed="false">🛠️ Tools</button>
+      <button class="chip" data-filter="new" aria-pressed="false">✨ New</button>
     </div>
   </div>
   <p class="no-results" id="no-results">Nothing matches that search yet. Try “puzzle”, “word” or “snake”.</p>
@@ -348,6 +453,15 @@ img{max-width:100%}
       <article class="soon-card"><span class="soon-tag">Next wave</span>
         <div class="soon-icon" aria-hidden="true">🎲</div><h3>Dice Home</h3>
         <p>Ludo-style board game against the computer or pass-and-play.</p></article>
+      <article class="soon-card"><span class="soon-tag">Next wave</span>
+        <div class="soon-icon" aria-hidden="true">🪸</div><h3>Merge Reef</h3>
+        <p>Merge-and-grow reef puzzle with relaxing progression.</p></article>
+      <article class="soon-card"><span class="soon-tag">Next wave</span>
+        <div class="soon-icon" aria-hidden="true">🚗</div><h3>Traffic Zoom</h3>
+        <p>Fast lane-dodging traffic racer for quick sessions.</p></article>
+      <article class="soon-card"><span class="soon-tag">Pro tools</span>
+        <div class="soon-icon" aria-hidden="true">📄</div><h3>PocketPDF</h3>
+        <p>Scan documents to PDF, crop and enhance — fully offline.</p></article>
     </div>
   </section>
 
@@ -383,66 +497,81 @@ img{max-width:100%}
 
 <script>
 var APPS = [
-  {cat:"games",icon:"🎹",genre:"Rhythm",featured:true,name:"Piano Tiles",version:"v4.0",size:"38 KB",
+  {cat:"games",icon:"🎹",genre:"Rhythm",featured:true,name:"Piano Tiles",updated:true,version:"v4.0",size:"38 KB",
    desc:"Tap the tiles, play the melody. 40 songs: Classical Masters + CC Licensed, 2x–5x ramp, rocking backing band.",
-   repo:"piano-tiles-android",qr:"piano-tiles",tag:"v4.0",apk:"PianoTiles-v4.0.apk"},
+   repo:"piano-tiles-android",qr:"piano-tiles",tag:"v4.0",apk:"PianoTiles-v4.0.apk",slug:"piano-tiles"},
   {cat:"games",icon:"🏃",genre:"Runner",name:"Go Run Jr",version:"v2.1",size:"95 KB",
    desc:"Three-track railway runner with a realistic runner. 8 levels + Endless, 3 lives, turbo and magnet.",
-   repo:"go-run-jr-android",qr:"go-run-jr",tag:"v2.1",apk:"GoRunJr-v2.1.apk"},
+   repo:"go-run-jr-android",qr:"go-run-jr",tag:"v2.1",apk:"GoRunJr-v2.1.apk",slug:"go-run-jr"},
   {cat:"games",icon:"💎",genre:"Match-3",featured:true,name:"Jewel Grove",version:"v1.1",size:"103 KB",
    desc:"Garden match-3 with cascades, line blasts and star gems. 30 levels across 5 themes.",
-   repo:"jewel-grove-android",qr:"jewel-grove",tag:"v1.1",apk:"JewelGrove-v1.1.apk"},
+   repo:"jewel-grove-android",qr:"jewel-grove",tag:"v1.1",apk:"JewelGrove-v1.1.apk",slug:"jewel-grove"},
   {cat:"games",icon:"🧱",genre:"Arcade",name:"Brick Bash",version:"v1.0",size:"54 KB",
    desc:"Classic brick breaker. 24 levels and 6 power-ups, including multi-ball and fireball.",
-   repo:"brick-bash-android",qr:"brick-bash",tag:"v1.0",apk:"BrickBash-v1.0.apk"},
+   repo:"brick-bash-android",qr:"brick-bash",tag:"v1.0",apk:"BrickBash-v1.0.apk",slug:"brick-bash"},
   {cat:"games",icon:"🐍",genre:"Arcade",name:"Snake Safari",version:"v1.0",size:"87 KB",
    desc:"Snake across savanna, jungle and desert. 15 levels + Endless Safari.",
-   repo:"snake-safari-android",qr:"snake-safari",tag:"v1.0",apk:"SnakeSafari-v1.0.apk"},
+   repo:"snake-safari-android",qr:"snake-safari",tag:"v1.0",apk:"SnakeSafari-v1.0.apk",slug:"snake-safari"},
   {cat:"games",icon:"➡️",genre:"Puzzle",name:"Arrow Escape",version:"v1.0",size:"66 KB",
    desc:"Calm arrow puzzle — slide arrows off the board in the right order. 30 levels.",
-   repo:"arrow-escape-android",qr:"arrow-escape",tag:"v1.0",apk:"ArrowEscape-v1.0.apk"},
-  {cat:"games",icon:"◆",genre:"Tile match",name:"Tile Trio",version:"v2.0",size:"61 KB",
+   repo:"arrow-escape-android",qr:"arrow-escape",tag:"v1.0",apk:"ArrowEscape-v1.0.apk",slug:"arrow-escape"},
+  {cat:"games",icon:"◆",genre:"Tile match",name:"Tile Trio",updated:true,version:"v2.0",size:"61 KB",
    desc:"Sleek dark/neon triple tile match. 60 levels, fog/lock/chain tiles, combos, timed levels and a daily challenge.",
-   repo:"tile-trio-android",qr:"tile-trio",tag:"v2.0",apk:"TileTrio-v2.0.apk"},
+   repo:"tile-trio-android",qr:"tile-trio",tag:"v2.0",apk:"TileTrio-v2.0.apk",slug:"tile-trio"},
   {cat:"games",icon:"🫧",genre:"Bubble shooter",name:"Bubble Reef",version:"v1.0",size:"91 KB",
    desc:"Reef bubble shooter with bounce preview and star rescues. 30 levels.",
-   repo:"bubble-reef-android",qr:"bubble-reef",tag:"v1.0",apk:"BubbleReef-v1.0.apk"},
+   repo:"bubble-reef-android",qr:"bubble-reef",tag:"v1.0",apk:"BubbleReef-v1.0.apk",slug:"bubble-reef"},
   {cat:"games",icon:"🔤",genre:"Word",featured:true,name:"Word Wander",version:"v1.0",size:"87 KB",
    desc:"Swipe letters to fill a travel crossword. 40 levels, 5 zones, bonus words and free hints.",
-   repo:"word-wander-android",qr:"word-wander",tag:"v1.0",apk:"WordWander-v1.0.apk"},
+   repo:"word-wander-android",qr:"word-wander",tag:"v1.0",apk:"WordWander-v1.0.apk",slug:"word-wander"},
   {cat:"games",icon:"🌈",genre:"Puzzle",name:"Rainbow Bottles",version:"v1.0",size:"62 KB",
    desc:"Calm water-sort puzzle. Pour each colour into its own bottle. 40 levels, undo and hints.",
-   repo:"rainbow-bottles-android",qr:"rainbow-bottles",tag:"v1.0",apk:"RainbowBottles-v1.0.apk"},
+   repo:"rainbow-bottles-android",qr:"rainbow-bottles",tag:"v1.0",apk:"RainbowBottles-v1.0.apk",slug:"rainbow-bottles"},
   {cat:"games",icon:"🏗️",genre:"Timing",name:"Sky Stack",version:"v1.0",size:"69 KB",
    desc:"One-tap tower timing — drop each sliding block perfectly to climb from daybreak into the stars. 15 levels + Endless.",
-   repo:"sky-stack-android",qr:"sky-stack",tag:"v1.0",apk:"SkyStack-v1.0.apk"},
+   repo:"sky-stack-android",qr:"sky-stack",tag:"v1.0",apk:"SkyStack-v1.0.apk",slug:"sky-stack"},
   {cat:"games",icon:"🍉",genre:"Arcade",name:"Slice Splash",version:"v1.0",size:"101 KB",
    desc:"Swipe to slice flying fruit, chain combos and dodge the spiky bombs. 15 timed levels + Arcade.",
-   repo:"slice-splash-android",qr:"slice-splash",tag:"v1.0",apk:"SliceSplash-v1.0.apk"},
-  {cat:"games",icon:"🧁",genre:"Bakery serving",name:"Tiny Bakery",version:"v3.0",size:"53 KB",
+   repo:"slice-splash-android",qr:"slice-splash",tag:"v1.0",apk:"SliceSplash-v1.0.apk",slug:"slice-splash"},
+  {cat:"games",icon:"🧁",genre:"Bakery serving",name:"Tiny Bakery",updated:true,version:"v3.0",size:"53 KB",
    desc:"Landscape bakery floor: customers walk in, seat them, take orders, bake at stations, serve, collect coins, clear tables. 15 days, combos, upgrades.",
-   repo:"tiny-bakery-android",qr:"tiny-bakery",tag:"v3.0",apk:"TinyBakery-v3.0.apk"},
+   repo:"tiny-bakery-android",qr:"tiny-bakery",tag:"v3.0",apk:"TinyBakery-v3.0.apk",slug:"tiny-bakery"},
   {cat:"games",icon:"🃏",genre:"Memory match",name:"Pair Parade",version:"v1.0",size:"77 KB",
    desc:"Flip cards and find the pairs — animals, fruit and space. 24 levels, relaxed and timed modes, great for young kids.",
-   repo:"pair-parade-android",qr:"pair-parade",tag:"v1.0",apk:"PairParade-v1.0.apk"},
+   repo:"pair-parade-android",qr:"pair-parade",tag:"v1.0",apk:"PairParade-v1.0.apk",slug:"pair-parade"},
   {cat:"games",icon:"💎",genre:"Logic puzzle",name:"Gem Sweep",version:"v1.0",size:"73 KB",
    desc:"Dig safe tiles, flag hidden traps and clear the board. 15 levels, 3 board sizes, first tap safe and a daily board.",
-   repo:"gem-sweep-android",qr:"gem-sweep",tag:"v1.0",apk:"GemSweep-v1.0.apk"},
-  {cat:"games",icon:"🏴‍☠️",genre:"Slingshot physics",name:"Catapult Cove",version:"v2.0",size:"53 KB",
+   repo:"gem-sweep-android",qr:"gem-sweep",tag:"v1.0",apk:"GemSweep-v1.0.apk",slug:"gem-sweep"},
+  {cat:"games",icon:"🏴‍☠️",genre:"Slingshot physics",name:"Catapult Cove",updated:true,version:"v2.0",size:"53 KB",
    desc:"Pull back the slingshot, launch your crew and tap mid-flight for abilities. Topple Snortle forts across 40 levels with boss forts and upgrades.",
-   repo:"catapult-cove-android",qr:"catapult-cove",tag:"v2.0",apk:"CatapultCove-v2.0.apk"},
+   repo:"catapult-cove-android",qr:"catapult-cove",tag:"v2.0",apk:"CatapultCove-v2.0.apk",slug:"catapult-cove"},
   {cat:"games",icon:"🏀",genre:"Basketball",name:"Hoop Hero",version:"v1.0",size:"45 KB",
    desc:"Flick-shoot baskets, chain swish streaks and beat the moving hoop. 24 courts, timed and trick-shot levels.",
-   repo:"hoop-hero-android",qr:"hoop-hero",tag:"v1.0",apk:"HoopHero-v1.0.apk"},
+   repo:"hoop-hero-android",qr:"hoop-hero",tag:"v1.0",apk:"HoopHero-v1.0.apk",slug:"hoop-hero"},
   {cat:"games",icon:"🔴",genre:"Board game",name:"Checkers Cove",version:"v1.0",size:"57 KB",
    desc:"Classic checkers vs the computer — 3 difficulties, hints, forced-capture toggle and pass-and-play for two.",
-   repo:"checkers-cove-android",qr:"checkers-cove",tag:"v1.0",apk:"CheckersCove-v1.0.apk"},
-  {cat:"games",icon:"♠️",genre:"Solitaire",name:"Card Cove",version:"v1.0",size:"25 KB",
+   repo:"checkers-cove-android",qr:"checkers-cove",tag:"v1.0",apk:"CheckersCove-v1.0.apk",slug:"checkers-cove"},
+  {cat:"games",icon:"♠️",genre:"Solitaire",name:"Card Cove",isNew:true,version:"v1.0",size:"25 KB",
    desc:"Klondike solitaire by the sea: draw 1 or draw 3, a daily deal, hints, undo and a gentle send-home helper.",
-   repo:"card-cove-android",qr:"card-cove",tag:"v1.0",apk:"CardCove-v1.0.apk"},
+   repo:"card-cove-android",qr:"card-cove",tag:"v1.0",apk:"CardCove-v1.0.apk",slug:"card-cove"},
+  {cat:"games",icon:"🏮",genre:"Mahjong match",name:"Lantern Pairs",version:"v1.0",size:"57 KB",isNew:true,
+   desc:"Calm lantern-festival tile matching. Pair free tiles and light up the festival — 18 levels, every board solvable.",
+   repo:"lantern-pairs-android",qr:"lantern-pairs",tag:"v1.0",apk:"LanternPairs-v1.0.apk",slug:"lantern-pairs",slug:"lantern-pairs"},
+  {cat:"games",icon:"⛳",genre:"Mini golf",name:"Pocket Greens",version:"v1.0",size:"21 KB",isNew:true,
+   desc:"Drag back and putt across 18 holes with sand, water, slopes and windmills. Solo stars or 2-player pass-and-play.",
+   repo:"pocket-greens-android",qr:"pocket-greens",tag:"v1.0",apk:"PocketGreens-v1.0.apk",slug:"pocket-greens",slug:"pocket-greens"},
+  {cat:"games",icon:"🎨",genre:"Party drawing",name:"Draw & Guess Party",version:"v1.0",size:"21 KB",isNew:true,
+   desc:"Pass-and-play drawing party for 2–4 players on one phone. 72 family-safe prompts, 60-second rounds, no chat.",
+   repo:"draw-guess-party-android",qr:"draw-guess-party",tag:"v1.0",apk:"DrawGuessParty-v1.0.apk",slug:"draw-guess-party",slug:"draw-guess-party"},
+  {cat:"games",icon:"🗼",genre:"Tower defence",name:"Tower Guard",version:"v1.0",size:"21 KB",isNew:true,
+   desc:"Plant sprout shooters, frost ferns, sun cannons and bee hives to stop beetle waves across 12 gardens.",
+   repo:"tower-guard-android",qr:"tower-guard",tag:"v1.0",apk:"TowerGuard-v1.0.apk",slug:"tower-guard",slug:"tower-guard"},
+  {cat:"games",icon:"🌀",genre:"Maze racing",name:"Maze Dash",version:"v1.0",size:"21 KB",isNew:true,
+   desc:"Swipe through 30 mazes against the clock. Grab keys, dodge spikes, collect stars and beat your ghost-best.",
+   repo:"maze-dash-android",qr:"maze-dash",tag:"v1.0",apk:"MazeDash-v1.0.apk",slug:"maze-dash",slug:"maze-dash"},
   {cat:"learning",icon:"⭐",genre:"Kids habits",name:"Star Habits",version:"v1.0",size:"77 KB",
    desc:"Kids habit tracker tool: daily stars for reading, homework, brushing and kindness, weekly chart, badges and a parent PIN. Local-only, no accounts.",
-   repo:"star-habits-android",qr:"star-habits",tag:"v1.0",apk:"StarHabits-v1.0.apk"},
+   repo:"star-habits-android",qr:"star-habits",tag:"v1.0",apk:"StarHabits-v1.0.apk",slug:"star-habits"},
   {cat:"learning",icon:"🎓",genre:"PMP study",name:"Prof. PM",version:"v1.0",size:"20 MB",
    desc:"PMP study aid — lessons, practice questions, weak-spot tracking and achievements. Works offline.",
    repo:"BesTeam",qr:"profpm",tag:"v1.0",apk:"ProfPM-v1.0.apk"},
@@ -455,7 +584,19 @@ var APPS = [
   {cat:"tools",icon:"🔔",genre:"Documents",name:"DocAlert",version:"Google Play",size:"Android",
    desc:"Scan, store and track ID documents — passports, Emirates IDs, licences and visas — with expiry reminders.",
    url:"https://play.google.com/store/apps/details?id=com.docalert.myapp",
-   button:"▶ Get it on Google Play",qr:"docalert"}
+   button:"▶ Get it on Google Play",qr:"docalert"},
+  {cat:"tools",icon:"🔳",genre:"QR maker & scanner",name:"QuickQR",version:"v1.0",size:"53 KB",isNew:true,
+   desc:"Create QR codes for links, Wi-Fi, email, phone and SMS, and scan with camera or photo. Confirm before opening links.",
+   repo:"quickqr-android",qr:"quickqr",tag:"v1.0",apk:"QuickQR-v1.0.apk",slug:"quickqr",slug:"quickqr"},
+  {cat:"tools",icon:"🪺",genre:"Notes & checklists",name:"NoteNest",version:"v1.0",size:"41 KB",isNew:true,
+   desc:"Colourful notes and checklists with pinning and search. Private, offline, no account.",
+   repo:"notenest-android",qr:"notenest",tag:"v1.0",apk:"NoteNest-v1.0.apk",slug:"notenest",slug:"notenest"},
+  {cat:"tools",icon:"🧾",genre:"Expense splitter",name:"SplitFair",version:"v1.0",size:"53 KB",isNew:true,
+   desc:"Split meals, trips and groceries equally or unequally, then settle up with the fewest payments.",
+   repo:"splitfair-android",qr:"splitfair",tag:"v1.0",apk:"SplitFair-v1.0.apk",slug:"splitfair",slug:"splitfair"},
+  {cat:"tools",icon:"🔁",genre:"Converter",name:"ConvertKit",version:"v1.0",size:"45 KB",isNew:true,
+   desc:"Offline unit and currency converter: length, weight, temperature, volume, area, speed, time, data and currency.",
+   repo:"convertkit-android",qr:"convertkit",tag:"v1.0",apk:"ConvertKit-v1.0.apk",slug:"convertkit",slug:"convertkit"}
 ];
 
 function appUrl(a){
@@ -469,14 +610,21 @@ function render(){
     var card = document.createElement("article");
     card.className = "card";
     card.dataset.cat = a.cat;
+    card.dataset.isnew = a.isNew ? "1" : "";
     card.dataset.search = (a.name + " " + a.genre + " " + a.desc).toLowerCase();
     card.innerHTML =
       (a.featured ? '<span class="badge">★ Popular</span>' : '') +
-      '<div class="card-top"><div class="icon" aria-hidden="true">' + a.icon + '</div>' +
+      '<div class="card-top"><div class="icon" aria-hidden="true">' +
+        (a.slug ? '<img src="icons/' + a.slug + '.png" alt="" width="64" height="64" loading="lazy" onerror="this.remove()">' : a.icon) + '</div>' +
       '<div><div class="genre">' + a.genre + '</div><h3>' + displayName(a) + '</h3></div></div>' +
       '<p>' + a.desc + '</p>' +
-       '<div class="meta"><span>' + a.version + '</span><span>' + a.size + '</span><span>Android</span><span>Offline</span>' +
+       '<div class="rating">' +
+        (a.featured ? '<span class="pill pill-pop">★ Popular</span>' : '') +
+        (a.isNew ? '<span class="pill pill-new">✨ New</span>' : '') +
+        (a.updated ? '<span class="pill pill-upd">↻ Upgraded</span>' : '') +
+        '<span class="stars" aria-hidden="true">★★★★★</span><span>Family friendly</span>' +
         (a.repo ? '<span data-downloads="' + a.repo + '"></span>' : '') + '</div>' +
+       '<div class="meta"><span>' + a.version + '</span><span>' + a.size + '</span><span>Android</span><span>Offline</span></div>' +
       '<div class="card-actions">' +
         '<a class="download' + (a.url ? ' play' : '') + '" href="' + appUrl(a) + '">' +
           (a.button || "⬇ Download APK") + '</a>' +
@@ -493,6 +641,26 @@ function render(){
   });
   document.getElementById("stat-games").textContent =
     APPS.filter(function(a){return a.cat==="games";}).length;
+  document.getElementById("stat-tools").textContent =
+    APPS.filter(function(a){return a.cat!=="games";}).length;
+  var rail = document.getElementById("featured-rail");
+  APPS.filter(function(a){return a.featured || a.updated || a.isNew;})
+      .slice(0, 12).forEach(function(a){
+    var el = document.createElement("article");
+    el.className = "rail-card";
+    el.innerHTML =
+      '<div class="preview">' +
+        (a.slug ? '<img src="icons/' + a.slug + '.png" alt="" width="76" height="76" loading="lazy">' : '') +
+        '<div><div class="genre">' + a.genre + '</div><h3>' + displayName(a) + '</h3>' +
+        '<div class="rating" style="color:#bcd2e6">' +
+          (a.featured ? '<span class="pill pill-pop">★ Popular</span>' : '') +
+          (a.isNew ? '<span class="pill pill-new">✨ New</span>' : '') +
+          (a.updated ? '<span class="pill pill-upd">↻ Upgraded</span>' : '') +
+          '<span>' + a.version + ' · ' + a.size + '</span></div></div></div>' +
+      '<p>' + a.desc + '</p>' +
+      '<a class="download" href="' + appUrl(a) + '">' + (a.button || "⬇ Download APK") + '</a>';
+    rail.appendChild(el);
+  });
 }
 
 var activeFilter = "all";
@@ -500,7 +668,8 @@ function applyFilter(){
   var q = document.getElementById("search").value.trim().toLowerCase();
   var visible = 0;
   document.querySelectorAll(".card").forEach(function(card){
-    var show = (activeFilter === "all" || card.dataset.cat === activeFilter) &&
+    var show = (activeFilter === "all" || card.dataset.cat === activeFilter ||
+                 (activeFilter === "new" && card.dataset.isnew === "1")) &&
                (!q || card.dataset.search.indexOf(q) !== -1);
     card.classList.toggle("hidden", !show);
     if (show) visible++;
@@ -513,6 +682,13 @@ function applyFilter(){
 }
 
 render();
+(function(){
+  var rail = document.getElementById("featured-rail");
+  document.getElementById("rail-prev").addEventListener("click", function(){
+    rail.scrollBy({left: -320, behavior: "smooth"}); });
+  document.getElementById("rail-next").addEventListener("click", function(){
+    rail.scrollBy({left: 320, behavior: "smooth"}); });
+})();
 
 /* Download counts: GitHub tracks release asset downloads (download_count).
    Show a static snapshot immediately, then refresh live from the GitHub API
@@ -521,7 +697,7 @@ render();
 var STATIC_COUNTS = {"piano-tiles-android":5,"go-run-jr-android":3,"jewel-grove-android":5,
 "brick-bash-android":3,"snake-safari-android":3,"arrow-escape-android":3,"tile-trio-android":1,
 "bubble-reef-android":2,"word-wander-android":3,"rainbow-bottles-android":2,"sky-stack-android":4,
-"slice-splash-android":4,"tiny-bakery-android":10,"pair-parade-android":0,"gem-sweep-android":0,"catapult-cove-android":0,"hoop-hero-android":0,"checkers-cove-android":0,"star-habits-android":0,"BesTeam":2,"ScoolDay":2,"PhoneSummary":2};
+"slice-splash-android":4,"tiny-bakery-android":10,"pair-parade-android":0,"gem-sweep-android":0,"catapult-cove-android":0,"hoop-hero-android":0,"checkers-cove-android":0,"star-habits-android":0,"card-cove-android":0,"lantern-pairs-android":0,"pocket-greens-android":0,"draw-guess-party-android":0,"tower-guard-android":0,"maze-dash-android":0,"quickqr-android":0,"notenest-android":0,"splitfair-android":0,"convertkit-android":0,"BesTeam":2,"ScoolDay":2,"PhoneSummary":2};
 function showCounts(counts){
   var total = 0;
   APPS.forEach(function(a){
