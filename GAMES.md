@@ -120,3 +120,7 @@ Repository: https://github.com/maximozzilla/merge-reef-android
 ### 🚗 NoPop Traffic Zoom — v1.0
 Lane-dodge racing: weave through traffic, grab coins and skim past cars for near-miss combos across 10 stages, with stars and unlockable car colours. [⬇ APK](https://github.com/maximozzilla/traffic-zoom-android/releases/download/v1.0/TrafficZoom-v1.0.apk)
 Repository: https://github.com/maximozzilla/traffic-zoom-android
+
+### 🖍️ NoPop Colour Calm — v1.0
+A calm tap-to-fill colouring book: six original pictures (Sunset Cove, Reef Fish, Garden Flower, Rocket Trip, Cat Nap, Calm Mandala), 32 colours, undo and clear any time, progress and stars per picture, and save your finished art as a PNG. No timers, no fail state — made for kids and adults alike. [⬇ APK](https://github.com/maximozzilla/colour-calm-android/releases/download/v1.0/ColourCalm-v1.0.apk)
+Repository: https://github.com/maximozzilla/colour-calm-android

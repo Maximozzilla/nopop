@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "apps": [
   {
    "cat": "tools",
@@ -486,6 +486,23 @@
    "pkg": "com.minhas.trafficzoom",
    "downloadUrl": "https://github.com/maximozzilla/traffic-zoom-android/releases/download/v1.0/TrafficZoom-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/traffic-zoom.png"
+  },
+  {
+   "cat": "games",
+   "icon": "🖍️",
+   "genre": "Colouring",
+   "name": "Colour Calm",
+   "version": "v1.0",
+   "size": "177 KB",
+   "desc": "Calm tap-to-fill colouring book: six original pictures, 32 colours, undo and clear, save your art as a PNG. No timers, no wrong answers.",
+   "repo": "colour-calm-android",
+   "tag": "v1.0",
+   "apk": "ColourCalm-v1.0.apk",
+   "slug": "colour-calm",
+   "isNew": true,
+   "pkg": "com.minhas.colourcalm",
+   "downloadUrl": "https://github.com/maximozzilla/colour-calm-android/releases/download/v1.0/ColourCalm-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/colour-calm.png"
   },
   {
    "cat": "learning",
