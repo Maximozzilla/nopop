@@ -57,6 +57,7 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 🪸 Merge Reef | Merge puzzle | Swipe-merge sea creatures to grow the Reef Dragon, 12 levels + endless | v1.0 | [⬇ APK](https://github.com/maximozzilla/merge-reef-android/releases/download/v1.0/MergeReef-v1.0.apk) | [merge-reef-android](https://github.com/maximozzilla/merge-reef-android) | ✅ Ready |
 | 🚗 Traffic Zoom | Lane-dodge racing | Weave through traffic, near-miss combos, 10 stages, car colours | v1.0 | [⬇ APK](https://github.com/maximozzilla/traffic-zoom-android/releases/download/v1.0/TrafficZoom-v1.0.apk) | [traffic-zoom-android](https://github.com/maximozzilla/traffic-zoom-android) | ✅ Ready |
 | 🖍️ Colour Calm | Colouring book | Six original pictures, 32 colours, undo/clear, save as PNG, no timers | v1.0 | [⬇ APK](https://github.com/maximozzilla/colour-calm-android/releases/download/v1.0/ColourCalm-v1.0.apk) | [colour-calm-android](https://github.com/maximozzilla/colour-calm-android) | ✅ Ready |
+| 🌳 Number Grove | Sudoku | 4×4 kids, 6×6 grove, 9×9 classic, unique solutions, notes, hints, daily puzzle | v1.0 | [⬇ APK](https://github.com/maximozzilla/number-grove-android/releases/download/v1.0/NumberGrove-v1.0.apk) | [number-grove-android](https://github.com/maximozzilla/number-grove-android) | ✅ Ready |
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 

@@ -124,3 +124,7 @@ Repository: https://github.com/maximozzilla/traffic-zoom-android
 ### 🖍️ NoPop Colour Calm — v1.0
 A calm tap-to-fill colouring book: six original pictures (Sunset Cove, Reef Fish, Garden Flower, Rocket Trip, Cat Nap, Calm Mandala), 32 colours, undo and clear any time, progress and stars per picture, and save your finished art as a PNG. No timers, no fail state — made for kids and adults alike. [⬇ APK](https://github.com/maximozzilla/colour-calm-android/releases/download/v1.0/ColourCalm-v1.0.apk)
 Repository: https://github.com/maximozzilla/colour-calm-android
+
+### 🌳 NoPop Number Grove — v1.0
+Sudoku under the trees: gentle 4x4 for kids, 6x6 grove and classic 9x9 at Easy, Medium and Hard, every puzzle generated with exactly one solution. Notes mode for pencil marks, erase, 3 hints, gentle mistake marking with no game over, stars, auto-save and a daily 9x9 puzzle. [⬇ APK](https://github.com/maximozzilla/number-grove-android/releases/download/v1.0/NumberGrove-v1.0.apk)
+Repository: https://github.com/maximozzilla/number-grove-android
