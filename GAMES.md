@@ -128,3 +128,7 @@ Repository: https://github.com/maximozzilla/colour-calm-android
 ### 🌳 NoPop Number Grove — v1.0
 Sudoku under the trees: gentle 4x4 for kids, 6x6 grove and classic 9x9 at Easy, Medium and Hard, every puzzle generated with exactly one solution. Notes mode for pencil marks, erase, 3 hints, gentle mistake marking with no game over, stars, auto-save and a daily 9x9 puzzle. [⬇ APK](https://github.com/maximozzilla/number-grove-android/releases/download/v1.0/NumberGrove-v1.0.apk)
 Repository: https://github.com/maximozzilla/number-grove-android
+
+### 🤖 NoPop Agent Flow Lab — v1.0
+Learn how AI-agent workflows are built: chain input, summarise, decide, transform and output steps from three starter templates or a blank canvas, validate the flow, and run a clearly-labelled offline simulation using simple on-device text rules — no real AI model, no account, no API key, nothing leaves your phone. Export, copy, download or import your flow as JSON. [⬇ APK](https://github.com/maximozzilla/agent-flow-lab-android/releases/download/v1.0/AgentFlowLab-v1.0.apk)
+Repository: https://github.com/maximozzilla/agent-flow-lab-android

@@ -8,7 +8,7 @@
 
 Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. The goal behind NoPop is to make ad-free games and apps accessible and available for free, and to make information accessible to anyone.
 
-✨ **39 apps total — 3 new games and apps are added daily, and existing apps are upgraded weekly with improvements** — check back often for fresh titles and updates.
+✨ **41 apps total — 3 new games and apps are added daily, and existing apps are upgraded weekly with improvements** — check back often for fresh titles and updates.
 
 ## The NoPop promise
 
@@ -74,6 +74,7 @@ See [GAMES.md](GAMES.md) for a short description of each game.
 | 🪺 NoteNest | Notes & checklists with pinning, colours and search — private and offline | [⬇ APK v1.0](https://github.com/maximozzilla/notenest-android/releases/download/v1.0/NoteNest-v1.0.apk) | [notenest-android](https://github.com/maximozzilla/notenest-android) |
 | 🧾 SplitFair | Expense splitter — equal/unequal splits, settle with fewest payments | [⬇ APK v1.0](https://github.com/maximozzilla/splitfair-android/releases/download/v1.0/SplitFair-v1.0.apk) | [splitfair-android](https://github.com/maximozzilla/splitfair-android) |
 | 🔁 ConvertKit | Offline unit & currency converter, 9 categories | [⬇ APK v1.0](https://github.com/maximozzilla/convertkit-android/releases/download/v1.0/ConvertKit-v1.0.apk) | [convertkit-android](https://github.com/maximozzilla/convertkit-android) |
+| 🤖 Agent Flow Lab | Learn AI-agent workflows — chain steps, run an offline simulation, export JSON; no account or API key | [⬇ APK v1.0](https://github.com/maximozzilla/agent-flow-lab-android/releases/download/v1.0/AgentFlowLab-v1.0.apk) | [agent-flow-lab-android](https://github.com/maximozzilla/agent-flow-lab-android) |
 | 🔔 DocAlert | Scan, store and track ID documents — passports, Emirates IDs, licences, visas — with expiry reminders | [▶ Google Play](https://play.google.com/store/apps/details?id=com.docalert.myapp) | — |
 
 ## Build a game
