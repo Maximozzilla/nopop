@@ -8,7 +8,7 @@
 
 Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. The goal behind NoPop is to make ad-free games and apps accessible and available for free, and to make information accessible to anyone.
 
-✨ **New games and apps are added daily, and existing apps are upgraded weekly with improvements** — check back often for fresh titles and updates.
+✨ **39 apps total — 3 new games and apps are added daily, and existing apps are upgraded weekly with improvements** — check back often for fresh titles and updates.
 
 ## The NoPop promise
 
