@@ -132,3 +132,7 @@ Repository: https://github.com/maximozzilla/number-grove-android
 ### 🤖 NoPop Agent Flow Lab — v1.0
 Learn how AI-agent workflows are built: chain input, summarise, decide, transform and output steps from three starter templates or a blank canvas, validate the flow, and run a clearly-labelled offline simulation using simple on-device text rules — no real AI model, no account, no API key, nothing leaves your phone. Export, copy, download or import your flow as JSON. [⬇ APK](https://github.com/maximozzilla/agent-flow-lab-android/releases/download/v1.0/AgentFlowLab-v1.0.apk)
 Repository: https://github.com/maximozzilla/agent-flow-lab-android
+
+### ❓ NoPop Quiz Cove — v1.0
+Family trivia with 5 offline question packs (General, Science, World, Sport and Animals) and 60 original questions. Beat the clock for bonus points, use 50:50 and +10 seconds lifelines, earn stars to unlock the next pack, or challenge a friend in pass-and-play 2-player mode. [⬇ APK](https://github.com/maximozzilla/quiz-cove-android/releases/download/v1.0/QuizCove-v1.0.apk)
+Repository: https://github.com/maximozzilla/quiz-cove-android

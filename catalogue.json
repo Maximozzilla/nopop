@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "apps": [
     {
       "cat": "tools",
@@ -695,6 +695,24 @@
       "downloadUrl": "https://github.com/maximozzilla/convertkit-android/releases/download/v1.0/ConvertKit-v1.0.apk",
       "iconUrl": "https://maximozzilla.github.io/nopop/icons/convertkit.png",
       "added": "2026-12-24"
+    },
+    {
+      "cat": "games",
+      "icon": "❓",
+      "genre": "Trivia",
+      "name": "Quiz Cove",
+      "version": "v1.0",
+      "size": "145 KB",
+      "desc": "Family trivia: 5 offline packs, 60 original questions, beat-the-clock timer, lifelines and pass-and-play 2-player mode.",
+      "repo": "quiz-cove-android",
+      "tag": "v1.0",
+      "apk": "QuizCove-v1.0.apk",
+      "slug": "quiz-cove",
+      "isNew": true,
+      "pkg": "com.minhas.quizcove",
+      "downloadUrl": "https://github.com/maximozzilla/quiz-cove-android/releases/download/v1.0/QuizCove-v1.0.apk",
+      "iconUrl": "https://maximozzilla.github.io/nopop/icons/quiz-cove.png",
+      "added": "2026-12-26"
     }
   ]
 }
