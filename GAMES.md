@@ -136,3 +136,7 @@ Repository: https://github.com/maximozzilla/agent-flow-lab-android
 ### ❓ NoPop Quiz Cove — v1.0
 Family trivia with 5 offline question packs (General, Science, World, Sport and Animals) and 60 original questions. Beat the clock for bonus points, use 50:50 and +10 seconds lifelines, earn stars to unlock the next pack, or challenge a friend in pass-and-play 2-player mode. [⬇ APK](https://github.com/maximozzilla/quiz-cove-android/releases/download/v1.0/QuizCove-v1.0.apk)
 Repository: https://github.com/maximozzilla/quiz-cove-android
+
+### 🦸 NoPop Leap Legends — v1.0
+Cape-and-platforms adventure: run, jump and double-jump across 12 levels in 3 worlds with moving platforms, springs, spike traps and checkpoint flags. Collect 3 hidden stars per level for a perfect ★★★ and earn stars to unlock 6 hero cape colours. [⬇ APK](https://github.com/maximozzilla/leap-legends-android/releases/download/v1.0/LeapLegends-v1.0.apk)
+Repository: https://github.com/maximozzilla/leap-legends-android

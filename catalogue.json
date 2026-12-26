@@ -713,6 +713,24 @@
       "downloadUrl": "https://github.com/maximozzilla/quiz-cove-android/releases/download/v1.0/QuizCove-v1.0.apk",
       "iconUrl": "https://maximozzilla.github.io/nopop/icons/quiz-cove.png",
       "added": "2026-12-26"
+    },
+    {
+      "cat": "games",
+      "icon": "🦸",
+      "genre": "Platformer",
+      "name": "Leap Legends",
+      "version": "v1.0",
+      "size": "165 KB",
+      "desc": "Cape-and-platforms adventure: run, jump and double-jump across 12 levels in 3 worlds, collect stars, dodge spikes and reach the flag.",
+      "repo": "leap-legends-android",
+      "tag": "v1.0",
+      "apk": "LeapLegends-v1.0.apk",
+      "slug": "leap-legends",
+      "isNew": true,
+      "pkg": "com.minhas.leaplegends",
+      "downloadUrl": "https://github.com/maximozzilla/leap-legends-android/releases/download/v1.0/LeapLegends-v1.0.apk",
+      "iconUrl": "https://maximozzilla.github.io/nopop/icons/leap-legends.png",
+      "added": "2026-12-26"
     }
   ]
 }
