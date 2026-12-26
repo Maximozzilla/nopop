@@ -8,7 +8,7 @@
 
 Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. The goal behind NoPop is to make ad-free games and apps accessible and available for free, and to make information accessible to anyone.
 
-✨ **41 apps total — 3 new games and apps are added daily, and existing apps are upgraded weekly with improvements** — check back often for fresh titles and updates.
+✨ **44 apps total — 3 new games and apps are added daily, and existing apps are upgraded weekly with improvements** — check back often for fresh titles and updates.
 
 ## The NoPop promise
 
@@ -60,6 +60,7 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 🌳 Number Grove | Sudoku | 4×4 kids, 6×6 grove, 9×9 classic, unique solutions, notes, hints, daily puzzle | v1.0 | [⬇ APK](https://github.com/maximozzilla/number-grove-android/releases/download/v1.0/NumberGrove-v1.0.apk) | [number-grove-android](https://github.com/maximozzilla/number-grove-android) | ✅ Ready |
 | ❓ Quiz Cove | Family trivia | 5 packs, 60 questions, lifelines, 2-player pass-and-play | v1.0 | [⬇ APK](https://github.com/maximozzilla/quiz-cove-android/releases/download/v1.0/QuizCove-v1.0.apk) | [quiz-cove-android](https://github.com/maximozzilla/quiz-cove-android) | ✅ Ready |
 | 🦸 Leap Legends | Platformer | 12 levels, 3 worlds, double-jump, stars, cape unlocks | v1.0 | [⬇ APK](https://github.com/maximozzilla/leap-legends-android/releases/download/v1.0/LeapLegends-v1.0.apk) | [leap-legends-android](https://github.com/maximozzilla/leap-legends-android) | ✅ Ready |
+| ⚽ Penalty Pop | Penalty kicks | 8-keeper tournament ladder, pass-and-play 2-player shootouts, ball unlocks | v1.0 | [⬇ APK](https://github.com/maximozzilla/penalty-pop-android/releases/download/v1.0/PenaltyPop-v1.0.apk) | [penalty-pop-android](https://github.com/maximozzilla/penalty-pop-android) | ✅ Ready |
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 

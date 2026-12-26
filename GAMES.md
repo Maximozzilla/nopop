@@ -140,3 +140,7 @@ Repository: https://github.com/maximozzilla/quiz-cove-android
 ### 🦸 NoPop Leap Legends — v1.0
 Cape-and-platforms adventure: run, jump and double-jump across 12 levels in 3 worlds with moving platforms, springs, spike traps and checkpoint flags. Collect 3 hidden stars per level for a perfect ★★★ and earn stars to unlock 6 hero cape colours. [⬇ APK](https://github.com/maximozzilla/leap-legends-android/releases/download/v1.0/LeapLegends-v1.0.apk)
 Repository: https://github.com/maximozzilla/leap-legends-android
+
+### ⚽ NoPop Penalty Pop — v1.0
+Swipe-to-shoot penalty kicks: flick up from the ball to aim, mind the power or it flies over the bar. Beat 8 keepers in a tournament ladder — each reads your shots better than the last — score 5/5 for ★★★ and unlock 6 ball styles, or play pass-and-play 2-player shootouts where the keeper secretly picks a dive. [⬇ APK](https://github.com/maximozzilla/penalty-pop-android/releases/download/v1.0/PenaltyPop-v1.0.apk)
+Repository: https://github.com/maximozzilla/penalty-pop-android
