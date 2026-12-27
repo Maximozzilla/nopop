@@ -79,6 +79,7 @@ See [GAMES.md](GAMES.md) for a short description of each game.
 | 🔁 ConvertKit | Offline unit & currency converter, 9 categories | [⬇ APK v1.0](https://github.com/maximozzilla/convertkit-android/releases/download/v1.0/ConvertKit-v1.0.apk) | [convertkit-android](https://github.com/maximozzilla/convertkit-android) |
 | 🤖 Agent Flow Lab | Learn AI-agent workflows — chain steps, run an offline simulation, export JSON; no account or API key | [⬇ APK v1.0](https://github.com/maximozzilla/agent-flow-lab-android/releases/download/v1.0/AgentFlowLab-v1.0.apk) | [agent-flow-lab-android](https://github.com/maximozzilla/agent-flow-lab-android) |
 | 🌱 Focus Grove | Pomodoro focus timer — grow a grove one session at a time, streaks, 7-day chart, fully offline | [⬇ APK v1.0](https://github.com/Maximozzilla/focus-grove-android/releases/download/v1.0/FocusGrove-v1.0.apk) | [focus-grove-android](https://github.com/Maximozzilla/focus-grove-android) |
+| 🛒 ShopList | Shopping list — categories, quantities, tick-off shopping, repeat lists, plain-text sharing, fully offline | [⬇ APK v1.0](https://github.com/Maximozzilla/shoplist-android/releases/download/v1.0/ShopList-v1.0.apk) | [shoplist-android](https://github.com/Maximozzilla/shoplist-android) |
 | 🔔 DocAlert | Scan, store and track ID documents — passports, Emirates IDs, licences, visas — with expiry reminders | [▶ Google Play](https://play.google.com/store/apps/details?id=com.docalert.myapp) | — |
 
 ## Build a game

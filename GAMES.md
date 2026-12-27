@@ -148,3 +148,7 @@ Repository: https://github.com/maximozzilla/penalty-pop-android
 ### 🌱 NoPop Focus Grove — v1.0
 A gentle Pomodoro focus timer: pick a preset (25/5, 50/10, 15/3, 90/15) or your own lengths, name your task, and watch a seed sprout into a tree as the session runs. Sessions today, total sessions, a day streak and a 7-day chart — blank days are just blank, every session counts. Soft chime and optional vibration, fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/focus-grove-android/releases/download/v1.0/FocusGrove-v1.0.apk)
 Repository: https://github.com/Maximozzilla/focus-grove-android
+
+### 🛒 NoPop ShopList — v1.0
+A free, ad-free shopping list that works fully offline: sensible shop categories guessed as you type, quantities and units, big tick-off targets with a progress bar, quick-add staples, repeat lists and templates (Weekly groceries, Cleaning day, Party snacks), and plain-text sharing to any app. No account, no network permission — everything stays on your device. [⬇ APK](https://github.com/Maximozzilla/shoplist-android/releases/download/v1.0/ShopList-v1.0.apk)
+Repository: https://github.com/Maximozzilla/shoplist-android
