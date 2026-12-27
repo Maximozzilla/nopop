@@ -144,3 +144,7 @@ Repository: https://github.com/maximozzilla/leap-legends-android
 ### ⚽ NoPop Penalty Pop — v1.0
 Swipe-to-shoot penalty kicks: flick up from the ball to aim, mind the power or it flies over the bar. Beat 8 keepers in a tournament ladder — each reads your shots better than the last — score 5/5 for ★★★ and unlock 6 ball styles, or play pass-and-play 2-player shootouts where the keeper secretly picks a dive. [⬇ APK](https://github.com/maximozzilla/penalty-pop-android/releases/download/v1.0/PenaltyPop-v1.0.apk)
 Repository: https://github.com/maximozzilla/penalty-pop-android
+
+### 🌱 NoPop Focus Grove — v1.0
+A gentle Pomodoro focus timer: pick a preset (25/5, 50/10, 15/3, 90/15) or your own lengths, name your task, and watch a seed sprout into a tree as the session runs. Sessions today, total sessions, a day streak and a 7-day chart — blank days are just blank, every session counts. Soft chime and optional vibration, fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/focus-grove-android/releases/download/v1.0/FocusGrove-v1.0.apk)
+Repository: https://github.com/Maximozzilla/focus-grove-android
