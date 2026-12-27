@@ -152,3 +152,7 @@ Repository: https://github.com/Maximozzilla/focus-grove-android
 ### 🛒 NoPop ShopList — v1.0
 A free, ad-free shopping list that works fully offline: sensible shop categories guessed as you type, quantities and units, big tick-off targets with a progress bar, quick-add staples, repeat lists and templates (Weekly groceries, Cleaning day, Party snacks), and plain-text sharing to any app. No account, no network permission — everything stays on your device. [⬇ APK](https://github.com/Maximozzilla/shoplist-android/releases/download/v1.0/ShopList-v1.0.apk)
 Repository: https://github.com/Maximozzilla/shoplist-android
+
+### 🐝 NoPop BudgetBee — v1.0
+A free, ad-free budget and expense tracker that works fully offline: set a monthly budget, add income and spending by category (Food, Transport, Home, Shopping, Bills, Health, Fun, Kids, Other), see a spending-by-category chart, browse month by month in your currency, export a CSV to Downloads, or share a monthly summary. No account and no bank connection — entries stay on your device. [⬇ APK](https://github.com/Maximozzilla/budget-bee-android/releases/download/v1.0/BudgetBee-v1.0.apk)
+Repository: https://github.com/Maximozzilla/budget-bee-android

@@ -785,6 +785,25 @@
       "downloadUrl": "https://github.com/Maximozzilla/shoplist-android/releases/download/v1.0/ShopList-v1.0.apk",
       "iconUrl": "https://maximozzilla.github.io/nopop/icons/shoplist.png",
       "added": "2026-12-27"
+    },
+    {
+      "cat": "tools",
+      "icon": "🐝",
+      "genre": "Budget tracker",
+      "name": "BudgetBee",
+      "version": "v1.0",
+      "size": "161 KB",
+      "desc": "Offline budget and expense tracker: monthly budget, categories with a spending chart, income and expenses, CSV export — no account, no bank link.",
+      "repo": "budget-bee-android",
+      "tag": "v1.0",
+      "apk": "BudgetBee-v1.0.apk",
+      "slug": "budget-bee",
+      "isNew": true,
+      "featured": true,
+      "pkg": "com.minhas.budgetbee",
+      "downloadUrl": "https://github.com/Maximozzilla/budget-bee-android/releases/download/v1.0/BudgetBee-v1.0.apk",
+      "iconUrl": "https://maximozzilla.github.io/nopop/icons/budget-bee.png",
+      "added": "2026-12-27"
     }
   ]
 }
