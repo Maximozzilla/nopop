@@ -156,3 +156,7 @@ Repository: https://github.com/Maximozzilla/shoplist-android
 ### 🐝 NoPop BudgetBee — v1.0
 A free, ad-free budget and expense tracker that works fully offline: set a monthly budget, add income and spending by category (Food, Transport, Home, Shopping, Bills, Health, Fun, Kids, Other), see a spending-by-category chart, browse month by month in your currency, export a CSV to Downloads, or share a monthly summary. No account and no bank connection — entries stay on your device. [⬇ APK](https://github.com/Maximozzilla/budget-bee-android/releases/download/v1.0/BudgetBee-v1.0.apk)
 Repository: https://github.com/Maximozzilla/budget-bee-android
+
+### 🗜️ NoPop ImageShrink — v1.0
+A free, ad-free image resizer and compressor that works fully offline: pick a photo, choose a max size, quality and format (JPEG, WebP or PNG), watch the live preview and before/after sizes, then download the smaller copy to Downloads or share it straight away. Nothing is uploaded — shrinking happens entirely on your device. [⬇ APK](https://github.com/Maximozzilla/image-shrink-android/releases/download/v1.0/ImageShrink-v1.0.apk)
+Repository: https://github.com/Maximozzilla/image-shrink-android
