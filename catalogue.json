@@ -842,6 +842,25 @@
       "downloadUrl": "https://github.com/Maximozzilla/pocket-pdf-android/releases/download/v1.0/PocketPDF-v1.0.apk",
       "iconUrl": "https://maximozzilla.github.io/nopop/icons/pocket-pdf.png",
       "added": "2026-12-28"
+    },
+    {
+      "cat": "tools",
+      "icon": "🔐",
+      "genre": "Password tools",
+      "name": "PassForge",
+      "version": "v1.0",
+      "size": "157 KB",
+      "desc": "Offline password generator and strength checker: forge strong passwords (8–64 characters) or memorable passphrases, see strength and entropy as you type, copy into your password manager — passwords are never saved or sent anywhere, with 60-second auto-clear.",
+      "repo": "pass-forge-android",
+      "tag": "v1.0",
+      "apk": "PassForge-v1.0.apk",
+      "slug": "pass-forge",
+      "isNew": true,
+      "featured": true,
+      "pkg": "com.minhas.passforge",
+      "downloadUrl": "https://github.com/Maximozzilla/pass-forge-android/releases/download/v1.0/PassForge-v1.0.apk",
+      "iconUrl": "https://maximozzilla.github.io/nopop/icons/pass-forge.png",
+      "added": "2026-12-28"
     }
   ]
 }

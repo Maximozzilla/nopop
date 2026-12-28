@@ -164,3 +164,7 @@ Repository: https://github.com/Maximozzilla/image-shrink-android
 ### 📄 NoPop PocketPDF — v1.0
 A free, ad-free scan-to-PDF app that works fully offline: snap documents with the camera or pick images, tidy each page with crop, rotate, reorder and document filters (enhance, grayscale, black & white, warm), then create a multi-page PDF in A4, Letter or fit-to-image size, saved to Downloads or shared straight away. No account — scans are processed only on your device. [⬇ APK](https://github.com/Maximozzilla/pocket-pdf-android/releases/download/v1.0/PocketPDF-v1.0.apk)
 Repository: https://github.com/Maximozzilla/pocket-pdf-android
+
+### 🔐 NoPop PassForge — v1.0
+A free, ad-free password generator and strength checker that works fully offline: forge strong passwords from 8 to 64 characters or memorable passphrases, check any password's strength and entropy as you type, then copy it into your own password manager. No vault by design — passwords are never saved, stored or sent anywhere, and a 60-second auto-clear wipes them. No account, no network permission. [⬇ APK](https://github.com/Maximozzilla/pass-forge-android/releases/download/v1.0/PassForge-v1.0.apk)
+Repository: https://github.com/Maximozzilla/pass-forge-android
