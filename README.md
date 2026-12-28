@@ -8,7 +8,7 @@
 
 Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. The goal behind NoPop is to make ad-free games and apps accessible and available for free, and to make information accessible to anyone.
 
-✨ **48 apps total — 3 new games and apps are added daily, and existing apps are upgraded weekly with improvements** — check back often for fresh titles and updates.
+✨ **49 apps total — 3 new games and apps are added daily, and existing apps are upgraded weekly with improvements** — check back often for fresh titles and updates.
 
 ## The NoPop promise
 
@@ -82,6 +82,7 @@ See [GAMES.md](GAMES.md) for a short description of each game.
 | 🛒 ShopList | Shopping list — categories, quantities, tick-off shopping, repeat lists, plain-text sharing, fully offline | [⬇ APK v1.0](https://github.com/Maximozzilla/shoplist-android/releases/download/v1.0/ShopList-v1.0.apk) | [shoplist-android](https://github.com/Maximozzilla/shoplist-android) |
 | 🐝 BudgetBee | Budget & expense tracker — monthly budget, category chart, CSV export, fully offline, no bank link | [⬇ APK v1.0](https://github.com/Maximozzilla/budget-bee-android/releases/download/v1.0/BudgetBee-v1.0.apk) | [budget-bee-android](https://github.com/Maximozzilla/budget-bee-android) |
 | 🗜️ ImageShrink | Image resizer & compressor — max size, quality, JPEG/WebP/PNG, before/after sizes, fully offline, no uploads | [⬇ APK v1.0](https://github.com/Maximozzilla/image-shrink-android/releases/download/v1.0/ImageShrink-v1.0.apk) | [image-shrink-android](https://github.com/Maximozzilla/image-shrink-android) |
+| 📄 PocketPDF | Scan-to-PDF — camera or image pages, crop/rotate/reorder, document filters, A4/Letter/fit PDF saved to Downloads, fully offline | [⬇ APK v1.0](https://github.com/Maximozzilla/pocket-pdf-android/releases/download/v1.0/PocketPDF-v1.0.apk) | [pocket-pdf-android](https://github.com/Maximozzilla/pocket-pdf-android) |
 | 🔔 DocAlert | Scan, store and track ID documents — passports, Emirates IDs, licences, visas — with expiry reminders | [▶ Google Play](https://play.google.com/store/apps/details?id=com.docalert.myapp) | — |
 
 ## Build a game

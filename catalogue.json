@@ -823,6 +823,25 @@
       "downloadUrl": "https://github.com/Maximozzilla/image-shrink-android/releases/download/v1.0/ImageShrink-v1.0.apk",
       "iconUrl": "https://maximozzilla.github.io/nopop/icons/image-shrink.png",
       "added": "2026-12-28"
+    },
+    {
+      "cat": "tools",
+      "icon": "📄",
+      "genre": "PDF tools",
+      "name": "PocketPDF",
+      "version": "v1.0",
+      "size": "133 KB",
+      "desc": "Offline scan-to-PDF: snap documents or pick images, crop/rotate/reorder pages, apply document filters, then save a multi-page A4/Letter/fit PDF to Downloads or share it — no account, no uploads.",
+      "repo": "pocket-pdf-android",
+      "tag": "v1.0",
+      "apk": "PocketPDF-v1.0.apk",
+      "slug": "pocket-pdf",
+      "isNew": true,
+      "featured": true,
+      "pkg": "com.minhas.pocketpdf",
+      "downloadUrl": "https://github.com/Maximozzilla/pocket-pdf-android/releases/download/v1.0/PocketPDF-v1.0.apk",
+      "iconUrl": "https://maximozzilla.github.io/nopop/icons/pocket-pdf.png",
+      "added": "2026-12-28"
     }
   ]
 }
