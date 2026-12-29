@@ -168,3 +168,7 @@ Repository: https://github.com/Maximozzilla/pocket-pdf-android
 ### 🔐 NoPop PassForge — v1.0
 A free, ad-free password generator and strength checker that works fully offline: forge strong passwords from 8 to 64 characters or memorable passphrases, check any password's strength and entropy as you type, then copy it into your own password manager. No vault by design — passwords are never saved, stored or sent anywhere, and a 60-second auto-clear wipes them. No account, no network permission. [⬇ APK](https://github.com/Maximozzilla/pass-forge-android/releases/download/v1.0/PassForge-v1.0.apk)
 Repository: https://github.com/Maximozzilla/pass-forge-android
+
+### 🤖 NoPop Robot Route — v1.0
+First-coding puzzle: snap Move, Turn and Loop blocks together, press Run and guide Bolt the robot to the charging pad across 32 puzzles in 4 zones. Step-by-step debugging, route stars, no timers or losing — fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/robot-route-android/releases/download/v1.0/RobotRoute-v1.0.apk)
+Repository: https://github.com/Maximozzilla/robot-route-android

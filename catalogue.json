@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "apps": [
     {
       "cat": "tools",
@@ -861,6 +861,24 @@
       "downloadUrl": "https://github.com/Maximozzilla/pass-forge-android/releases/download/v1.0/PassForge-v1.0.apk",
       "iconUrl": "https://maximozzilla.github.io/nopop/icons/pass-forge.png",
       "added": "2026-12-28"
+    },
+    {
+      "cat": "learning",
+      "icon": "🤖",
+      "genre": "Coding puzzle",
+      "name": "Robot Route",
+      "version": "v1.0",
+      "size": "149 KB",
+      "desc": "First-coding puzzle: snap Move, Turn and Loop blocks together, press Run and guide Bolt the robot to the charging pad across 32 puzzles in 4 zones. Step-by-step debugging, route stars, no timers or losing — fully offline, no account.",
+      "repo": "robot-route-android",
+      "tag": "v1.0",
+      "apk": "RobotRoute-v1.0.apk",
+      "slug": "robot-route",
+      "isNew": true,
+      "pkg": "com.minhas.robotroute",
+      "downloadUrl": "https://github.com/Maximozzilla/robot-route-android/releases/download/v1.0/RobotRoute-v1.0.apk",
+      "iconUrl": "https://maximozzilla.github.io/nopop/icons/robot-route.png",
+      "added": "2026-12-29"
     }
   ]
 }
