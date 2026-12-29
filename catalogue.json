@@ -879,6 +879,24 @@
       "downloadUrl": "https://github.com/Maximozzilla/robot-route-android/releases/download/v1.0/RobotRoute-v1.0.apk",
       "iconUrl": "https://maximozzilla.github.io/nopop/icons/robot-route.png",
       "added": "2026-12-29"
+    },
+    {
+      "cat": "games",
+      "icon": "🍳",
+      "genre": "Time management",
+      "name": "Cooking Rush",
+      "version": "v1.0",
+      "size": "161 KB",
+      "desc": "Speedy diner kitchen: read each customer's ticket, fire up six stations — grill, oven, soup pot, salad board, sushi mat and taco press — load the tray and serve before patience runs out. 12 shifts, combos, tips and upgrades, fully offline, no account.",
+      "repo": "cooking-rush-android",
+      "tag": "v1.0",
+      "apk": "CookingRush-v1.0.apk",
+      "slug": "cooking-rush",
+      "isNew": true,
+      "pkg": "com.minhas.cookingrush",
+      "downloadUrl": "https://github.com/Maximozzilla/cooking-rush-android/releases/download/v1.0/CookingRush-v1.0.apk",
+      "iconUrl": "https://maximozzilla.github.io/nopop/icons/cooking-rush.png",
+      "added": "2026-12-29"
     }
   ]
 }

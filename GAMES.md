@@ -172,3 +172,7 @@ Repository: https://github.com/Maximozzilla/pass-forge-android
 ### 🤖 NoPop Robot Route — v1.0
 First-coding puzzle: snap Move, Turn and Loop blocks together, press Run and guide Bolt the robot to the charging pad across 32 puzzles in 4 zones. Step-by-step debugging, route stars, no timers or losing — fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/robot-route-android/releases/download/v1.0/RobotRoute-v1.0.apk)
 Repository: https://github.com/Maximozzilla/robot-route-android
+
+### 🍳 NoPop Cooking Rush — v1.0
+Speedy diner kitchen: read each customer's ticket, fire up six stations — grill, oven, soup pot, salad board, sushi mat and taco press — load the tray and serve before patience runs out. 12 shifts, combos, tips and upgrades, fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/cooking-rush-android/releases/download/v1.0/CookingRush-v1.0.apk)
+Repository: https://github.com/Maximozzilla/cooking-rush-android
