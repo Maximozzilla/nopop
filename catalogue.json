@@ -934,6 +934,25 @@
    "downloadUrl": "https://github.com/Maximozzilla/clue-club-android/releases/download/v1.0/ClueClub-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/clue-club.png",
    "added": "2026-12-29"
+  },
+  {
+   "cat": "games",
+   "icon": "🦕",
+   "genre": "Park builder / simulation",
+   "name": "Dino Park",
+   "version": "v1.0",
+   "size": "161 KB",
+   "desc": "Friendly dinosaur park builder: hatch eggs, feed your dinosaurs, keep visitors smiling, earn coins and unlock 8 species across 6 enclosures. Fully offline, no account.",
+   "repo": "dino-park-android",
+   "tag": "v1.0",
+   "apk": "DinoPark-v1.0.apk",
+   "slug": "dino-park",
+   "isNew": true,
+   "featured": true,
+   "pkg": "com.minhas.dinopark",
+   "downloadUrl": "https://github.com/Maximozzilla/dino-park-android/releases/download/v1.0/DinoPark-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/dino-park.png",
+   "added": "2026-12-29"
   }
  ]
 }

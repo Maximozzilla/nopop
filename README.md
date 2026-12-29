@@ -8,7 +8,7 @@
 
 Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. The goal behind NoPop is to make ad-free games and apps accessible and available for free, and to make information accessible to anyone.
 
-✨ **54 apps total — up to 5 new games, apps and upgrades are added daily** — check back often for fresh titles and updates.
+✨ **55 apps total — up to 5 new games, apps and upgrades are added daily** — check back often for fresh titles and updates.
 
 ## The NoPop promise
 
@@ -64,6 +64,7 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 🍳 Cooking Rush | Time management | Diner kitchen, 12 shifts, six cooking stations, combos, tips & upgrades | v1.0 | [⬇ APK](https://github.com/Maximozzilla/cooking-rush-android/releases/download/v1.0/CookingRush-v1.0.apk) | [cooking-rush-android](https://github.com/Maximozzilla/cooking-rush-android) | ✅ Ready |
 | 🏰 Dungeon Dash | Dungeon adventure | 15 torch-lit floors, golden keys, potions, gems, friendly slimes | v1.0 | [⬇ APK](https://github.com/Maximozzilla/dungeon-dash-android/releases/download/v1.0/DungeonDash-v1.0.apk) | [dungeon-dash-android](https://github.com/Maximozzilla/dungeon-dash-android) | ✅ Ready |
 | 🔎 Clue Club | Detective / logic | Search scenes for evidence, logic grid, 12 mini-mysteries | v1.0 | [⬇ APK](https://github.com/Maximozzilla/clue-club-android/releases/download/v1.0/ClueClub-v1.0.apk) | [clue-club-android](https://github.com/Maximozzilla/clue-club-android) | ✅ Ready |
+| 🦕 Dino Park | Park builder / simulation | Hatch, feed and grow dinosaurs, 8 species, 6 enclosures, visitors & coins | v1.0 | [⬇ APK](https://github.com/Maximozzilla/dino-park-android/releases/download/v1.0/DinoPark-v1.0.apk) | [dino-park-android](https://github.com/Maximozzilla/dino-park-android) | ✅ Ready |
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 
