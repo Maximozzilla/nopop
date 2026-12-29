@@ -176,3 +176,7 @@ Repository: https://github.com/Maximozzilla/robot-route-android
 ### 🍳 NoPop Cooking Rush — v1.0
 Speedy diner kitchen: read each customer's ticket, fire up six stations — grill, oven, soup pot, salad board, sushi mat and taco press — load the tray and serve before patience runs out. 12 shifts, combos, tips and upgrades, fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/cooking-rush-android/releases/download/v1.0/CookingRush-v1.0.apk)
 Repository: https://github.com/Maximozzilla/cooking-rush-android
+
+### 🏰 NoPop Dungeon Dash — v1.0
+Friendly no-gore dungeon adventure: dash through 15 torch-lit floors, grab the golden key, sip potions, collect gems and tickle grumpy slimes with your sparkle wand to reach the stairs. Turn-based, fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/dungeon-dash-android/releases/download/v1.0/DungeonDash-v1.0.apk)
+Repository: https://github.com/Maximozzilla/dungeon-dash-android
