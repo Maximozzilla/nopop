@@ -180,3 +180,7 @@ Repository: https://github.com/Maximozzilla/cooking-rush-android
 ### 🏰 NoPop Dungeon Dash — v1.0
 Friendly no-gore dungeon adventure: dash through 15 torch-lit floors, grab the golden key, sip potions, collect gems and tickle grumpy slimes with your sparkle wand to reach the stairs. Turn-based, fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/dungeon-dash-android/releases/download/v1.0/DungeonDash-v1.0.apk)
 Repository: https://github.com/Maximozzilla/dungeon-dash-android
+
+### 🔎 NoPop Clue Club — v1.0
+Kid-friendly detective game: search each scene for hidden evidence, read the clues, fill in your logic grid and accuse the right suspect across 12 original mini-mysteries. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/clue-club-android/releases/download/v1.0/ClueClub-v1.0.apk)
+Repository: https://github.com/Maximozzilla/clue-club-android

@@ -916,6 +916,24 @@
    "downloadUrl": "https://github.com/Maximozzilla/dungeon-dash-android/releases/download/v1.0/DungeonDash-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/dungeon-dash.png",
    "added": "2026-12-29"
+  },
+  {
+   "cat": "games",
+   "icon": "🔎",
+   "genre": "Detective / logic",
+   "name": "Clue Club",
+   "version": "v1.0",
+   "size": "185 KB",
+   "desc": "Kid-friendly detective game: search each scene for hidden evidence, read the clues, fill in your logic grid and accuse the right suspect across 12 original mini-mysteries. Fully offline, no account.",
+   "repo": "clue-club-android",
+   "tag": "v1.0",
+   "apk": "ClueClub-v1.0.apk",
+   "slug": "clue-club",
+   "isNew": true,
+   "pkg": "com.minhas.clueclub",
+   "downloadUrl": "https://github.com/Maximozzilla/clue-club-android/releases/download/v1.0/ClueClub-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/clue-club.png",
+   "added": "2026-12-29"
   }
  ]
 }
