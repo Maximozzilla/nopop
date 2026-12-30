@@ -200,3 +200,7 @@ Repository: https://github.com/Maximozzilla/voice-memo-android
 ### 🌙 NoPop CalmSounds — v1.0
 Calming sound mixer for sleep and focus: mix rain, ocean, forest, wind and soft noise with individual sliders or one-tap presets, plus a sleep timer that fades out gently. Sounds are generated live on your phone — no recordings or streaming, fully offline. [⬇ APK](https://github.com/Maximozzilla/calm-sounds-android/releases/download/v1.0/CalmSounds-v1.0.apk)
 Repository: https://github.com/Maximozzilla/calm-sounds-android
+
+### 🔤 NoPop TextGrab — v1.0
+Get text out of a photo — honestly, privately, and offline. Pick a photo, zoom, rotate and enhance while you transcribe, or try the experimental on-device detector where available. Clean up text, extract emails, links or numbers, then copy, share, save a .txt or keep notes on your phone. No account, fully offline. [⬇ APK](https://github.com/Maximozzilla/text-grab-android/releases/download/v1.0/TextGrab-v1.0.apk)
+Repository: https://github.com/Maximozzilla/text-grab-android

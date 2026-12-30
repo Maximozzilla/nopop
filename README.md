@@ -8,7 +8,7 @@
 
 Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. The goal behind NoPop is to make ad-free games and apps accessible and available for free, and to make information accessible to anyone.
 
-✨ **58 apps total — up to 5 new games, apps and upgrades are added daily** — check back often for fresh titles and updates.
+✨ **59 apps total — up to 5 new games, apps and upgrades are added daily** — check back often for fresh titles and updates.
 
 ## The NoPop promise
 
@@ -91,6 +91,7 @@ See [GAMES.md](GAMES.md) for a short description of each game.
 | 🔐 PassForge | Password generator & strength checker — strong passwords and passphrases, entropy meter, never saved or sent, fully offline | [⬇ APK v1.0](https://github.com/Maximozzilla/pass-forge-android/releases/download/v1.0/PassForge-v1.0.apk) | [pass-forge-android](https://github.com/Maximozzilla/pass-forge-android) |
 | 🎙️ VoiceMemo | Voice recorder for quick memos — one-tap record, markers to jump back in playback, play/rename/delete; recordings stay on your phone, no transcription or cloud, fully offline | [⬇ APK v1.0](https://github.com/Maximozzilla/voice-memo-android/releases/download/v1.0/VoiceMemo-v1.0.apk) | [voice-memo-android](https://github.com/Maximozzilla/voice-memo-android) |
 | 🌙 CalmSounds | Calming sound mixer for sleep and focus — rain, ocean, forest, wind and soft noise with presets and a fade-out sleep timer, generated live on your phone, fully offline | [⬇ APK v1.0](https://github.com/Maximozzilla/calm-sounds-android/releases/download/v1.0/CalmSounds-v1.0.apk) | [calm-sounds-android](https://github.com/Maximozzilla/calm-sounds-android) |
+| 🔤 TextGrab | Get text out of a photo — zoom/rotate/enhance to transcribe, experimental on-device detector where available, clean up text, extract emails/links/numbers, copy/share/save .txt, fully offline | [⬇ APK v1.0](https://github.com/Maximozzilla/text-grab-android/releases/download/v1.0/TextGrab-v1.0.apk) | [text-grab-android](https://github.com/Maximozzilla/text-grab-android) |
 | 🤖 Robot Route | First-coding puzzle — Move/Turn/Loop blocks guide Bolt the robot to the charging pad, 32 puzzles, step-by-step debugging, fully offline | [⬇ APK v1.0](https://github.com/Maximozzilla/robot-route-android/releases/download/v1.0/RobotRoute-v1.0.apk) | [robot-route-android](https://github.com/Maximozzilla/robot-route-android) |
 | 🔔 DocAlert | Scan, store and track ID documents — passports, Emirates IDs, licences, visas — with expiry reminders | [▶ Google Play](https://play.google.com/store/apps/details?id=com.docalert.myapp) | — |
 
