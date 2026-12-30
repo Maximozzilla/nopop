@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "apps": [
   {
    "cat": "tools",
@@ -953,6 +953,24 @@
    "downloadUrl": "https://github.com/Maximozzilla/dino-park-android/releases/download/v1.0/DinoPark-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/dino-park.png",
    "added": "2026-12-29"
+  },
+  {
+   "cat": "games",
+   "icon": "🚀",
+   "genre": "Space shooter",
+   "name": "Star Defender",
+   "version": "v1.0",
+   "size": "181 KB",
+   "desc": "Kid-friendly space shooter: drag to fly, auto-fire blasts robot drones and space rocks, grab power-ups, upgrade between waves and face the boss every 5 waves. Fully offline, no account.",
+   "repo": "star-defender-android",
+   "tag": "v1.0",
+   "apk": "StarDefender-v1.0.apk",
+   "slug": "star-defender",
+   "isNew": true,
+   "pkg": "com.minhas.stardefender",
+   "downloadUrl": "https://github.com/Maximozzilla/star-defender-android/releases/download/v1.0/StarDefender-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/star-defender.png",
+   "added": "2026-12-30"
   }
  ]
 }

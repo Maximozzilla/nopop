@@ -8,7 +8,7 @@
 
 Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. The goal behind NoPop is to make ad-free games and apps accessible and available for free, and to make information accessible to anyone.
 
-✨ **55 apps total — up to 5 new games, apps and upgrades are added daily** — check back often for fresh titles and updates.
+✨ **56 apps total — up to 5 new games, apps and upgrades are added daily** — check back often for fresh titles and updates.
 
 ## The NoPop promise
 
@@ -65,6 +65,7 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 🏰 Dungeon Dash | Dungeon adventure | 15 torch-lit floors, golden keys, potions, gems, friendly slimes | v1.0 | [⬇ APK](https://github.com/Maximozzilla/dungeon-dash-android/releases/download/v1.0/DungeonDash-v1.0.apk) | [dungeon-dash-android](https://github.com/Maximozzilla/dungeon-dash-android) | ✅ Ready |
 | 🔎 Clue Club | Detective / logic | Search scenes for evidence, logic grid, 12 mini-mysteries | v1.0 | [⬇ APK](https://github.com/Maximozzilla/clue-club-android/releases/download/v1.0/ClueClub-v1.0.apk) | [clue-club-android](https://github.com/Maximozzilla/clue-club-android) | ✅ Ready |
 | 🦕 Dino Park | Park builder / simulation | Hatch, feed and grow dinosaurs, 8 species, 6 enclosures, visitors & coins | v1.0 | [⬇ APK](https://github.com/Maximozzilla/dino-park-android/releases/download/v1.0/DinoPark-v1.0.apk) | [dino-park-android](https://github.com/Maximozzilla/dino-park-android) | ✅ Ready |
+| 🚀 Star Defender | Space shooter | Drag to fly, auto-fire, power-ups, upgrades, boss every 5 waves | v1.0 | [⬇ APK](https://github.com/Maximozzilla/star-defender-android/releases/download/v1.0/StarDefender-v1.0.apk) | [star-defender-android](https://github.com/Maximozzilla/star-defender-android) | ✅ Ready |
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 

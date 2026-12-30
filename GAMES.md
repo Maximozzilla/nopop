@@ -188,3 +188,7 @@ Repository: https://github.com/Maximozzilla/clue-club-android
 ### 🦕 NoPop Dino Park — v1.0
 Friendly dinosaur park builder: hatch eggs, feed your dinosaurs, keep visitors smiling, earn coins and unlock 8 species across 6 enclosures. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/dino-park-android/releases/download/v1.0/DinoPark-v1.0.apk)
 Repository: https://github.com/Maximozzilla/dino-park-android
+
+### 🚀 NoPop Star Defender — v1.0
+Kid-friendly space shooter: drag to fly, auto-fire blasts robot drones and space rocks, grab power-ups, upgrade between waves and face the boss every 5 waves. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/star-defender-android/releases/download/v1.0/StarDefender-v1.0.apk)
+Repository: https://github.com/Maximozzilla/star-defender-android
