@@ -204,3 +204,7 @@ Repository: https://github.com/Maximozzilla/calm-sounds-android
 ### 🔤 NoPop TextGrab — v1.0
 Get text out of a photo — honestly, privately, and offline. Pick a photo, zoom, rotate and enhance while you transcribe, or try the experimental on-device detector where available. Clean up text, extract emails, links or numbers, then copy, share, save a .txt or keep notes on your phone. No account, fully offline. [⬇ APK](https://github.com/Maximozzilla/text-grab-android/releases/download/v1.0/TextGrab-v1.0.apk)
 Repository: https://github.com/Maximozzilla/text-grab-android
+
+### 🧭 NoPop TrueNorth — v1.0
+Pocket compass and bubble level, honest about sensor limits. Compass dial with degrees and cardinal direction, saved bearings with turn-left/right guide, bubble level with pitch/roll, declination offset and calibration tips. Manual/demo modes when sensors are unavailable. No account, fully offline. [⬇ APK](https://github.com/Maximozzilla/true-north-android/releases/download/v1.0/TrueNorth-v1.0.apk)
+Repository: https://github.com/Maximozzilla/true-north-android

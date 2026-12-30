@@ -1025,6 +1025,24 @@
    "downloadUrl": "https://github.com/Maximozzilla/text-grab-android/releases/download/v1.0/TextGrab-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/text-grab.png",
    "added": "2026-12-30"
+  },
+  {
+   "cat": "tools",
+   "icon": "🧭",
+   "genre": "Compass & level",
+   "name": "TrueNorth",
+   "version": "v1.0",
+   "size": "169 KB",
+   "desc": "Pocket compass and bubble level, honest about sensor limits. Compass dial with degrees and cardinal direction, saved bearings with turn-left/right guide, bubble level with pitch/roll, declination offset and calibration tips. Manual/demo modes when sensors are unavailable. No account, fully offline.",
+   "repo": "true-north-android",
+   "tag": "v1.0",
+   "apk": "TrueNorth-v1.0.apk",
+   "slug": "true-north",
+   "isNew": true,
+   "pkg": "com.minhas.truenorth",
+   "downloadUrl": "https://github.com/Maximozzilla/true-north-android/releases/download/v1.0/TrueNorth-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/true-north.png",
+   "added": "2026-12-30"
   }
  ]
 }
