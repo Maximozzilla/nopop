@@ -192,3 +192,7 @@ Repository: https://github.com/Maximozzilla/dino-park-android
 ### 🚀 NoPop Star Defender — v1.0
 Kid-friendly space shooter: drag to fly, auto-fire blasts robot drones and space rocks, grab power-ups, upgrade between waves and face the boss every 5 waves. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/star-defender-android/releases/download/v1.0/StarDefender-v1.0.apk)
 Repository: https://github.com/Maximozzilla/star-defender-android
+
+### 🎙️ NoPop VoiceMemo — v1.0
+Simple voice recorder for quick memos: one-tap record with a big timer, markers to flag moments and jump back in playback, play/rename/delete. Recordings stay on your phone — no transcription, no cloud, no account, fully offline. [⬇ APK](https://github.com/Maximozzilla/voice-memo-android/releases/download/v1.0/VoiceMemo-v1.0.apk)
+Repository: https://github.com/Maximozzilla/voice-memo-android

@@ -971,6 +971,24 @@
    "downloadUrl": "https://github.com/Maximozzilla/star-defender-android/releases/download/v1.0/StarDefender-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/star-defender.png",
    "added": "2026-12-30"
+  },
+  {
+   "cat": "tools",
+   "icon": "🎙️",
+   "genre": "Voice recorder",
+   "name": "VoiceMemo",
+   "version": "v1.0",
+   "size": "173 KB",
+   "desc": "Simple voice recorder for quick memos: one-tap record with a big timer, markers to flag moments and jump back in playback, play/rename/delete. Recordings stay on your phone — no transcription, no cloud, no account, fully offline.",
+   "repo": "voice-memo-android",
+   "tag": "v1.0",
+   "apk": "VoiceMemo-v1.0.apk",
+   "slug": "voice-memo",
+   "isNew": true,
+   "pkg": "com.minhas.voicememo",
+   "downloadUrl": "https://github.com/Maximozzilla/voice-memo-android/releases/download/v1.0/VoiceMemo-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/voice-memo.png",
+   "added": "2026-12-30"
   }
  ]
 }
