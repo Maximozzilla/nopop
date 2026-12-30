@@ -196,3 +196,7 @@ Repository: https://github.com/Maximozzilla/star-defender-android
 ### 🎙️ NoPop VoiceMemo — v1.0
 Simple voice recorder for quick memos: one-tap record with a big timer, markers to flag moments and jump back in playback, play/rename/delete. Recordings stay on your phone — no transcription, no cloud, no account, fully offline. [⬇ APK](https://github.com/Maximozzilla/voice-memo-android/releases/download/v1.0/VoiceMemo-v1.0.apk)
 Repository: https://github.com/Maximozzilla/voice-memo-android
+
+### 🌙 NoPop CalmSounds — v1.0
+Calming sound mixer for sleep and focus: mix rain, ocean, forest, wind and soft noise with individual sliders or one-tap presets, plus a sleep timer that fades out gently. Sounds are generated live on your phone — no recordings or streaming, fully offline. [⬇ APK](https://github.com/Maximozzilla/calm-sounds-android/releases/download/v1.0/CalmSounds-v1.0.apk)
+Repository: https://github.com/Maximozzilla/calm-sounds-android

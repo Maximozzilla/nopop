@@ -989,6 +989,24 @@
    "downloadUrl": "https://github.com/Maximozzilla/voice-memo-android/releases/download/v1.0/VoiceMemo-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/voice-memo.png",
    "added": "2026-12-30"
+  },
+  {
+   "cat": "tools",
+   "icon": "🌙",
+   "genre": "Sleep sounds",
+   "name": "CalmSounds",
+   "version": "v1.0",
+   "size": "181 KB",
+   "desc": "Calming sound mixer for sleep and focus: mix rain, ocean, forest, wind and soft noise with individual sliders or one-tap presets, plus a sleep timer that fades out gently. Sounds are generated live on your phone — no recordings or streaming, fully offline.",
+   "repo": "calm-sounds-android",
+   "tag": "v1.0",
+   "apk": "CalmSounds-v1.0.apk",
+   "slug": "calm-sounds",
+   "isNew": true,
+   "pkg": "com.minhas.calmsounds",
+   "downloadUrl": "https://github.com/Maximozzilla/calm-sounds-android/releases/download/v1.0/CalmSounds-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/calm-sounds.png",
+   "added": "2026-12-30"
   }
  ]
 }
