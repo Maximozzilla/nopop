@@ -8,7 +8,7 @@
 
 Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. The goal behind NoPop is to make ad-free games and apps accessible and available for free, and to make information accessible to anyone.
 
-✨ **63 apps total — up to 5 new games, apps and upgrades are added daily** — check back often for fresh titles and updates.
+✨ **64 apps total — up to 5 new games, apps and upgrades are added daily** — check back often for fresh titles and updates.
 
 ## The NoPop promise
 
@@ -68,6 +68,7 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 🚀 Star Defender | Space shooter | Drag to fly, auto-fire, power-ups, upgrades, boss every 5 waves | v1.0 | [⬇ APK](https://github.com/Maximozzilla/star-defender-android/releases/download/v1.0/StarDefender-v1.0.apk) | [star-defender-android](https://github.com/Maximozzilla/star-defender-android) | ✅ Ready |
 | 🎣 Fishing Frenzy | Timing fishing | Hold to charge cast, tap on the bite, reel in the green — 12 levels, 3 spots, 8 species album | v1.0 | [⬇ APK](https://github.com/Maximozzilla/fishing-frenzy-android/releases/download/v1.0/FishingFrenzy-v1.0.apk) | [fishing-frenzy-android](https://github.com/Maximozzilla/fishing-frenzy-android) | ✅ Ready |
 | 🐾 Pet Pal | Pet care | Choose a cat, dog or bunny — feed, play, groom, grow your bond and unlock accessories, fully offline | v1.0 | [⬇ APK](https://github.com/Maximozzilla/pet-pal-android/releases/download/v1.0/PetPal-v1.0.apk) | [pet-pal-android](https://github.com/Maximozzilla/pet-pal-android) | ✅ Ready |
+| 🌱 Whack Garden | Whack-a-mole | Tap pests back into their holes before they nibble your veggies — combos, golden beetle, spare the bees; 15 levels, 3 gardens | v1.0 | [⬇ APK](https://github.com/Maximozzilla/whack-garden-android/releases/download/v1.0/WhackGarden-v1.0.apk) | [whack-garden-android](https://github.com/Maximozzilla/whack-garden-android) | ✅ Ready |
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 

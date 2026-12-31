@@ -220,3 +220,7 @@ Repository: https://github.com/Maximozzilla/fishing-frenzy-android
 ### 🐾 NoPop Pet Pal — v1.0
 Gentle pet-care game: choose a cat, dog or bunny, name your pal, and feed, play and groom together. Earn stars and hearts, grow your bond and unlock cute accessories. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/pet-pal-android/releases/download/v1.0/PetPal-v1.0.apk)
 Repository: https://github.com/Maximozzilla/pet-pal-android
+
+### 🌱 NoPop Whack Garden — v1.0
+Friendly whack-a-mole garden game: tap beetles, moles and snails back into their holes before they nibble your veggies, chain combos and catch the golden beetle — but spare the bees and ladybugs. 15 levels, 3 gardens. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/whack-garden-android/releases/download/v1.0/WhackGarden-v1.0.apk)
+Repository: https://github.com/Maximozzilla/whack-garden-android
