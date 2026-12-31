@@ -212,3 +212,7 @@ Repository: https://github.com/Maximozzilla/true-north-android
 ### 🪪 NoPop ID Photo Maker — v1.0
 Crop a portrait to common ID sizes (35×45 mm, 2×2 inch, 33×48 mm, 40×50 mm, 25×35 mm) at 300 dpi, frame with drag/zoom/rotate and a head guide, then save a single photo or a print sheet for 4×6 inch, 5×7 inch or A4. Photo never leaves your device, fully offline. No compliance guarantee — confirm official requirements. [⬇ APK](https://github.com/Maximozzilla/id-photo-maker-android/releases/download/v1.0/IDPhotoMaker-v1.0.apk)
 Repository: https://github.com/Maximozzilla/id-photo-maker-android
+
+### 🎣 NoPop Fishing Frenzy — v1.0
+Timing fishing game: hold to charge your cast, tap the instant a fish bites, then reel it in by stopping the marker in the green. 12 levels across 3 spots, 8 species to collect in your album. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/fishing-frenzy-android/releases/download/v1.0/FishingFrenzy-v1.0.apk)
+Repository: https://github.com/Maximozzilla/fishing-frenzy-android

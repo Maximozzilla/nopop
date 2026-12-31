@@ -1061,6 +1061,24 @@
    "downloadUrl": "https://github.com/Maximozzilla/id-photo-maker-android/releases/download/v1.0/IDPhotoMaker-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/id-photo-maker.png",
    "added": "2026-12-31"
+  },
+  {
+   "cat": "games",
+   "icon": "🎣",
+   "genre": "Fishing",
+   "name": "Fishing Frenzy",
+   "version": "v1.0",
+   "size": "173 KB",
+   "desc": "Timing fishing game: hold to charge your cast, tap the instant a fish bites, then reel it in by stopping the marker in the green. 12 levels across 3 spots, 8 species to collect in your album. Fully offline, no account.",
+   "repo": "fishing-frenzy-android",
+   "tag": "v1.0",
+   "apk": "FishingFrenzy-v1.0.apk",
+   "slug": "fishing-frenzy",
+   "isNew": true,
+   "pkg": "com.minhas.fishingfrenzy",
+   "downloadUrl": "https://github.com/Maximozzilla/fishing-frenzy-android/releases/download/v1.0/FishingFrenzy-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/fishing-frenzy.png",
+   "added": "2026-12-31"
   }
  ]
 }
