@@ -69,6 +69,7 @@ Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. T
 | 🎣 Fishing Frenzy | Timing fishing | Hold to charge cast, tap on the bite, reel in the green — 12 levels, 3 spots, 8 species album | v1.0 | [⬇ APK](https://github.com/Maximozzilla/fishing-frenzy-android/releases/download/v1.0/FishingFrenzy-v1.0.apk) | [fishing-frenzy-android](https://github.com/Maximozzilla/fishing-frenzy-android) | ✅ Ready |
 | 🐾 Pet Pal | Pet care | Choose a cat, dog or bunny — feed, play, groom, grow your bond and unlock accessories, fully offline | v1.0 | [⬇ APK](https://github.com/Maximozzilla/pet-pal-android/releases/download/v1.0/PetPal-v1.0.apk) | [pet-pal-android](https://github.com/Maximozzilla/pet-pal-android) | ✅ Ready |
 | 🌱 Whack Garden | Whack-a-mole | Tap pests back into their holes before they nibble your veggies — combos, golden beetle, spare the bees; 15 levels, 3 gardens | v1.0 | [⬇ APK](https://github.com/Maximozzilla/whack-garden-android/releases/download/v1.0/WhackGarden-v1.0.apk) | [whack-garden-android](https://github.com/Maximozzilla/whack-garden-android) | ✅ Ready |
+| 🚗 RevRide | Long drive / engine sound | The feel of a long drive with real engine sound — not a race, no opponents; 8 vehicles, scenery every 2 km, 3D analog cluster, persistent odometer | v2.1 | [⬇ APK](https://github.com/Maximozzilla/rev-ride-android/releases/download/v2.1/RevRide-v2.1.apk) | [rev-ride-android](https://github.com/Maximozzilla/rev-ride-android) | ✅ Ready |
 
 See [GAMES.md](GAMES.md) for a short description of each game.
 

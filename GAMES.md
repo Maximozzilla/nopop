@@ -224,3 +224,7 @@ Repository: https://github.com/Maximozzilla/pet-pal-android
 ### 🌱 NoPop Whack Garden — v1.0
 Friendly whack-a-mole garden game: tap beetles, moles and snails back into their holes before they nibble your veggies, chain combos and catch the golden beetle — but spare the bees and ladybugs. 15 levels, 3 gardens. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/whack-garden-android/releases/download/v1.0/WhackGarden-v1.0.apk)
 Repository: https://github.com/Maximozzilla/whack-garden-android
+
+### 🚗 NoPop RevRide — v2.1
+The feel of a long drive with real engine sound — not a race, no opponents. Pick from 8 vehicles, rev the engine, then cruise endless scenery changing every 2 km with a 3D analog cluster and persistent odometer. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/rev-ride-android/releases/download/v2.1/RevRide-v2.1.apk)
+Repository: https://github.com/Maximozzilla/rev-ride-android
