@@ -208,3 +208,7 @@ Repository: https://github.com/Maximozzilla/text-grab-android
 ### 🧭 NoPop TrueNorth — v1.0
 Pocket compass and bubble level, honest about sensor limits. Compass dial with degrees and cardinal direction, saved bearings with turn-left/right guide, bubble level with pitch/roll, declination offset and calibration tips. Manual/demo modes when sensors are unavailable. No account, fully offline. [⬇ APK](https://github.com/Maximozzilla/true-north-android/releases/download/v1.0/TrueNorth-v1.0.apk)
 Repository: https://github.com/Maximozzilla/true-north-android
+
+### 🪪 NoPop ID Photo Maker — v1.0
+Crop a portrait to common ID sizes (35×45 mm, 2×2 inch, 33×48 mm, 40×50 mm, 25×35 mm) at 300 dpi, frame with drag/zoom/rotate and a head guide, then save a single photo or a print sheet for 4×6 inch, 5×7 inch or A4. Photo never leaves your device, fully offline. No compliance guarantee — confirm official requirements. [⬇ APK](https://github.com/Maximozzilla/id-photo-maker-android/releases/download/v1.0/IDPhotoMaker-v1.0.apk)
+Repository: https://github.com/Maximozzilla/id-photo-maker-android

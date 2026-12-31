@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "apps": [
   {
    "cat": "tools",
@@ -1043,6 +1043,24 @@
    "downloadUrl": "https://github.com/Maximozzilla/true-north-android/releases/download/v1.0/TrueNorth-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/true-north.png",
    "added": "2026-12-30"
+  },
+  {
+   "cat": "tools",
+   "icon": "🪪",
+   "genre": "ID photo",
+   "name": "ID Photo Maker",
+   "version": "v1.0",
+   "size": "153 KB",
+   "desc": "Crop a portrait to common ID sizes (35×45 mm, 2×2 inch, 33×48 mm, 40×50 mm, 25×35 mm) at 300 dpi, frame with drag/zoom/rotate and a head guide, then save a single photo or a print sheet for 4×6 inch, 5×7 inch or A4. Photo never leaves your device, fully offline. No compliance guarantee — confirm official requirements.",
+   "repo": "id-photo-maker-android",
+   "tag": "v1.0",
+   "apk": "IDPhotoMaker-v1.0.apk",
+   "slug": "id-photo-maker",
+   "isNew": true,
+   "pkg": "com.minhas.idphotomaker",
+   "downloadUrl": "https://github.com/Maximozzilla/id-photo-maker-android/releases/download/v1.0/IDPhotoMaker-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/id-photo-maker.png",
+   "added": "2026-12-31"
   }
  ]
 }
