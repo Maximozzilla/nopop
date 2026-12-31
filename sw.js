@@ -1,5 +1,5 @@
 /* NoPop PWA service worker — cache the page shell, always prefer fresh content. */
-var CACHE = 'nopop-shell-v1';
+var CACHE = 'nopop-shell-v2';
 var SHELL = [
   './',
   './index.html',
@@ -55,8 +55,8 @@ self.addEventListener('fetch', function (e) {
     return;
   }
 
-  /* Catalogue feed: network first, cached copy offline. */
-  if (url.pathname.endsWith('/catalogue.json')) {
+  /* Catalogue + counts feeds: network first, cached copy offline. */
+  if (url.pathname.endsWith('/catalogue.json') || url.pathname.endsWith('/counts.json')) {
     e.respondWith(
       fetch(req).then(function (res) {
         var copy = res.clone();
