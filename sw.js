@@ -1,5 +1,5 @@
 /* NoPop PWA service worker — cache the page shell, always prefer fresh content. */
-var CACHE = 'nopop-shell-v2';
+var CACHE = 'nopop-shell-v3';
 var SHELL = [
   './',
   './index.html',
@@ -10,6 +10,8 @@ var SHELL = [
   './pwa/icon-maskable-512.png',
   './pwa/apple-touch-icon.png',
   './icons/nopop-store.png',
+  './icons/rev-ride.png',
+  './icons/dino-park.png',
   './icons/piano-tiles.png',
   './icons/tiny-bakery.png',
   './icons/tile-trio.png',

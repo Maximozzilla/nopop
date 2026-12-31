@@ -130,12 +130,79 @@ header{position:relative}.themebtn{position:absolute;top:18px;right:18px;width:4
 @media(max-width:640px){.featured{gap:14px;padding:18px}.featured img{width:72px;height:72px;border-radius:18px}.featured h2{font-size:1.5rem}.best{gap:9px}.best a{font-size:.8rem;padding:11px 3px}.best img{width:52px;height:52px}}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+
+/* Compact brand header + featured carousel (2026-12-31) */
+.topbar{max-width:880px;margin:0 auto;padding:18px 20px 14px;display:flex;align-items:center;gap:12px;text-align:left}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.topbar .mark{width:46px;height:46px;flex:none}
+.topbar h1{font-size:1.95rem;margin:0;line-height:1}
+.kicker{margin:4px 0 0;color:var(--muted);font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+.topbar .themebtn{position:static;margin-left:auto;flex:none}
+.carousel{border-radius:26px;overflow:hidden;box-shadow:0 16px 36px rgba(11,31,58,.22)}
+.ctrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.ctrack::-webkit-scrollbar{display:none}
+.ctrack .featured{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;border-radius:0;box-shadow:none;min-height:190px}
+.featured.slide-dino{background:linear-gradient(135deg,#14532d,#16a34a)}
+.featured.slide-piano{background:linear-gradient(135deg,#1e1b4b,#7c3aed)}
+.cdots{display:flex;justify-content:center;gap:7px;padding:12px 0 2px}
+.cdots button{width:9px;height:9px;border-radius:99px;border:0;padding:0;background:var(--line);cursor:pointer;transition:width .25s,background .25s}
+.cdots button[aria-current="true"]{width:26px;background:var(--accent)}
+.stats{text-align:center;margin:16px 0 0}
+.storehow{text-align:center;padding:44px 0 8px}
+.storehow .how{margin-top:44px}
+@media(max-width:640px){.topbar{padding:14px 16px 10px}.topbar .mark{width:40px;height:40px}.topbar h1{font-size:1.65rem}.kicker{font-size:.58rem;letter-spacing:.13em}.ctrack .featured{min-height:0}}
 </style></head><body>
-<header>
+<header class="topbar">
+<div class="brand"><img class="mark" src="mark.svg" alt="NoPop logo">
+<div><h1>No<span class="pop">Pop</span></h1><p class="kicker">AD-FREE GAMES AND APPS</p></div></div>
 <button class="themebtn" id="themeBtn" type="button" aria-label="Toggle dark mode" title="Dark / light mode">🌙</button>
-<img class="mark" src="mark.svg" alt="NoPop logo">
-<h1>No<span class="pop">Pop</span></h1>
-<p class="tag">Free games &amp; apps. No ads. No popups.</p>
+</header>
+<div class="wrap">
+<section class="showcase" aria-label="Featured and best apps">
+<!-- Featured carousel: add a slide here after an app publishes (VideoGen after 2027-01-01); dots/auto-rotate adapt automatically. -->
+<div class="carousel" id="featuredCarousel" role="region" aria-roledescription="carousel" aria-label="Featured apps">
+<div class="ctrack" id="ctrack">
+<div class="featured" role="group" aria-roledescription="slide" aria-label="1 of 3: RevRide">
+<img src="icons/rev-ride.png" alt="RevRide icon">
+<div><div class="kick">⭐ Featured</div><h2>RevRide</h2>
+<p>The feel of a long drive with real engine sound. Not a race.</p>
+<a class="getapp" href="https://github.com/Maximozzilla/rev-ride-android/releases/download/v2.1/RevRide-v2.1.apk">⬇ Get app</a></div>
+</div>
+<div class="featured slide-dino" role="group" aria-roledescription="slide" aria-label="2 of 3: Dino Park">
+<img src="icons/dino-park.png" alt="Dino Park icon">
+<div><div class="kick">⭐ Featured</div><h2>Dino Park</h2>
+<p>Hatch, feed and grow dinosaurs, welcome visitors and unlock new enclosures.</p>
+<a class="getapp" href="https://github.com/Maximozzilla/dino-park-android/releases/download/v1.0/DinoPark-v1.0.apk">⬇ Get app</a></div>
+</div>
+<div class="featured slide-piano" role="group" aria-roledescription="slide" aria-label="3 of 3: Piano Tiles">
+<img src="icons/piano-tiles.png" alt="Piano Tiles icon">
+<div><div class="kick">⭐ Featured</div><h2>Piano Tiles</h2>
+<p>Tap the tiles and play the melody — 40 songs with a rocking backing band.</p>
+<a class="getapp" href="https://github.com/maximozzilla/piano-tiles-android/releases/download/v4.0/PianoTiles-v4.0.apk">⬇ Get app</a></div>
+</div>
+</div>
+</div>
+<div class="cdots" id="cdots" aria-label="Featured app selector"></div>
+<p class="stats">📱 <b id="appTotal">65</b> apps total · ✨ <b id="addedToday">1</b> added today · up to 5 new apps and upgrades daily<br>⬇ <b id="dlTotal">645</b> all-time app downloads · upgraded weekly</p>
+<h2 class="best-h">Best of NoPop</h2>
+<div class="best">
+<a href="#dino-park" data-best="dino-park"><img src="icons/dino-park.png" alt="">Dino Park</a>
+<a href="#piano-tiles" data-best="piano-tiles"><img src="icons/piano-tiles.png" alt="">Piano Tiles</a>
+<a href="#go-run-jr" data-best="go-run-jr"><img src="icons/go-run-jr.png" alt="">Go Run Jr</a>
+<a href="#nopop-store" data-best="nopop-store"><img src="icons/nopop-store.png" alt="">NoPop Store</a>
+</div>
+</section>
+<div class="controls">
+<input class="search" id="q" type="search" placeholder="Search games &amp; apps…" aria-label="Search games and apps">
+<div class="chips" role="group" aria-label="Category">
+<button class="chip" data-cat="all" aria-pressed="true">All</button>
+<button class="chip" data-cat="games" aria-pressed="false">Games</button>
+<button class="chip" data-cat="tools" aria-pressed="false">Tools</button>
+<button class="chip" data-cat="learning" aria-pressed="false">Learning</button>
+</div></div>
+
+<section aria-labelledby="all-h"><h2 id="all-h">All apps (<span id="allCount">65</span>)</h2><div id="list"></div><p class="empty" id="empty">Nothing found. Try another search.</p></section>
+<section class="storehow" aria-label="NoPop Store and how to install">
 <a class="btn" href="https://github.com/maximozzilla/nopop-store-android/releases/download/v1.2/NoPopStore-v1.2.apk">Get NoPop Store — free</a>
 <p class="note">All apps, update alerts &amp; one-tap installs · New daily · Upgraded weekly</p>
 <button class="addhome" id="addHome" type="button">⌂&nbsp; Add NoPop to Home Screen</button>
@@ -165,34 +232,7 @@ header{position:relative}.themebtn{position:absolute;top:18px;right:18px;width:4
 </div></div><p class="pcap">Open it &amp; install. Done!</p></div>
 </div>
 </div>
-<p class="stats">📱 <b id="appTotal">65</b> apps total · ✨ <b id="addedToday">1</b> added today · up to 5 new apps and upgrades daily<br>⬇ <b id="dlTotal">645</b> all-time app downloads · upgraded weekly</p>
-</header>
-<div class="wrap">
-<section class="showcase" aria-label="Featured and best apps">
-<div class="featured">
-<img src="icons/rev-ride.png" alt="RevRide icon">
-<div><div class="kick">⭐ Featured</div><h2>RevRide</h2>
-<p>The feel of a long drive with real engine sound. Not a race.</p>
-<a class="getapp" href="https://github.com/Maximozzilla/rev-ride-android/releases/download/v2.1/RevRide-v2.1.apk">⬇ Get app</a></div>
-</div>
-<h2 class="best-h">Best of NoPop</h2>
-<div class="best">
-<a href="#dino-park" data-best="dino-park"><img src="icons/dino-park.png" alt="">Dino Park</a>
-<a href="#piano-tiles" data-best="piano-tiles"><img src="icons/piano-tiles.png" alt="">Piano Tiles</a>
-<a href="#go-run-jr" data-best="go-run-jr"><img src="icons/go-run-jr.png" alt="">Go Run Jr</a>
-<a href="#nopop-store" data-best="nopop-store"><img src="icons/nopop-store.png" alt="">NoPop Store</a>
-</div>
 </section>
-<div class="controls">
-<input class="search" id="q" type="search" placeholder="Search games &amp; apps…" aria-label="Search games and apps">
-<div class="chips" role="group" aria-label="Category">
-<button class="chip" data-cat="all" aria-pressed="true">All</button>
-<button class="chip" data-cat="games" aria-pressed="false">Games</button>
-<button class="chip" data-cat="tools" aria-pressed="false">Tools</button>
-<button class="chip" data-cat="learning" aria-pressed="false">Learning</button>
-</div></div>
-
-<section aria-labelledby="all-h"><h2 id="all-h">All apps (<span id="allCount">65</span>)</h2><div id="list"></div><p class="empty" id="empty">Nothing found. Try another search.</p></section>
 </div>
 <footer>NoPop by Maximozzilla · No ads. No popups. Just play.<br>
 <a href="https://github.com/maximozzilla">GitHub</a> · Android: allow installs from your browser once, then tap Install.<br>Downloads counted by GitHub.</footer>
@@ -327,5 +367,30 @@ document.querySelectorAll('[data-best]').forEach(function(a){
  paint();
  btn.addEventListener('click',function(){var next=effective()==='dark'?'light':'dark';
   document.documentElement.dataset.theme=next;try{localStorage.setItem('nopop-theme',next)}catch(e){}paint()});
+})();
+
+/* Featured carousel: swipeable, auto-rotates ~5s, pauses on interaction */
+(function(){var track=document.getElementById('ctrack'),dotsBox=document.getElementById('cdots');
+ if(!track||!dotsBox)return;
+ var slides=Array.prototype.slice.call(track.children);if(slides.length<2)return;
+ var idx=0,pauseUntil=0,dots=[];
+ slides.forEach(function(sl,i){var b=document.createElement('button');b.type='button';
+  var name=(sl.querySelector('h2')||{}).textContent||('Featured '+(i+1));
+  b.setAttribute('aria-label','Show '+name);b.setAttribute('aria-current',i===0?'true':'false');
+  b.addEventListener('click',function(){pause();go(i)});dotsBox.appendChild(b);dots.push(b)});
+ function paint(){dots.forEach(function(d,i){d.setAttribute('aria-current',i===idx?'true':'false')})}
+ function go(i){idx=(i+slides.length)%slides.length;
+  track.scrollTo({left:idx*track.clientWidth,behavior:'smooth'});paint()}
+ function pause(){pauseUntil=Date.now()+15000}
+ ['pointerdown','touchstart','wheel','focusin'].forEach(function(ev){
+  track.addEventListener(ev,pause,{passive:true})});
+ track.addEventListener('mouseenter',pause);
+ var ticking=false;
+ track.addEventListener('scroll',function(){if(ticking)return;ticking=true;
+  requestAnimationFrame(function(){ticking=false;
+   var i=Math.round(track.scrollLeft/Math.max(1,track.clientWidth));
+   if(i!==idx&&i>=0&&i<slides.length){idx=i;paint()}})},{passive:true});
+ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  setInterval(function(){if(document.hidden||Date.now()<pauseUntil)return;go(idx+1)},5000)}
 })();
 </script></body></html>
