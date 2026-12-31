@@ -216,3 +216,7 @@ Repository: https://github.com/Maximozzilla/id-photo-maker-android
 ### 🎣 NoPop Fishing Frenzy — v1.0
 Timing fishing game: hold to charge your cast, tap the instant a fish bites, then reel it in by stopping the marker in the green. 12 levels across 3 spots, 8 species to collect in your album. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/fishing-frenzy-android/releases/download/v1.0/FishingFrenzy-v1.0.apk)
 Repository: https://github.com/Maximozzilla/fishing-frenzy-android
+
+### 🐾 NoPop Pet Pal — v1.0
+Gentle pet-care game: choose a cat, dog or bunny, name your pal, and feed, play and groom together. Earn stars and hearts, grow your bond and unlock cute accessories. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/pet-pal-android/releases/download/v1.0/PetPal-v1.0.apk)
+Repository: https://github.com/Maximozzilla/pet-pal-android

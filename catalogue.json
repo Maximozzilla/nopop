@@ -1079,6 +1079,24 @@
    "downloadUrl": "https://github.com/Maximozzilla/fishing-frenzy-android/releases/download/v1.0/FishingFrenzy-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/fishing-frenzy.png",
    "added": "2026-12-31"
+  },
+  {
+   "cat": "games",
+   "icon": "🐾",
+   "genre": "Pet care",
+   "name": "Pet Pal",
+   "version": "v1.0",
+   "size": "181 KB",
+   "desc": "Gentle pet-care game: choose a cat, dog or bunny, name your pal, and feed, play and groom together. Earn stars and hearts, grow your bond and unlock cute accessories. Fully offline, no account.",
+   "repo": "pet-pal-android",
+   "tag": "v1.0",
+   "apk": "PetPal-v1.0.apk",
+   "slug": "pet-pal",
+   "isNew": true,
+   "pkg": "com.minhas.petpal",
+   "downloadUrl": "https://github.com/Maximozzilla/pet-pal-android/releases/download/v1.0/PetPal-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/pet-pal.png",
+   "added": "2026-12-31"
   }
  ]
 }
