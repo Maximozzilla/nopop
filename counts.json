@@ -1,12 +1,12 @@
 {
  "version": 1,
  "updated": "2027-01-01",
- "updatedAt": "2027-01-01T17:03:19.098388+04:00",
- "total": 663,
+ "updatedAt": "2027-01-01T19:06:17.638505+04:00",
+ "total": 666,
  "counts": {
   "nopop-store-android": 38,
   "piano-tiles-android": 33,
-  "go-run-jr-android": 12,
+  "go-run-jr-android": 15,
   "jewel-grove-android": 14,
   "brick-bash-android": 14,
   "snake-safari-android": 11,

@@ -4,7 +4,7 @@ Short descriptions of every NoPop game by Maximozzilla. Back to the [hub README]
 
 ## Ready
 
-### 🎹 NoPop Piano Tiles — v4.0
+### 🎹 NoPop Piano Tiles — v5.0
 Tap the falling black tiles to play the melody. 40 songs in 2 sections: Classical Masters (20 public-domain melodies — Beethoven, Mozart, Bach, Chopin, Vivaldi) and CC Licensed (20 Creative Commons CC0/CC BY tracks with full credits in-game). Every song starts at 2x speed and ramps to 5x, backed by a rocking synthesized band — drums, bass and power-chord guitar — with a 5-second break before the next song. Long tiles are forgiving: even a short press counts.
 Repository: https://github.com/maximozzilla/piano-tiles-android
 
