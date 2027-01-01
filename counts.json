@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-31",
- "updatedAt": "2026-12-31T19:37:12.298957+04:00",
- "total": 645,
+ "updated": "2027-01-01",
+ "updatedAt": "2027-01-01T10:56:27.179749+04:00",
+ "total": 652,
  "counts": {
   "nopop-store-android": 38,
-  "piano-tiles-android": 32,
+  "piano-tiles-android": 33,
   "go-run-jr-android": 12,
   "jewel-grove-android": 14,
   "brick-bash-android": 14,
@@ -35,7 +35,7 @@
   "traffic-zoom-android": 5,
   "colour-calm-android": 8,
   "number-grove-android": 15,
-  "agent-flow-lab-android": 10,
+  "agent-flow-lab-android": 12,
   "star-habits-android": 6,
   "BesTeam": 4,
   "ScoolDay": 4,
@@ -57,7 +57,7 @@
   "cooking-rush-android": 9,
   "dungeon-dash-android": 7,
   "clue-club-android": 7,
-  "dino-park-android": 7,
+  "dino-park-android": 8,
   "star-defender-android": 3,
   "voice-memo-android": 4,
   "calm-sounds-android": 3,
@@ -67,6 +67,7 @@
   "fishing-frenzy-android": 3,
   "pet-pal-android": 3,
   "whack-garden-android": 3,
-  "rev-ride-android": 2
+  "rev-ride-android": 5,
+  "video-gen-android": 0
  }
 }

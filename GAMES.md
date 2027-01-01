@@ -228,3 +228,7 @@ Repository: https://github.com/Maximozzilla/whack-garden-android
 ### 🚗 NoPop RevRide — v2.1
 The feel of a long drive with real engine sound — not a race, no opponents. Pick from 8 vehicles, rev the engine, then cruise endless scenery changing every 2 km with a 3D analog cluster and persistent odometer. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/rev-ride-android/releases/download/v2.1/RevRide-v2.1.apk)
 Repository: https://github.com/Maximozzilla/rev-ride-android
+
+### 🎬 NoPop VideoGen — v3.11
+Ad-free video editor: multi-import clips and photos, drag under the static centre line to scrub, one 15-tool menu (text/sticker/music bars, 105 transitions, filters, effects), voiceover and 480/720/1080p export. No watermark, fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/video-gen-android/releases/download/v3.11/VideoGen-v3.11.apk)
+Repository: https://github.com/Maximozzilla/video-gen-android
