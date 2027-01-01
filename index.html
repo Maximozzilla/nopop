@@ -143,7 +143,7 @@ header{position:relative}.themebtn{position:absolute;top:18px;right:18px;width:4
 .ctrack::-webkit-scrollbar{display:none}
 .ctrack .featured{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;border-radius:0;box-shadow:none;min-height:190px}
 .featured.slide-dino{background:linear-gradient(135deg,#14532d,#16a34a)}
-.featured.slide-piano{background:linear-gradient(135deg,#1e1b4b,#7c3aed)}
+.featured.slide-pocket{background:linear-gradient(135deg,#7f1d1d,#dc2626)}
 .featured.slide-videogen{background:linear-gradient(135deg,#042f2e,#0d9488)}
 .cdots{display:flex;justify-content:center;gap:7px;padding:12px 0 2px}
 .cdots button{width:9px;height:9px;border-radius:99px;border:0;padding:0;background:var(--line);cursor:pointer;transition:width .25s,background .25s}
@@ -167,7 +167,7 @@ html,body{overflow-x:clip}
 </header>
 <div class="wrap">
 <section class="showcase" aria-label="Featured and best apps">
-<!-- Featured carousel: add a slide here after an app publishes (VideoGen after 2027-01-01); dots/auto-rotate adapt automatically. -->
+<!-- Featured carousel (Minhas 2027-01-01): RevRide, PocketPDF, Dino Park, VideoGen; dots/auto-rotate adapt automatically. -->
 <div class="carousel" id="featuredCarousel" role="region" aria-roledescription="carousel" aria-label="Featured apps">
 <div class="ctrack" id="ctrack">
 <div class="featured" role="group" aria-roledescription="slide" aria-label="1 of 4: RevRide">
@@ -176,24 +176,24 @@ html,body{overflow-x:clip}
 <p>The feel of a long drive with real engine sound. Not a race.</p>
 <a class="getapp" href="https://github.com/Maximozzilla/rev-ride-android/releases/download/v2.1/RevRide-v2.1.apk">⬇ Get app</a></div>
 </div>
-<div class="featured slide-dino" role="group" aria-roledescription="slide" aria-label="2 of 4: Dino Park">
+<div class="featured slide-pocket" role="group" aria-roledescription="slide" aria-label="2 of 4: PocketPDF">
+<img src="icons/pocket-pdf.png" alt="PocketPDF icon">
+<div><div class="kick">⭐ Featured</div><h2>PocketPDF</h2>
+<p>Scan photos and documents into clean PDFs, right on your phone.</p>
+<a class="getapp" href="https://github.com/Maximozzilla/pocket-pdf-android/releases/download/v1.1/PocketPDF-v1.1.apk">⬇ Get app</a></div>
+</div>
+<div class="featured slide-dino" role="group" aria-roledescription="slide" aria-label="3 of 4: Dino Park">
 <img src="icons/dino-park.png" alt="Dino Park icon">
 <div><div class="kick">⭐ Featured</div><h2>Dino Park</h2>
 <p>Dig fossils, revive dinosaurs with Dr Dave, merge, battle and build your park.</p>
 <a class="getapp" href="https://github.com/Maximozzilla/dino-park-android/releases/download/v13.5/DinoPark-v13.5.apk">⬇ Get app</a></div>
-</div>
-<div class="featured slide-piano" role="group" aria-roledescription="slide" aria-label="3 of 4: Piano Tiles">
-<img src="icons/piano-tiles.png" alt="Piano Tiles icon">
-<div><div class="kick">⭐ Featured</div><h2>Piano Tiles</h2>
-<p>Tap the tiles and play the melody — 40 songs with a rocking backing band.</p>
-<a class="getapp" href="https://github.com/maximozzilla/piano-tiles-android/releases/download/v4.0/PianoTiles-v4.0.apk">⬇ Get app</a></div>
-</div>
 </div>
 <div class="featured slide-videogen" role="group" aria-roledescription="slide" aria-label="4 of 4: VideoGen">
 <img src="icons/video-gen.png" alt="VideoGen icon">
 <div><div class="kick">⭐ Featured</div><h2>VideoGen</h2>
 <p>Edit videos on your phone — multi-import, text, music, 105 transitions, no watermark.</p>
 <a class="getapp" href="https://github.com/Maximozzilla/video-gen-android/releases/download/v3.11/VideoGen-v3.11.apk">⬇ Get app</a></div>
+</div>
 </div>
 </div>
 <div class="cdots" id="cdots" aria-label="Featured app selector"></div>
