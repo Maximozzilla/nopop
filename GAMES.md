@@ -185,8 +185,8 @@ Repository: https://github.com/Maximozzilla/dungeon-dash-android
 Kid-friendly detective game: search each scene for hidden evidence, read the clues, fill in your logic grid and accuse the right suspect across 12 original mini-mysteries. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/clue-club-android/releases/download/v1.0/ClueClub-v1.0.apk)
 Repository: https://github.com/Maximozzilla/clue-club-android
 
-### 🦕 NoPop Dino Park — v1.0
-Friendly dinosaur park builder: hatch eggs, feed your dinosaurs, keep visitors smiling, earn coins and unlock 8 species across 6 enclosures. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/dino-park-android/releases/download/v1.0/DinoPark-v1.0.apk)
+### 🦕 NoPop Dino Park — v13.5
+Dig up fossils, revive 8 dinosaur species with Dr Dave's Medusa Serum, merge and grow your dinos, battle, complete missions and snap photo mode. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/dino-park-android/releases/download/v13.5/DinoPark-v13.5.apk)
 Repository: https://github.com/Maximozzilla/dino-park-android
 
 ### 🚀 NoPop Star Defender — v1.0

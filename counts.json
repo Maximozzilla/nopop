@@ -1,8 +1,8 @@
 {
  "version": 1,
  "updated": "2027-01-01",
- "updatedAt": "2027-01-01T12:31:29.428080+04:00",
- "total": 655,
+ "updatedAt": "2027-01-01T14:57:37.222159+04:00",
+ "total": 660,
  "counts": {
   "nopop-store-android": 38,
   "piano-tiles-android": 33,
@@ -51,7 +51,7 @@
   "shoplist-android": 11,
   "budget-bee-android": 7,
   "image-shrink-android": 7,
-  "pocket-pdf-android": 7,
+  "pocket-pdf-android": 10,
   "pass-forge-android": 6,
   "robot-route-android": 9,
   "cooking-rush-android": 9,
@@ -67,7 +67,7 @@
   "fishing-frenzy-android": 3,
   "pet-pal-android": 3,
   "whack-garden-android": 3,
-  "rev-ride-android": 6,
+  "rev-ride-android": 8,
   "video-gen-android": 2
  }
 }
