@@ -1,8 +1,8 @@
 {
  "version": 1,
  "updated": "2027-01-01",
- "updatedAt": "2027-01-01T10:56:27.179749+04:00",
- "total": 652,
+ "updatedAt": "2027-01-01T12:31:29.428080+04:00",
+ "total": 655,
  "counts": {
   "nopop-store-android": 38,
   "piano-tiles-android": 33,
@@ -67,7 +67,7 @@
   "fishing-frenzy-android": 3,
   "pet-pal-android": 3,
   "whack-garden-android": 3,
-  "rev-ride-android": 5,
-  "video-gen-android": 0
+  "rev-ride-android": 6,
+  "video-gen-android": 2
  }
 }

@@ -161,8 +161,8 @@ Repository: https://github.com/Maximozzilla/budget-bee-android
 A free, ad-free image resizer and compressor that works fully offline: pick a photo, choose a max size, quality and format (JPEG, WebP or PNG), watch the live preview and before/after sizes, then download the smaller copy to Downloads or share it straight away. Nothing is uploaded — shrinking happens entirely on your device. [⬇ APK](https://github.com/Maximozzilla/image-shrink-android/releases/download/v1.0/ImageShrink-v1.0.apk)
 Repository: https://github.com/Maximozzilla/image-shrink-android
 
-### 📄 NoPop PocketPDF — v1.0
-A free, ad-free scan-to-PDF app that works fully offline: snap documents with the camera or pick images, tidy each page with crop, rotate, reorder and document filters (enhance, grayscale, black & white, warm), then create a multi-page PDF in A4, Letter or fit-to-image size, saved to Downloads or shared straight away. No account — scans are processed only on your device. [⬇ APK](https://github.com/Maximozzilla/pocket-pdf-android/releases/download/v1.0/PocketPDF-v1.0.apk)
+### 📄 NoPop PocketPDF — v1.1
+A free, ad-free scan-to-PDF app that works fully offline: snap documents with the camera or pick images, tidy each page with crop, rotate, reorder and document filters (enhance, grayscale, black & white, warm), then create a multi-page PDF in A4, Letter or fit-to-image size, saved to Downloads or shared straight away. No account — scans are processed only on your device. [⬇ APK](https://github.com/Maximozzilla/pocket-pdf-android/releases/download/v1.1/PocketPDF-v1.1.apk)
 Repository: https://github.com/Maximozzilla/pocket-pdf-android
 
 ### 🔐 NoPop PassForge — v1.0
