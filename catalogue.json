@@ -37,7 +37,8 @@
    "updated": true,
    "pkg": "com.minhas.pianotiles",
    "downloadUrl": "https://github.com/maximozzilla/piano-tiles-android/releases/download/v5.0/PianoTiles-v5.0.apk",
-   "iconUrl": "https://maximozzilla.github.io/nopop/icons/piano-tiles.png"
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/piano-tiles.png",
+   "updatedDate": "2027-01-01"
   },
   {
    "cat": "games",
@@ -54,7 +55,8 @@
    "pkg": "com.minhas.gorunjr",
    "downloadUrl": "https://github.com/maximozzilla/go-run-jr-android/releases/download/v3.0/GoRunJr-v3.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/go-run-jr.png",
-   "updated": true
+   "updated": true,
+   "updatedDate": "2027-01-01"
   },
   {
    "cat": "games",
@@ -842,7 +844,8 @@
    "downloadUrl": "https://github.com/Maximozzilla/pocket-pdf-android/releases/download/v1.1/PocketPDF-v1.1.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/pocket-pdf.png",
    "added": "2026-12-28",
-   "updated": true
+   "updated": true,
+   "updatedDate": "2027-01-01"
   },
   {
    "cat": "tools",
@@ -953,7 +956,8 @@
    "downloadUrl": "https://github.com/Maximozzilla/dino-park-android/releases/download/v13.5/DinoPark-v13.5.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/dino-park.png",
    "added": "2026-12-29",
-   "updated": true
+   "updated": true,
+   "updatedDate": "2027-01-01"
   },
   {
    "cat": "games",
