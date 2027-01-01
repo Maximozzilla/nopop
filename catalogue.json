@@ -44,16 +44,17 @@
    "icon": "🏃",
    "genre": "Runner",
    "name": "Go Run Jr",
-   "version": "v2.1",
-   "size": "95 KB",
+   "version": "v3.0",
+   "size": "213 KB",
    "desc": "Three-track railway runner with a realistic runner. 8 levels + Endless, 3 lives, turbo and magnet.",
    "repo": "go-run-jr-android",
-   "tag": "v2.1",
-   "apk": "GoRunJr-v2.1.apk",
+   "tag": "v3.0",
+   "apk": "GoRunJr-v3.0.apk",
    "slug": "go-run-jr",
    "pkg": "com.minhas.gorunjr",
-   "downloadUrl": "https://github.com/maximozzilla/go-run-jr-android/releases/download/v2.1/GoRunJr-v2.1.apk",
-   "iconUrl": "https://maximozzilla.github.io/nopop/icons/go-run-jr.png"
+   "downloadUrl": "https://github.com/maximozzilla/go-run-jr-android/releases/download/v3.0/GoRunJr-v3.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/go-run-jr.png",
+   "updated": true
   },
   {
    "cat": "games",

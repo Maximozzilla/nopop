@@ -1,8 +1,8 @@
 {
  "version": 1,
  "updated": "2027-01-01",
- "updatedAt": "2027-01-01T14:57:37.222159+04:00",
- "total": 660,
+ "updatedAt": "2027-01-01T17:03:19.098388+04:00",
+ "total": 663,
  "counts": {
   "nopop-store-android": 38,
   "piano-tiles-android": 33,
@@ -57,7 +57,7 @@
   "cooking-rush-android": 9,
   "dungeon-dash-android": 7,
   "clue-club-android": 7,
-  "dino-park-android": 8,
+  "dino-park-android": 11,
   "star-defender-android": 3,
   "voice-memo-android": 4,
   "calm-sounds-android": 3,

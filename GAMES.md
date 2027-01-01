@@ -8,7 +8,7 @@ Short descriptions of every NoPop game by Maximozzilla. Back to the [hub README]
 Tap the falling black tiles to play the melody. 40 songs in 2 sections: Classical Masters (20 public-domain melodies — Beethoven, Mozart, Bach, Chopin, Vivaldi) and CC Licensed (20 Creative Commons CC0/CC BY tracks with full credits in-game). Every song starts at 2x speed and ramps to 5x, backed by a rocking synthesized band — drums, bass and power-chord guitar — with a 5-second break before the next song. Long tiles are forgiving: even a short press counts.
 Repository: https://github.com/maximozzilla/piano-tiles-android
 
-### 🏃 NoPop Go Run Jr — v2.1
+### 🏃 NoPop Go Run Jr — v3.0
 A three-track railway runner with a realistic runner, trains, barriers and coin trails. Swipe to change lanes, jump and roll; turbo and magnet power-ups, 3 lives, 8 themed levels plus Endless mode.
 Repository: https://github.com/maximozzilla/go-run-jr-android
 
