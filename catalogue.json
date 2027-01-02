@@ -1192,6 +1192,24 @@
    "downloadUrl": "https://github.com/Maximozzilla/minute-nest-android/releases/download/v1.0/MinuteNest-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/minute-nest.png",
    "added": "2027-01-02"
+  },
+  {
+   "cat": "tools",
+   "icon": "🐦",
+   "genre": "Expense tracker",
+   "name": "SpendSparrow",
+   "version": "v1.0",
+   "size": "33 KB",
+   "desc": "Log expenses with a receipt photo from camera or gallery, merchant, amount, tax portion, category, project and mileage, see monthly totals by category and project, and export a CSV or print/PDF report. You type the numbers — no OCR. Fully offline, no account.",
+   "repo": "spend-sparrow-android",
+   "tag": "v1.0",
+   "apk": "SpendSparrow-v1.0.apk",
+   "slug": "spend-sparrow",
+   "isNew": true,
+   "pkg": "com.minhas.spendsparrow",
+   "downloadUrl": "https://github.com/Maximozzilla/spend-sparrow-android/releases/download/v1.0/SpendSparrow-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/spend-sparrow.png",
+   "added": "2027-01-02"
   }
  ]
 }

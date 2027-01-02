@@ -240,3 +240,7 @@ Repository: https://github.com/Maximozzilla/quote-heron-android
 ### 🗒️ NoPop MinuteNest — v1.0
 Capture agenda, attendees, notes, decisions and action owners in the room, with templates, open/overdue action filters, optional device dictation where available, then export clean minutes as print/PDF, text or CSV. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/minute-nest-android/releases/download/v1.0/MinuteNest-v1.0.apk)
 Repository: https://github.com/Maximozzilla/minute-nest-android
+
+### 🐦 NoPop SpendSparrow — v1.0
+Log expenses with a receipt photo from camera or gallery, merchant, amount, tax portion, category, project and mileage, see monthly totals by category and project, and export a CSV or print/PDF report. You type the numbers — no OCR. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/spend-sparrow-android/releases/download/v1.0/SpendSparrow-v1.0.apk)
+Repository: https://github.com/Maximozzilla/spend-sparrow-android
