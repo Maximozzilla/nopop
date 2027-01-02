@@ -232,3 +232,7 @@ Repository: https://github.com/Maximozzilla/rev-ride-android
 ### 🎬 NoPop VideoGen — v3.11
 Ad-free video editor: multi-import clips and photos, drag under the static centre line to scrub, one 15-tool menu (text/sticker/music bars, 105 transitions, filters, effects), voiceover and 480/720/1080p export. No watermark, fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/video-gen-android/releases/download/v3.11/VideoGen-v3.11.apk)
 Repository: https://github.com/Maximozzilla/video-gen-android
+
+### 🧾 NoPop QuoteHeron — v1.0
+Create quotations and invoices on your phone — clients, reusable items, discount, tax, due dates and paid/part-paid tracking, quote-to-invoice convert, then print to PDF or share. A document maker, not accounting software. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/quote-heron-android/releases/download/v1.0/QuoteHeron-v1.0.apk)
+Repository: https://github.com/Maximozzilla/quote-heron-android

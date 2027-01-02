@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "apps": [
   {
    "cat": "tools",
@@ -1156,6 +1156,24 @@
    "downloadUrl": "https://github.com/Maximozzilla/video-gen-android/releases/download/v3.11/VideoGen-v3.11.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/video-gen.png",
    "added": "2027-01-01"
+  },
+  {
+   "cat": "tools",
+   "icon": "🧾",
+   "genre": "Quotes & invoices",
+   "name": "QuoteHeron",
+   "version": "v1.0",
+   "size": "33 KB",
+   "desc": "Create quotations and invoices on your phone — clients, reusable items, discount, tax, due dates and paid/part-paid tracking, quote-to-invoice convert, then print to PDF or share. A document maker, not accounting software. Fully offline, no account.",
+   "repo": "quote-heron-android",
+   "tag": "v1.0",
+   "apk": "QuoteHeron-v1.0.apk",
+   "slug": "quote-heron",
+   "isNew": true,
+   "pkg": "com.minhas.quoteheron",
+   "downloadUrl": "https://github.com/Maximozzilla/quote-heron-android/releases/download/v1.0/QuoteHeron-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/quote-heron.png",
+   "added": "2027-01-02"
   }
  ]
 }
