@@ -1,5 +1,5 @@
 /* NoPop PWA service worker — cache the page shell, always prefer fresh content. */
-var CACHE = 'nopop-shell-v13';
+var CACHE = 'nopop-shell-v14';
 var SHELL = [
   './',
   './index.html',

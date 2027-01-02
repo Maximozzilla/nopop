@@ -150,6 +150,9 @@ header{position:relative}.themebtn{position:absolute;top:18px;right:18px;width:4
 .cdots button[aria-current="true"]{width:26px;background:var(--accent)}
 .stats{text-align:center;margin:16px 0 0}
 .storehow{text-align:center;padding:44px 0 8px}
+.howlink{display:inline-block;margin-top:10px;font-weight:800}
+.installsteps{max-width:620px;margin:28px auto 0;text-align:left;line-height:1.55}
+.installsteps li{margin:8px 0}
 .storehow .how{margin-top:44px}
 @media(max-width:640px){.topbar{padding:14px 16px 10px}.topbar .mark{width:40px;height:40px}.topbar h1{font-size:1.65rem}.kicker{font-size:.58rem;letter-spacing:.13em}.ctrack .featured{min-height:0}}
 /* Category pills must fit phone width (2026-12-31 screenshot: row clipped) */
@@ -197,7 +200,7 @@ html,body{overflow-x:clip}
 </div>
 </div>
 <div class="cdots" id="cdots" aria-label="Featured app selector"></div>
-<p class="stats">📱 <b id="appTotal">66</b> apps total · ✨ <b id="todayStats">1 new + 4 upgrades today</b> · up to 5 new apps and upgrades daily<br>⬇ <b id="dlTotal">666</b> all-time app downloads · upgraded weekly</p>
+<p class="stats">📱 <b id="appTotal">66</b> apps total · ✨ <b id="todayStats">1 new + 4 upgrades today</b> · up to 5 new apps and upgrades daily<br>⬇ <b id="dlTotal">666</b> all-time app downloads · upgraded weekly<br><a class="howlink" href="#how-to-install">New here? How to install ↓</a></p>
 <h2 class="best-h">Best of NoPop</h2>
 <div class="best">
 <a href="#dino-park" data-best="dino-park"><img src="icons/dino-park.png" alt="">Dino Park</a>
@@ -220,7 +223,7 @@ html,body{overflow-x:clip}
 <a class="btn" href="https://github.com/maximozzilla/nopop-store-android/releases/download/v1.2/NoPopStore-v1.2.apk">Get NoPop Store — free</a>
 <p class="note">All apps, update alerts &amp; one-tap installs · New daily · Upgraded weekly</p>
 <button class="addhome" id="addHome" type="button">⌂&nbsp; Add NoPop to Home Screen</button>
-<div class="how" aria-label="How to install">
+<div class="how" id="how-to-install" aria-label="How to install">
 <h2>How to install</h2>
 <p class="sub">Done in seconds. No ads. No popups.</p>
 <div class="phones">
@@ -245,6 +248,14 @@ html,body{overflow-x:clip}
 <span class="tile" style="left:52%;top:216px"></span></div>
 </div></div><p class="pcap">Open it &amp; install. Done!</p></div>
 </div>
+<ol class="installsteps">
+<li><b>Easiest way:</b> get <b>NoPop Store</b> above once — then every app installs and updates in one tap.</li>
+<li>Or tap <b>Get app</b> / <b>Install</b> on any app above and wait for the APK download to finish.</li>
+<li>Open the downloaded file (from the download notification or your Downloads folder).</li>
+<li>If Android asks, tap <b>Settings</b> and turn on <b>Allow installs from this source</b> for your browser — only needed once — then go back.</li>
+<li>If Play Protect warns, tap <b>More details</b>, then <b>Install anyway</b>.</li>
+<li>Tap <b>Install</b>, then <b>Open</b>. Done — no ads, no popups, just play!</li>
+</ol>
 </div>
 </section>
 </div>
