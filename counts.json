@@ -1,8 +1,8 @@
 {
  "version": 1,
  "updated": "2027-01-02",
- "updatedAt": "2027-01-02T15:59:26.892579+04:00",
- "total": 683,
+ "updatedAt": "2027-01-02T19:08:50.343565+04:00",
+ "total": 686,
  "counts": {
   "nopop-store-android": 38,
   "piano-tiles-android": 38,
@@ -20,7 +20,7 @@
   "tiny-bakery-android": 35,
   "pair-parade-android": 10,
   "gem-sweep-android": 11,
-  "catapult-cove-android": 16,
+  "catapult-cove-android": 17,
   "hoop-hero-android": 8,
   "checkers-cove-android": 10,
   "card-cove-android": 6,
@@ -71,6 +71,8 @@
   "video-gen-android": 3,
   "quote-heron-android": 2,
   "minute-nest-android": 2,
-  "spend-sparrow-android": 2
+  "spend-sparrow-android": 2,
+  "hour-harbour-android": 2,
+  "kanban-nook-android": 0
  }
 }
