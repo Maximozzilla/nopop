@@ -256,6 +256,7 @@ html,body{overflow-x:clip}
 <li>If Play Protect warns, tap <b>More details</b>, then <b>Install anyway</b>.</li>
 <li>Tap <b>Install</b>, then <b>Open</b>. Done — no ads, no popups, just play!</li>
 </ol>
+<p><a class="howlink" href="#all-h">↑ Back to apps</a></p>
 </div>
 </section>
 </div>
@@ -317,6 +318,20 @@ function render(){
 document.getElementById('q').addEventListener('input',render);
 document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){
  cat=c.dataset.cat;document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===c)});render();
+ /* If the user arrived via the #how-to-install anchor, the sticky bar is pinned
+    over the install section and the filtered list is far above, out of sight,
+    so the tap looks like it did nothing. Clear the hash and scroll back to
+    the top of the list so the filter result is visible. */
+ if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+ var controls=document.querySelector('.controls');
+ /* offsetTop is the natural (unstuck) position; getBoundingClientRect would
+    report the sticky-pinned position and scroll nowhere. */
+ var y=controls?controls.offsetTop:0;
+ /* Only scroll when the list top is off-screen (e.g. down at How to install);
+    when already browsing the list, leave the scroll position alone. */
+ var listTop=document.getElementById('all-h');
+ var listY=listTop?listTop.offsetTop:0;
+ if(window.scrollY>listY+40)window.scrollTo({top:Math.max(0,y),behavior:'smooth'});
 })});
 render();
 function updateDlTotal(){var t=Object.values(COUNTS).reduce(function(a,b){return a+(b||0)},0);var el=document.getElementById('dlTotal');if(el&&t)el.textContent=t.toLocaleString()}
