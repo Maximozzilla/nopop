@@ -244,3 +244,7 @@ Repository: https://github.com/Maximozzilla/minute-nest-android
 ### 🐦 NoPop SpendSparrow — v1.0
 Log expenses with a receipt photo from camera or gallery, merchant, amount, tax portion, category, project and mileage, see monthly totals by category and project, and export a CSV or print/PDF report. You type the numbers — no OCR. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/spend-sparrow-android/releases/download/v1.0/SpendSparrow-v1.0.apk)
 Repository: https://github.com/Maximozzilla/spend-sparrow-android
+
+### ⏱️ NoPop HourHarbour — v1.0
+One-tap project timers with breaks tracked separately and never billed, per-project billable rates, manual entries and daily/weekly timesheets with invoice-ready totals. Running timers survive app closure. No GPS or monitoring. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/hour-harbour-android/releases/download/v1.0/HourHarbour-v1.0.apk)
+Repository: https://github.com/Maximozzilla/hour-harbour-android

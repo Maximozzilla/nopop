@@ -1210,6 +1210,24 @@
    "downloadUrl": "https://github.com/Maximozzilla/spend-sparrow-android/releases/download/v1.0/SpendSparrow-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/spend-sparrow.png",
    "added": "2027-01-02"
+  },
+  {
+   "cat": "tools",
+   "icon": "⏱️",
+   "genre": "Time tracker",
+   "name": "HourHarbour",
+   "version": "v1.0",
+   "size": "37 KB",
+   "desc": "One-tap project timers with breaks tracked separately and never billed, per-project billable rates, manual entries and daily/weekly timesheets with invoice-ready totals. Running timers survive app closure. No GPS or monitoring. Fully offline, no account.",
+   "repo": "hour-harbour-android",
+   "tag": "v1.0",
+   "apk": "HourHarbour-v1.0.apk",
+   "slug": "hour-harbour",
+   "isNew": true,
+   "pkg": "com.minhas.hourharbour",
+   "downloadUrl": "https://github.com/Maximozzilla/hour-harbour-android/releases/download/v1.0/HourHarbour-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/hour-harbour.png",
+   "added": "2027-01-02"
   }
  ]
 }

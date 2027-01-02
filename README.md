@@ -8,7 +8,7 @@
 
 Maximozzilla is a hobbyist AI vibe coder who loves gadgets and new technology. The goal behind NoPop is to make ad-free games and apps accessible and available for free, and to make information accessible to anyone.
 
-✨ **69 apps total — up to 5 new games, apps and upgrades are added daily** — check back often for fresh titles and updates.
+✨ **70 apps total — up to 5 new games, apps and upgrades are added daily** — check back often for fresh titles and updates.
 
 ## The NoPop promise
 
@@ -103,6 +103,7 @@ See [GAMES.md](GAMES.md) for a short description of each game.
 | 🧾 QuoteHeron | Quotations & invoices — clients, items, discount, tax, due dates, paid tracking, print/PDF, fully offline | [⬇ APK v1.0](https://github.com/Maximozzilla/quote-heron-android/releases/download/v1.0/QuoteHeron-v1.0.apk) | [quote-heron-android](https://github.com/Maximozzilla/quote-heron-android) |
 | 🗒️ MinuteNest | Meeting minutes — agenda, decisions, action owners and due dates, templates, print/PDF, fully offline | [⬇ APK v1.0](https://github.com/Maximozzilla/minute-nest-android/releases/download/v1.0/MinuteNest-v1.0.apk) | [minute-nest-android](https://github.com/Maximozzilla/minute-nest-android) |
 | 🐦 SpendSparrow | Expense log — receipt photos, categories, projects, mileage, monthly totals, CSV/PDF reports, fully offline | [⬇ APK v1.0](https://github.com/Maximozzilla/spend-sparrow-android/releases/download/v1.0/SpendSparrow-v1.0.apk) | [spend-sparrow-android](https://github.com/Maximozzilla/spend-sparrow-android) |
+| ⏱️ HourHarbour | Project time tracker — one-tap timers, breaks, billable rates, daily/weekly timesheets, fully offline | [⬇ APK v1.0](https://github.com/Maximozzilla/hour-harbour-android/releases/download/v1.0/HourHarbour-v1.0.apk) | [hour-harbour-android](https://github.com/Maximozzilla/hour-harbour-android) |
 | 🔔 DocAlert | Scan, store and track ID documents — passports, Emirates IDs, licences, visas — with expiry reminders | [▶ Google Play](https://play.google.com/store/apps/details?id=com.docalert.myapp) | — |
 
 ## Build a game
