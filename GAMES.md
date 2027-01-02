@@ -236,3 +236,7 @@ Repository: https://github.com/Maximozzilla/video-gen-android
 ### 🧾 NoPop QuoteHeron — v1.0
 Create quotations and invoices on your phone — clients, reusable items, discount, tax, due dates and paid/part-paid tracking, quote-to-invoice convert, then print to PDF or share. A document maker, not accounting software. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/quote-heron-android/releases/download/v1.0/QuoteHeron-v1.0.apk)
 Repository: https://github.com/Maximozzilla/quote-heron-android
+
+### 🗒️ NoPop MinuteNest — v1.0
+Capture agenda, attendees, notes, decisions and action owners in the room, with templates, open/overdue action filters, optional device dictation where available, then export clean minutes as print/PDF, text or CSV. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/minute-nest-android/releases/download/v1.0/MinuteNest-v1.0.apk)
+Repository: https://github.com/Maximozzilla/minute-nest-android

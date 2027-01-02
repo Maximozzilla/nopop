@@ -1174,6 +1174,24 @@
    "downloadUrl": "https://github.com/Maximozzilla/quote-heron-android/releases/download/v1.0/QuoteHeron-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/quote-heron.png",
    "added": "2027-01-02"
+  },
+  {
+   "cat": "tools",
+   "icon": "🗒️",
+   "genre": "Meeting minutes",
+   "name": "MinuteNest",
+   "version": "v1.0",
+   "size": "33 KB",
+   "desc": "Capture agenda, attendees, notes, decisions and action owners in the room, with templates, open/overdue action filters, optional device dictation where available, then export clean minutes as print/PDF, text or CSV. Fully offline, no account.",
+   "repo": "minute-nest-android",
+   "tag": "v1.0",
+   "apk": "MinuteNest-v1.0.apk",
+   "slug": "minute-nest",
+   "isNew": true,
+   "pkg": "com.minhas.minutenest",
+   "downloadUrl": "https://github.com/Maximozzilla/minute-nest-android/releases/download/v1.0/MinuteNest-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/minute-nest.png",
+   "added": "2027-01-02"
   }
  ]
 }
