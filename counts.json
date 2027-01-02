@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2027-01-01",
- "updatedAt": "2027-01-01T19:06:17.638505+04:00",
- "total": 666,
+ "updated": "2027-01-02",
+ "updatedAt": "2027-01-02T15:59:26.892579+04:00",
+ "total": 683,
  "counts": {
   "nopop-store-android": 38,
-  "piano-tiles-android": 33,
-  "go-run-jr-android": 15,
+  "piano-tiles-android": 38,
+  "go-run-jr-android": 16,
   "jewel-grove-android": 14,
   "brick-bash-android": 14,
   "snake-safari-android": 11,
@@ -29,7 +29,7 @@
   "draw-guess-party-android": 7,
   "tower-guard-android": 13,
   "maze-dash-android": 8,
-  "number-quest-jr-android": 10,
+  "number-quest-jr-android": 11,
   "dice-home-android": 7,
   "merge-reef-android": 8,
   "traffic-zoom-android": 5,
@@ -40,7 +40,7 @@
   "BesTeam": 4,
   "ScoolDay": 4,
   "PhoneSummary": 4,
-  "quickqr-android": 17,
+  "quickqr-android": 18,
   "notenest-android": 7,
   "splitfair-android": 9,
   "convertkit-android": 5,
@@ -63,11 +63,14 @@
   "calm-sounds-android": 3,
   "text-grab-android": 2,
   "true-north-android": 2,
-  "id-photo-maker-android": 3,
+  "id-photo-maker-android": 4,
   "fishing-frenzy-android": 3,
   "pet-pal-android": 3,
   "whack-garden-android": 3,
-  "rev-ride-android": 8,
-  "video-gen-android": 2
+  "rev-ride-android": 9,
+  "video-gen-android": 3,
+  "quote-heron-android": 2,
+  "minute-nest-android": 2,
+  "spend-sparrow-android": 2
  }
 }
