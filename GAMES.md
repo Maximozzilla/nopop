@@ -248,3 +248,7 @@ Repository: https://github.com/Maximozzilla/spend-sparrow-android
 ### ⏱️ NoPop HourHarbour — v1.0
 One-tap project timers with breaks tracked separately and never billed, per-project billable rates, manual entries and daily/weekly timesheets with invoice-ready totals. Running timers survive app closure. No GPS or monitoring. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/hour-harbour-android/releases/download/v1.0/HourHarbour-v1.0.apk)
 Repository: https://github.com/Maximozzilla/hour-harbour-android
+
+### 🗂️ NoPop KanbanNook — v1.0
+An offline personal kanban board with your own columns, drag or tap-to-move cards, due dates with overdue highlighting, priorities, labels, subtask checklists, search and archive. Single-device — no team sync. Fully offline, no account. [⬇ APK](https://github.com/Maximozzilla/kanban-nook-android/releases/download/v1.0/KanbanNook-v1.0.apk)
+Repository: https://github.com/Maximozzilla/kanban-nook-android

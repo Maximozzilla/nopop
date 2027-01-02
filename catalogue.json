@@ -1228,6 +1228,24 @@
    "downloadUrl": "https://github.com/Maximozzilla/hour-harbour-android/releases/download/v1.0/HourHarbour-v1.0.apk",
    "iconUrl": "https://maximozzilla.github.io/nopop/icons/hour-harbour.png",
    "added": "2027-01-02"
+  },
+  {
+   "cat": "tools",
+   "icon": "🗂️",
+   "genre": "Kanban board",
+   "name": "KanbanNook",
+   "version": "v1.0",
+   "size": "37 KB",
+   "desc": "An offline personal kanban board with your own columns, drag or tap-to-move cards, due dates with overdue highlighting, priorities, labels, subtask checklists, search and archive. Single-device — no team sync. Fully offline, no account.",
+   "repo": "kanban-nook-android",
+   "tag": "v1.0",
+   "apk": "KanbanNook-v1.0.apk",
+   "slug": "kanban-nook",
+   "isNew": true,
+   "pkg": "com.minhas.kanbannook",
+   "downloadUrl": "https://github.com/Maximozzilla/kanban-nook-android/releases/download/v1.0/KanbanNook-v1.0.apk",
+   "iconUrl": "https://maximozzilla.github.io/nopop/icons/kanban-nook.png",
+   "added": "2027-01-02"
   }
  ]
 }
